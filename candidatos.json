@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T01:10:00+01:00",
+  "ultima_actualizacion": "2026-12-22T01:22:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -13,6 +13,52 @@
     "prioridad": "Nivel de seguridad ascendente (1 mejor -> 5 evitar), luego precio ascendente."
   },
   "candidatos": [
+    {
+      "id": "sevilla-triana-tadeo-soler-790",
+      "titulo": "Planta baja exterior con entrada independiente y patio (2 hab. + despacho)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Tadeo Soler (junto a López de Gomara / Triana Este), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Triana (Calle Tadeo Soler / López de Gomara)",
+      "nivel_seguridad": 2,
+      "justificacion_seguridad": "Triana es un barrio residencial consolidado con fuerte tejido vecinal (Nivel 2 — Seguridad Alta). Búsqueda específica de 2025-2026 sin registros de robos ni agresiones graves en Tadeo Soler / López de Gomara.",
+      "precio_mensual_eur": 790,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 60,
+      "fianza": "1 mes legal obligatorio (790 € aprox.); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "Bajo exterior con entrada independiente desde la calle, 2 dormitorios + 1 despacho, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles). Comunidad y agua incluidas según anuncio (también indexado en Pisos.com, Yaencontre, Enalquiler y Mitula).",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/triana/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "NUEVO"
+    },
+    {
+      "id": "brenes-av-constitucion-550",
+      "titulo": "Piso amueblado cerca de estación de tren y autobús (2 hab.)",
+      "portal": "Fotocasa",
+      "ubicacion": "Avenida de la Constitución, 44, Brenes, Sevilla",
+      "municipio": "Brenes",
+      "barrio_o_calle": "Avenida de la Constitución, 44 (entorno estación)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Brenes es una localidad generalmente tranquila de la Vega del Guadalquivir, pero en 2025-ene 2026 la Guardia Civil registró asaltos y robos violentos con tirón en el entorno de la estación de tren (próxima a Av. de la Constitución). Precaución estándar en horario nocturno.",
+      "precio_mensual_eur": 550,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 77,
+      "fianza": "1 mes legal obligatorio (550 € aprox.); solicitan últimas nóminas.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "No marcado como temporada (confirmar contrato habitual LAU y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "2ª planta amueblada lista para entrar a vivir, anunciada también en Habitaclia y Waa2 (particulares). Muy bien comunicada con Cercanías y autobús a Sevilla.",
+      "enlace": "https://www.fotocasa.es/es/alquiler/viviendas/brenes/todas-las-zonas/l",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "NUEVO"
+    },
     {
       "id": "brenes-pablo-iglesias-650",
       "titulo": "Casa independiente en planta baja (3 hab., patio y lavadero)",
@@ -49,10 +95,10 @@
       "habitaciones": 2,
       "banos": 1,
       "metros_m2": 60,
-      "fianza": "1 mes legal obligatorio (700 € aprox.); confirmar si piden garantías adicionales o aval.",
-      "mascotas": "No indicado — preguntar.",
+      "fianza": "1 mes legal obligatorio (700 €); en Yaencontre se indican 2 meses de fianza/garantía y solvencia demostrable.",
+      "mascotas": "Admitidas según condiciones en Yaencontre — confirmar por escrito (en Idealista no detallado).",
       "tipo_contrato": "Larga duración / vivienda habitual (no temporada; confirmar ausencia de permanencia obligatoria 5+ años).",
-      "condiciones_especiales": "3ª planta exterior sin ascensor, cocina independiente, aire acondicionado y calefacción (ElCuarto Inmobiliaria). Confirmar si comunidad/agua están incluidas.",
+      "condiciones_especiales": "3ª planta exterior sin ascensor, sin amueblar, cocina independiente equipada con electrodomésticos nuevos, aire acondicionado y calefacción (ElCuarto Inmobiliaria). Confirmar si comunidad/agua están incluidas.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -72,10 +118,10 @@
       "habitaciones": 2,
       "banos": 1,
       "metros_m2": 80,
-      "fianza": "1 mes legal obligatorio (750 €); si lo gestiona Alquiler Seguro u otra agencia suelen pedir solvencia/nóminas y posible garantía adicional.",
+      "fianza": "1 mes legal obligatorio (750 €); si lo gestiona agencia suelen pedir solvencia/nóminas y posible garantía adicional.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración exacta y no permanencia 5+ años).",
-      "condiciones_especiales": "1ª planta sin ascensor, exterior, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Nota de verificación: la Ref. 4101-000497 de Alquiler Seguro figura ya no disponible, aunque siguen indexadas referencias similares desde 750 €/mes en Idealista (confirmar disponibilidad y modalidad no temporal al contactar).",
+      "condiciones_especiales": "1ª planta sin ascensor, exterior, amueblado, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Sigue indexado en Idealista y Fotocasa (en Alquiler Seguro Ref. 4101-000497 ya no figura).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -83,27 +129,73 @@
       "estado": "ACTIVO"
     },
     {
-      "id": "sevilla-padre-pio-villaverde-650",
-      "titulo": "Bajo interior de 2 habitaciones en Palmete - Padre Pío",
-      "portal": "Idealista",
-      "ubicacion": "Calle Villaverde, Padre Pío - Palmete, Sevilla",
-      "municipio": "Sevilla",
-      "barrio_o_calle": "Padre Pío - Palmete (Calle Villaverde)",
-      "nivel_seguridad": 4,
-      "justificacion_seguridad": "Zona de baja renta media (INE) con denuncias vecinales por okupaciones ilegales, robos en garajes/trasteros y operaciones policiales/persecuciones en el eje La Negrilla - Palmete - Padre Pío.",
-      "precio_mensual_eur": 650,
-      "habitaciones": 2,
-      "banos": null,
-      "metros_m2": 50,
-      "fianza": "1 mes legal obligatorio (650 €); confirmar garantías adicionales.",
+      "id": "brenes-habitaclia-ref333-750",
+      "titulo": "Piso amueblado de 3 habitaciones (Habitaclia Ref. 333)",
+      "portal": "Habitaclia",
+      "ubicacion": "Brenes (casco urbano), Sevilla",
+      "municipio": "Brenes",
+      "barrio_o_calle": "Brenes (casco urbano — Ref. 333 Rafael López Navarro)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Casco urbano de Brenes (Nivel 3 — Seguridad Media / Estándar Urbano). Valorar calle exacta durante la visita evitando el entorno inmediato de la estación si es posible.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 3,
+      "banos": 1,
+      "metros_m2": 78,
+      "fianza": "1 mes legal obligatorio (750 € aprox.); confirmar garantías adicionales.",
       "mascotas": "No indicado — preguntar.",
-      "tipo_contrato": "No marcado como temporada (confirmar duración exacta).",
-      "condiciones_especiales": "Bajo interior sin ascensor. Revisar iluminación, ventilación y seguridad del bloque antes de reservar.",
-      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/",
+      "tipo_contrato": "No marcado como temporada (confirmar duración habitual LAU y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "1ª planta completamente amueblada, baño con plato de ducha, cocina independiente equipada, aire acondicionado en una habitación. Suministros no incluidos.",
+      "enlace": "https://www.habitaclia.com/alquiler-brenes.htm",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "ACTIVO"
+      "estado": "NUEVO"
+    },
+    {
+      "id": "sevilla-cerro-aguila-juan-talavera-750",
+      "titulo": "Piso de 2 dormitorios en Cerro del Águila",
+      "portal": "Livix",
+      "ubicacion": "Calle Juan Talavera Heredia, Cerro del Águila, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Cerro del Águila (Calle Juan Talavera Heredia)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Cerro del Águila es un barrio tradicional consolidado (Nivel 3 — Media / Estándar Urbano), con quejas puntuales por vandalismo nocturno o robos en interior de vehículos estacionados.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 49,
+      "fianza": "1 mes legal obligatorio (750 € aprox.); confirmar condiciones en Livix.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "No marcado como temporada (confirmar que sea vivienda habitual y no alquiler temporal/estudiantes).",
+      "condiciones_especiales": "49 m², 2 dormitorios, 1 baño (anunciado en Livix). Nota: comprobar al contactar que no se trate de alquiler por habitaciones ni temporal.",
+      "enlace": "https://www.livix.es",
+      "enlace_tipo": "portal_raiz",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "NUEVO"
+    },
+    {
+      "id": "sevilla-san-jeronimo-pintarroja-795",
+      "titulo": "Piso reformado con ascensor en San Jerónimo (Ref. 4101-001772)",
+      "portal": "Alquiler Seguro",
+      "ubicacion": "Calle Pintarroja, San Jerónimo - La Bachillera, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "San Jerónimo (Calle Pintarroja)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "San Jerónimo es una zona residencial tranquila en la ribera norte (Nivel 3 — Media / Estándar Urbano), bien comunicada con SE-30, líneas de autobús y estación de San Jerónimo.",
+      "precio_mensual_eur": 795,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 80,
+      "fianza": "1 mes legal obligatorio (795 €); Alquiler Seguro suele exigir estudio de solvencia y posible garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Vivienda habitual (no marcado como temporada; confirmar duración y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "3ª planta exterior con ascensor, sin amueblar, armarios empotrados, cocina equipada con electrodomésticos nuevos, aire acondicionado, comunidad incluida. Reactivado/disponible en Alquiler Seguro, Idealista, Fotocasa, Yaencontre, Enalquiler e Indomio.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "NUEVO"
     },
     {
       "id": "sevilla-los-pajaritos-gorrion-750",
@@ -129,7 +221,25 @@
       "estado": "ACTIVO"
     }
   ],
-  "retirados": [],
+  "retirados": [
+    {
+      "id": "sevilla-padre-pio-villaverde-650",
+      "titulo": "Bajo interior de 2 habitaciones en Palmete - Padre Pío",
+      "portal": "Idealista",
+      "ubicacion": "Calle Villaverde, Padre Pío - Palmete, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Padre Pío - Palmete (Calle Villaverde)",
+      "nivel_seguridad": 4,
+      "precio_mensual_eur": 650,
+      "habitaciones": 2,
+      "metros_m2": 50,
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "fecha_retirada": "2026-12-22",
+      "motivo_retirada": "Ya no aparece activo en Idealista ni en otros portales (referencia 1491769497 dada de baja o alquilada).",
+      "estado": "RETIRADO"
+    }
+  ],
   "descartados": [
     {
       "titulo": "Piso Calle 28 de Febrero (Brenes)",
@@ -150,22 +260,28 @@
       "motivo": "Excluido por ser alquiler de temporada."
     },
     {
-      "titulo": "Piso Calle Miguel Ángel (Bellavista, Sevilla)",
+      "titulo": "Piso Calle Miguel Ángel (Bellavista, Sevilla, Idealista)",
       "precio_eur": 750,
       "habitaciones": 2,
-      "motivo": "Excluido provisionalmente: anuncios similares en esa calle se ofertan como temporada / sin mascotas. Vigilar por si entra como vivienda habitual con mascotas (Bellavista es Nivel 2)."
+      "motivo": "Excluido por ser alquiler de temporada (confirmado en Idealista; además habitualmente sin mascotas). Vigilar por si entra como vivienda habitual con mascotas (Bellavista es Nivel 2)."
+    },
+    {
+      "titulo": "Piso Av. / Costanilla Doctor Fedriani (Macarena, Sevilla, 62 m², Live4Life / Enalquiler / Indomio)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Excluido por ser alquiler de temporada (estudiantes/personal sanitario) y prohibir mascotas en esa modalidad."
     },
     {
       "titulo": "Piso Av. Doctor Fedriani (Macarena, Sevilla, Alquiler Seguro Ref. 4101-001773)",
       "precio_eur": 675,
       "habitaciones": 2,
-      "motivo": "Ya no disponible / alquilado en Alquiler Seguro (y anuncios equivalentes en la misma vía restringen mascotas)."
+      "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
     },
     {
-      "titulo": "Piso Calle Pintarroja (San Jerónimo, Sevilla, Alquiler Seguro Ref. 4101-001772)",
-      "precio_eur": 795,
-      "habitaciones": 2,
-      "motivo": "Ya no disponible / alquilado según Alquiler Seguro."
+      "titulo": "Piso Calle Juan Talavera Heredia (Cerro del Águila, Sevilla, 73 m², Wolo)",
+      "precio_eur": 780,
+      "habitaciones": 3,
+      "motivo": "Ya figura Alquilado en Wolo (wolorent.com)."
     },
     {
       "titulo": "Piso Plaza San Martín de Porres (Triana, Sevilla, Zazume)",
@@ -180,7 +296,7 @@
       "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
     },
     {
-      "titulo": "Piso Av. de la Cruz Roja (Macarena, Sevilla, Alquiler Seguro)",
+      "titulo": "Av. de la Cruz Roja (Macarena, Sevilla, Alquiler Seguro)",
       "precio_eur": 750,
       "habitaciones": 2,
       "motivo": "Ya no disponible / alquilado en Alquiler Seguro (referencias de 750 € y 780 €)."
@@ -208,6 +324,18 @@
       "precio_eur": 830,
       "habitaciones": 3,
       "motivo": "Excluido por precio (>= 800 €)."
+    },
+    {
+      "titulo": "Piso Barriada de la Paz (Brenes, Habitaclia, 95 m²)",
+      "precio_eur": 850,
+      "habitaciones": 4,
+      "motivo": "Excluido por precio (>= 800 €)."
+    },
+    {
+      "titulo": "Casa Calle Real (Brenes, Habitaclia, 200 m²)",
+      "precio_eur": 900,
+      "habitaciones": 3,
+      "motivo": "Excluido por precio (>= 800 €) y por ser alquiler temporal."
     },
     {
       "titulo": "Chalet adosado Calle Pablo Casals (Brenes, Sorte Inmobiliaria Ref. 336)",
