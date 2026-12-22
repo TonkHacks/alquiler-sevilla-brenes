@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T22:18:00+01:00",
+  "ultima_actualizacion": "2026-12-22T22:21:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -54,29 +54,6 @@
       "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia 5+ años).",
       "condiciones_especiales": "Bajo exterior con entrada independiente desde la calle, 2 dormitorios + 1 despacho, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles). Comunidad y agua incluidas según anuncio (también indexado en Indomio, Pisos.com, Yaencontre, Enalquiler y Mitula).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/triana/",
-      "enlace_tipo": "busqueda_portal",
-      "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
-      "estado": "ACTIVO"
-    },
-    {
-      "id": "brenes-av-constitucion-550",
-      "titulo": "Piso amueblado cerca de estación de tren y autobús (2 hab.)",
-      "portal": "Fotocasa",
-      "ubicacion": "Avenida de la Constitución, 44, Brenes, Sevilla",
-      "municipio": "Brenes",
-      "barrio_o_calle": "Avenida de la Constitución, 44 (entorno estación)",
-      "nivel_seguridad": 3,
-      "justificacion_seguridad": "Brenes es una localidad generalmente tranquila de la Vega del Guadalquivir, pero en 2025-ene 2026 la Guardia Civil registró asaltos y robos violentos con tirón en el entorno de la estación de tren (próxima a Av. de la Constitución). Precaución estándar en horario nocturno.",
-      "precio_mensual_eur": 550,
-      "habitaciones": 2,
-      "banos": 1,
-      "metros_m2": 77,
-      "fianza": "1 mes legal obligatorio (550 € aprox.); solicitan últimas nóminas.",
-      "mascotas": "No indicado — preguntar.",
-      "tipo_contrato": "No marcado como temporada (confirmar contrato habitual LAU y ausencia de permanencia 5+ años).",
-      "condiciones_especiales": "2ª planta amueblada lista para entrar a vivir, anunciada también en Habitaclia, Waa2 y Rentumo (particulares). Muy bien comunicada con Cercanías y autobús a Sevilla.",
-      "enlace": "https://www.fotocasa.es/es/alquiler/viviendas/brenes/todas-las-zonas/l",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
@@ -268,6 +245,23 @@
     }
   ],
   "retirados": [
+    {
+      "id": "brenes-av-constitucion-550",
+      "titulo": "Piso amueblado cerca de estación de tren y autobús (2 hab.)",
+      "portal": "Fotocasa",
+      "ubicacion": "Avenida de la Constitución, 44, Brenes, Sevilla",
+      "municipio": "Brenes",
+      "barrio_o_calle": "Avenida de la Constitución, 44 (entorno estación)",
+      "nivel_seguridad": 3,
+      "precio_mensual_eur": 550,
+      "habitaciones": 2,
+      "metros_m2": 77,
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "fecha_retirada": "2026-12-22",
+      "motivo_retirada": "Ya no aparece activo en Fotocasa ni en Habitaclia (solo permanecía cacheado en agregadores secundarios como Waa2/Rentumo; retirado o alquilado).",
+      "estado": "RETIRADO"
+    },
     {
       "id": "sevilla-padre-pio-villaverde-650",
       "titulo": "Bajo interior de 2 habitaciones en Palmete - Padre Pío",
