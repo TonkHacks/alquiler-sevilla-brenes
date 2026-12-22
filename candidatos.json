@@ -1,0 +1,170 @@
+{
+  "ultima_actualizacion": "2026-12-22T01:02:00+01:00",
+  "criterios": {
+    "precio_max_eur_exclusivo": 800,
+    "habitaciones_min": 2,
+    "ubicaciones": [
+      "Brenes",
+      "Sevilla"
+    ],
+    "mascotas": "Incluir si permite o si no se indica (marcando preguntar); excluir solo si prohíbe explícitamente.",
+    "excluir_temporada": true,
+    "excluir_larga_duracion_5_mas_anos": "Se incluyen contratos estándar de vivienda habitual LAU (1 año prorrogable) y se excluyen los que exijan compromiso/permanencia obligatoria de 5 o más años.",
+    "prioridad": "Nivel de seguridad ascendente (1 mejor -> 5 evitar), luego precio ascendente."
+  },
+  "candidatos": [
+    {
+      "id": "brenes-pablo-iglesias-650",
+      "titulo": "Casa independiente en planta baja (3 hab., patio y lavadero)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Pablo Iglesias s/n (cerca CEIP Manuel de Falla y estación), Brenes, Sevilla",
+      "municipio": "Brenes",
+      "barrio_o_calle": "Calle Pablo Iglesias (entorno estación / CEIP Manuel de Falla)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Brenes es una localidad generalmente tranquila de la Vega del Guadalquivir, pero en 2025-ene 2026 se registraron asaltos/tirones violentos (incluido entorno de la estación de tren) atendidos por Guardia Civil. Conviene valorar la calle concreta en visita.",
+      "precio_mensual_eur": 650,
+      "habitaciones": 3,
+      "banos": 1,
+      "metros_m2": 120,
+      "fianza": "1 mes legal obligatorio (650 € aprox.); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar (al tener patio y ser planta baja suele ser más negociable).",
+      "tipo_contrato": "Vivienda habitual (no marcado como temporada; confirmar que no exija permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "Casa equipada en planta baja con patio y lavadero. Nota: vista también indexada en Trovit en torno a 600 €/mes (confirmar precio final al contactar).",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/brenes-sevilla/?ordenado-por=precios-desc",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-san-jeronimo-mejillon-700",
+      "titulo": "Piso reformado exterior de larga duración (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Mejillón, San Jerónimo, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "San Jerónimo (Calle Mejillón)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Barrio residencial tranquilo en la ribera norte, sin focos de alta conflictividad estructural; quejas vecinales puntuales por hurtos menores o vandalismo de periferia.",
+      "precio_mensual_eur": 700,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 60,
+      "fianza": "1 mes legal obligatorio (700 € aprox.); confirmar si piden garantías adicionales o aval.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Larga duración / vivienda habitual (no temporada; confirmar ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "3ª planta sin ascensor, reformado, comunidad habitualmente incluida (confirmar en anuncio).",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-macarena-sor-francisca-dorotea-750",
+      "titulo": "Piso amueblado junto al Hospital Virgen Macarena (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Sor Francisca Dorotea (Pío XII / Cruz Roja / Macarena), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Macarena — Pío XII (Calle Sor Francisca Dorotea)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Zona muy consolidada y bien comunicada junto al Hospital Virgen Macarena. Operativos policiales rutinarios en el distrito Macarena para prevención de hurtos/reyertas puntuales; sin exclusión severa.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 80,
+      "fianza": "1 mes legal obligatorio (750 €); si lo gestiona Alquiler Seguro u otra agencia suelen pedir solvencia/nóminas y posible garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración exacta y no permanencia 5+ años).",
+      "condiciones_especiales": "1ª planta sin ascensor, exterior, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-padre-pio-villaverde-650",
+      "titulo": "Bajo interior de 2 habitaciones en Palmete - Padre Pío",
+      "portal": "Idealista",
+      "ubicacion": "Calle Villaverde, Padre Pío - Palmete, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Padre Pío - Palmete (Calle Villaverde)",
+      "nivel_seguridad": 4,
+      "justificacion_seguridad": "Zona de baja renta media (INE) con denuncias vecinales por okupaciones ilegales, robos en garajes/trasteros y operaciones policiales en el eje La Negrilla - Palmete - Padre Pío.",
+      "precio_mensual_eur": 650,
+      "habitaciones": 2,
+      "banos": null,
+      "metros_m2": 50,
+      "fianza": "1 mes legal obligatorio (650 €); confirmar garantías adicionales.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "No marcado como temporada (confirmar duración exacta).",
+      "condiciones_especiales": "Bajo interior. Revisar iluminación, ventilación y seguridad del bloque antes de reservar.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-los-pajaritos-gorrion-750",
+      "titulo": "Piso exterior de 2 hab. cerca de metro 1º de Mayo",
+      "portal": "Idealista",
+      "ubicacion": "Calle Gorrión, Los Pajaritos / Amate, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Los Pajaritos / Tres Barrios-Amate (Calle Gorrión)",
+      "nivel_seguridad": 5,
+      "justificacion_seguridad": "ALERTA DE SEGURIDAD: Los Pajaritos / Tres Barrios-Amate figura de forma reiterada entre las zonas de menor renta media de España (INE) y mayor vulnerabilidad/conflictividad social (hurtos, vandalismo, reyertas).",
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "banos": null,
+      "metros_m2": 55,
+      "fianza": "1 mes (750 €).",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Particular; no marcado como temporada (confirmar duración).",
+      "condiciones_especiales": "3ª planta sin ascensor, exterior, cerca de metro 1º de Mayo y CC Los Arcos. Se mantiene solo por cumplir precio/hab. con aviso explícito de zona conflictiva.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "ACTIVO"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Piso Calle 28 de Febrero (Brenes)",
+      "precio_eur": 450,
+      "habitaciones": 2,
+      "motivo": "Excluido por ser alquiler de temporada (profesores/trabajadores desplazados)."
+    },
+    {
+      "titulo": "Casa/Piso Calle Carmen Gaona 'La del Petro' (Brenes, Zazume)",
+      "precio_eur": 795,
+      "habitaciones": 3,
+      "motivo": "Excluido por contrato de 5 años y prohibición explícita de mascotas (además exige 1 mes fianza + 1 mes garantía adicional + seguro RC)."
+    },
+    {
+      "titulo": "Piso Calle Miguel Ángel (Bellavista, Sevilla)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Excluido provisionalmente: anuncios similares en esa calle se ofertan como temporada / sin mascotas. Vigilar por si entra como vivienda habitual con mascotas (Bellavista es Nivel 2)."
+    },
+    {
+      "titulo": "Piso Paseo José Fernández Vega (Brenes, Sorte Inmobiliaria Ref. 340)",
+      "precio_eur": 830,
+      "habitaciones": 3,
+      "motivo": "Excluido por precio (>= 800 €)."
+    },
+    {
+      "titulo": "Chalet adosado Calle Pablo Casals (Brenes, Sorte Inmobiliaria Ref. 336)",
+      "precio_eur": 930,
+      "habitaciones": 3,
+      "motivo": "Excluido por precio (>= 800 €)."
+    },
+    {
+      "titulo": "Chalet adosado Calle Cabo Maqueda (Brenes, Sorte Inmobiliaria Ref. 335)",
+      "precio_eur": 1050,
+      "habitaciones": 5,
+      "motivo": "Excluido por precio (>= 800 €)."
+    }
+  ]
+}

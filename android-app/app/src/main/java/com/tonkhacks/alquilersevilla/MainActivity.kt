@@ -1,0 +1,275 @@
+package com.tonkhacks.alquilersevilla
+
+import android.Manifest
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.view.View
+import android.widget.HorizontalScrollView
+import android.widget.TextView
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.bottomnavigation.BottomNavigationView
+import com.google.android.material.chip.Chip
+import java.util.concurrent.Executors
+
+class MainActivity : AppCompatActivity() {
+
+    private lateinit var tvStatusBar: TextView
+    private lateinit var filterScroll: HorizontalScrollView
+    private lateinit var chipAll: Chip
+    private lateinit var chipBrenes: Chip
+    private lateinit var chipSevilla: Chip
+    private lateinit var chipHideRisky: Chip
+    private lateinit var swipeRefresh: SwipeRefreshLayout
+    private lateinit var recyclerView: RecyclerView
+    private lateinit var bottomNav: BottomNavigationView
+
+    private lateinit var candidateAdapter: CandidateAdapter
+    private lateinit var safetyAdapter: SafetyAdapter
+    private lateinit var portalAdapter: PortalAdapter
+    private lateinit var discardedAdapter: DiscardedAdapter
+
+    private var payload: ListingPayload = ListingPayload("", emptyList(), emptyList())
+    private var currentTabId: Int = R.id.nav_candidates
+
+    private val executor = Executors.newSingleThreadExecutor()
+    private val mainHandler = Handler(Looper.getMainLooper())
+
+    private val notificationPermissionLauncher =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            if (!granted) {
+                Toast.makeText(
+                    this,
+                    "Puedes activar las notificaciones más tarde en Ajustes para recibir avisos cada 6h.",
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+        }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        NotificationHelper.ensureChannel(this)
+        requestNotificationPermissionIfNeeded()
+        SyncWorker.schedulePeriodicSync(this)
+
+        val toolbar: MaterialToolbar = findViewById(R.id.topAppBar)
+        tvStatusBar = findViewById(R.id.tvStatusBar)
+        filterScroll = findViewById(R.id.filterScroll)
+        chipAll = findViewById(R.id.chipAll)
+        chipBrenes = findViewById(R.id.chipBrenes)
+        chipSevilla = findViewById(R.id.chipSevilla)
+        chipHideRisky = findViewById(R.id.chipHideRisky)
+        swipeRefresh = findViewById(R.id.swipeRefresh)
+        recyclerView = findViewById(R.id.recyclerView)
+        bottomNav = findViewById(R.id.bottomNav)
+
+        recyclerView.layoutManager = LinearLayoutManager(this)
+
+        candidateAdapter = CandidateAdapter(
+            items = emptyList(),
+            onOpenClick = { openUrl(it.enlace) },
+            onShareClick = { shareCandidate(it) }
+        )
+        safetyAdapter = SafetyAdapter(Repository.getSafetyTiers())
+        portalAdapter = PortalAdapter(Repository.getPortals()) { openUrl(it.url) }
+        discardedAdapter = DiscardedAdapter(emptyList())
+
+        payload = Repository.loadLocalPayload(this)
+        renderCurrentTab()
+        updateStatusBar(prefix = null)
+
+        toolbar.setOnMenuItemClickListener { item ->
+            when (item.itemId) {
+                R.id.action_refresh -> {
+                    syncNow()
+                    true
+                }
+                R.id.action_test_notification -> {
+                    val sent = NotificationHelper.showTestNotification(this)
+                    if (!sent) {
+                        requestNotificationPermissionIfNeeded()
+                        Toast.makeText(this, "Activa el permiso de notificaciones para probarlo.", Toast.LENGTH_SHORT).show()
+                    }
+                    true
+                }
+                else -> false
+            }
+        }
+
+        swipeRefresh.setOnRefreshListener { syncNow() }
+
+        chipAll.setOnClickListener {
+            chipAll.isChecked = true
+            chipBrenes.isChecked = false
+            chipSevilla.isChecked = false
+            applyCandidateFilters()
+        }
+        chipBrenes.setOnClickListener {
+            if (chipBrenes.isChecked) {
+                chipAll.isChecked = false
+                chipSevilla.isChecked = false
+            } else if (!chipSevilla.isChecked) {
+                chipAll.isChecked = true
+            }
+            applyCandidateFilters()
+        }
+        chipSevilla.setOnClickListener {
+            if (chipSevilla.isChecked) {
+                chipAll.isChecked = false
+                chipBrenes.isChecked = false
+            } else if (!chipBrenes.isChecked) {
+                chipAll.isChecked = true
+            }
+            applyCandidateFilters()
+        }
+        chipHideRisky.setOnClickListener { applyCandidateFilters() }
+
+        bottomNav.setOnItemSelectedListener { item ->
+            currentTabId = item.itemId
+            renderCurrentTab()
+            true
+        }
+
+        // Silent background refresh on startup
+        syncNow(silent = true)
+    }
+
+    private fun renderCurrentTab() {
+        when (currentTabId) {
+            R.id.nav_candidates -> {
+                filterScroll.visibility = View.VISIBLE
+                recyclerView.adapter = candidateAdapter
+                applyCandidateFilters()
+            }
+            R.id.nav_safety -> {
+                filterScroll.visibility = View.GONE
+                recyclerView.adapter = safetyAdapter
+            }
+            R.id.nav_portals -> {
+                filterScroll.visibility = View.GONE
+                recyclerView.adapter = portalAdapter
+            }
+            R.id.nav_discarded -> {
+                filterScroll.visibility = View.GONE
+                recyclerView.adapter = discardedAdapter
+                discardedAdapter.update(payload.descartados)
+            }
+        }
+    }
+
+    private fun applyCandidateFilters() {
+        val filtered = payload.candidatos.filter { c ->
+            val cityOk = when {
+                chipBrenes.isChecked -> c.municipio.equals("Brenes", ignoreCase = true)
+                chipSevilla.isChecked -> c.municipio.equals("Sevilla", ignoreCase = true)
+                else -> true
+            }
+            val safetyOk = if (chipHideRisky.isChecked) c.nivelSeguridad <= 3 else true
+            cityOk && safetyOk
+        }
+        candidateAdapter.update(filtered)
+    }
+
+    private fun syncNow(silent: Boolean = false) {
+        if (!silent) swipeRefresh.isRefreshing = true
+        executor.execute {
+            try {
+                val result = Repository.fetchRemoteAndCompare(applicationContext)
+                mainHandler.post {
+                    swipeRefresh.isRefreshing = false
+                    payload = result.payload
+                    discardedAdapter.update(payload.descartados)
+                    if (currentTabId == R.id.nav_candidates) applyCandidateFilters()
+
+                    if (result.newCandidates.isNotEmpty()) {
+                        NotificationHelper.showNewMatchNotification(this, result.newCandidates)
+                        updateStatusBar("${result.newCandidates.size} nuevo(s) piso(s) detectado(s)")
+                    } else {
+                        updateStatusBar(if (silent) null else "Lista actualizada (sin nuevos matches)")
+                    }
+                }
+            } catch (e: Exception) {
+                mainHandler.post {
+                    swipeRefresh.isRefreshing = false
+                    if (!silent) {
+                        Toast.makeText(
+                            this,
+                            "No se pudo conectar para actualizar (${e.message ?: "error de red"}).",
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                    updateStatusBar("Mostrando copia local")
+                }
+            }
+        }
+    }
+
+    private fun updateStatusBar(prefix: String?) {
+        val syncText = Repository.getLastSyncText(this)
+        val count = payload.candidatos.size
+        val base = if (!syncText.isNullOrBlank()) {
+            "$count pisos · Última sync: $syncText · Auto cada 6h"
+        } else {
+            "$count pisos cargados · Auto cada 6h"
+        }
+        tvStatusBar.text = if (!prefix.isNullOrBlank()) "$prefix · $base" else base
+    }
+
+    private fun openUrl(url: String) {
+        if (url.isBlank()) return
+        try {
+            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
+            startActivity(intent)
+        } catch (_: Exception) {
+            Toast.makeText(this, "No se pudo abrir el enlace.", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun shareCandidate(item: Candidate) {
+        val text = buildString {
+            appendLine("${item.titulo}")
+            appendLine("${item.ubicacion}")
+            appendLine("Precio: ${item.precioMensualEur} €/mes · ${item.habitaciones} hab." +
+                (item.metrosM2?.let { " · $it m²" } ?: ""))
+            appendLine("Seguridad: Nivel ${item.nivelSeguridad}/5")
+            appendLine("Fianza: ${item.fianza}")
+            appendLine("Mascotas: ${item.mascotas}")
+            appendLine("Enlace: ${item.enlace}")
+        }
+        val intent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TEXT, text.trim())
+        }
+        startActivity(Intent.createChooser(intent, "Compartir piso"))
+    }
+
+    private fun requestNotificationPermissionIfNeeded() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            val granted = ContextCompat.checkSelfPermission(
+                this,
+                Manifest.permission.POST_NOTIFICATIONS
+            ) == PackageManager.PERMISSION_GRANTED
+            if (!granted) {
+                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+            }
+        }
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        executor.shutdown()
+    }
+}

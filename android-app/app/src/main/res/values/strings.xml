@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alquiler SVQ/Brenes</string>
+    <string name="tab_candidates">Candidatos</string>
+    <string name="tab_safety">Seguridad</string>
+    <string name="tab_portals">Portales</string>
+    <string name="tab_discarded">Descartados</string>
+    <string name="action_refresh">Actualizar</string>
+    <string name="action_test_notification">Probar aviso</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_brenes">Brenes</string>
+    <string name="filter_sevilla">Sevilla</string>
+    <string name="filter_hide_risky">Ocultar Nivel 4-5</string>
+    <string name="btn_view_listing">Ver anuncio</string>
+    <string name="btn_share">Compartir</string>
+    <string name="btn_open_portal">Abrir</string>
+    <string name="notif_channel_name">Nuevos pisos encontrados</string>
+    <string name="notif_channel_desc">Avisos cada 6 horas cuando aparecen nuevos pisos en Brenes o Sevilla que cumplen tus criterios.</string>
+</resources>
