@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T22:07:32+01:00",
+  "ultima_actualizacion": "2026-12-22T22:18:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -34,7 +34,7 @@
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-triana-tadeo-soler-790",
@@ -144,7 +144,7 @@
       "fianza": "1 mes legal obligatorio (750 €); si lo gestiona agencia suelen pedir solvencia/nóminas y posible garantía adicional.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración exacta y no permanencia 5+ años).",
-      "condiciones_especiales": "1ª planta sin ascensor, exterior, amueblado, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Sigue indexado en Idealista y Fotocasa.",
+      "condiciones_especiales": "1ª planta sin ascensor, exterior, amueblado, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Sigue activo en Idealista, Habitaclia y Trovit (nota: en la web directa de Alquiler Seguro la Ref. 4101-000497 aparece como no disponible, confirmar vigencia al llamar).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -218,7 +218,7 @@
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-san-jeronimo-pintarroja-795",
@@ -388,6 +388,30 @@
       "precio_eur": 795,
       "habitaciones": 2,
       "motivo": "Ya figura alquilado en Housfy."
+    },
+    {
+      "titulo": "Piso Calle San Juan Bosco (Sevilla, Wolo)",
+      "precio_eur": 600,
+      "habitaciones": 2,
+      "motivo": "Ya figura Alquilado en Wolo (wolorent.com) y no admite mascotas."
+    },
+    {
+      "titulo": "Piso Calle San Vicente (Casco Antiguo, Sevilla, 47 m², Wolo)",
+      "precio_eur": 700,
+      "habitaciones": 2,
+      "motivo": "Ya figura Alquilado en Wolo (wolorent.com) y además prohíbe explícitamente mascotas ('no se admiten mascotas')."
+    },
+    {
+      "titulo": "Piso Av. del Romanticismo (Macarena / Cartuja, Sevilla, 90 m², Alquiler Seguro)",
+      "precio_eur": 795,
+      "habitaciones": 3,
+      "motivo": "Excluido por prohibición explícita de mascotas ('No se aceptan animales' en Alquiler Seguro)."
+    },
+    {
+      "titulo": "Piso Carretera de Carmona (Sevilla, 75 m², Alquiler Seguro)",
+      "precio_eur": 795,
+      "habitaciones": 3,
+      "motivo": "Ya figura no disponible en Alquiler Seguro y habitualmente no admite animales."
     },
     {
       "titulo": "Piso Calle José Hernández Gan (San Pablo, Sevilla, Idealista)",
