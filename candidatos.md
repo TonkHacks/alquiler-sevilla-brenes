@@ -88,6 +88,12 @@
 
 ---
 
+## Salidos del mercado
+
+> *Ninguno ha salido del mercado todavía.*
+
+---
+
 ## Descartados / Observaciones de mercado
 
 | Inmueble | Precio | Hab. | Motivo de descarte |

@@ -129,6 +129,7 @@
       "estado": "ACTIVO"
     }
   ],
+  "retirados": [],
   "descartados": [
     {
       "titulo": "Piso Calle 28 de Febrero (Brenes)",

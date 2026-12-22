@@ -7,7 +7,9 @@ Esta guía está pensada para enviarla directamente a la otra persona. Solo llev
 ## Paso 1: Descargar la app
 En el **Samsung Galaxy S26**, abre este enlace directo (o instala el archivo `AlquilerSevillaBrenes.apk` si te lo pasan por WhatsApp/Quick Share):
 
-https://github.com/TonkHacks/alquiler-sevilla-brenes/releases/download/v1.0.0/AlquilerSevillaBrenes.apk
+https://github.com/TonkHacks/alquiler-sevilla-brenes/releases/latest/download/AlquilerSevillaBrenes.apk
+
+> *Si ya tenías instalada la versión 1.0.0, es recomendable desinstalarla antes de instalar la 1.1.0 para evitar conflictos.*
 
 ---
 
@@ -46,7 +48,7 @@ Cuando la app ya esté instalada:
 ---
 
 ## Qué incluye la app
-- **Candidatos**: Lista ordenada por nivel de seguridad (1–5) y precio, con filtros rápidos (**Todos**, **Brenes**, **Sevilla**, **Ocultar Nivel 4-5**), botón **Ver anuncio** y botón **Compartir** (ideal para enviar por WhatsApp).
+- **Candidatos**: Resumen superior siempre visible (**X nuevos · Y activos · Z salidos**), lista ordenada por nivel de seguridad (1–5) y precio, sección inferior de **Salidos del mercado** (`❌ RETIRADO` con fecha y motivo), filtros rápidos (**Todos**, **Nuevos**, **Salidos**, **Brenes**, **Sevilla**, **Ocultar Nivel 4-5**), botón **Ver anuncio** y botón **Compartir** (ideal para enviar por WhatsApp).
 - **Seguridad**: Explicación de los niveles 1 a 5 y los barrios de Sevilla y Brenes.
 - **Portales**: Accesos directos a los buscadores prefiltrados de Brenes y Sevilla.
 - **Descartados**: Inmuebles excluidos (temporada, 5+ años, sin mascotas o ≥800 €) con el motivo.

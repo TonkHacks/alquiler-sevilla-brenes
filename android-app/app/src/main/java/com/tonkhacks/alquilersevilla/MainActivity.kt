@@ -28,6 +28,8 @@ class MainActivity : AppCompatActivity() {
     private lateinit var tvStatusBar: TextView
     private lateinit var filterScroll: HorizontalScrollView
     private lateinit var chipAll: Chip
+    private lateinit var chipOnlyNew: Chip
+    private lateinit var chipOnlyRetired: Chip
     private lateinit var chipBrenes: Chip
     private lateinit var chipSevilla: Chip
     private lateinit var chipHideRisky: Chip
@@ -40,7 +42,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var portalAdapter: PortalAdapter
     private lateinit var discardedAdapter: DiscardedAdapter
 
-    private var payload: ListingPayload = ListingPayload("", emptyList(), emptyList())
+    private var payload: ListingPayload = ListingPayload("", emptyList(), emptyList(), emptyList())
     private var currentTabId: Int = R.id.nav_candidates
 
     private val executor = Executors.newSingleThreadExecutor()
@@ -69,6 +71,8 @@ class MainActivity : AppCompatActivity() {
         tvStatusBar = findViewById(R.id.tvStatusBar)
         filterScroll = findViewById(R.id.filterScroll)
         chipAll = findViewById(R.id.chipAll)
+        chipOnlyNew = findViewById(R.id.chipOnlyNew)
+        chipOnlyRetired = findViewById(R.id.chipOnlyRetired)
         chipBrenes = findViewById(R.id.chipBrenes)
         chipSevilla = findViewById(R.id.chipSevilla)
         chipHideRisky = findViewById(R.id.chipHideRisky)
@@ -113,16 +117,36 @@ class MainActivity : AppCompatActivity() {
 
         chipAll.setOnClickListener {
             chipAll.isChecked = true
+            chipOnlyNew.isChecked = false
+            chipOnlyRetired.isChecked = false
             chipBrenes.isChecked = false
             chipSevilla.isChecked = false
+            applyCandidateFilters()
+        }
+        chipOnlyNew.setOnClickListener {
+            if (chipOnlyNew.isChecked) {
+                chipAll.isChecked = false
+                chipOnlyRetired.isChecked = false
+            } else {
+                ensureAllCheckedIfNone()
+            }
+            applyCandidateFilters()
+        }
+        chipOnlyRetired.setOnClickListener {
+            if (chipOnlyRetired.isChecked) {
+                chipAll.isChecked = false
+                chipOnlyNew.isChecked = false
+            } else {
+                ensureAllCheckedIfNone()
+            }
             applyCandidateFilters()
         }
         chipBrenes.setOnClickListener {
             if (chipBrenes.isChecked) {
                 chipAll.isChecked = false
                 chipSevilla.isChecked = false
-            } else if (!chipSevilla.isChecked) {
-                chipAll.isChecked = true
+            } else {
+                ensureAllCheckedIfNone()
             }
             applyCandidateFilters()
         }
@@ -130,8 +154,8 @@ class MainActivity : AppCompatActivity() {
             if (chipSevilla.isChecked) {
                 chipAll.isChecked = false
                 chipBrenes.isChecked = false
-            } else if (!chipBrenes.isChecked) {
-                chipAll.isChecked = true
+            } else {
+                ensureAllCheckedIfNone()
             }
             applyCandidateFilters()
         }
@@ -143,8 +167,13 @@ class MainActivity : AppCompatActivity() {
             true
         }
 
-        // Silent background refresh on startup
         syncNow(silent = true)
+    }
+
+    private fun ensureAllCheckedIfNone() {
+        if (!chipOnlyNew.isChecked && !chipOnlyRetired.isChecked && !chipBrenes.isChecked && !chipSevilla.isChecked) {
+            chipAll.isChecked = true
+        }
     }
 
     private fun renderCurrentTab() {
@@ -171,16 +200,40 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun applyCandidateFilters() {
-        val filtered = payload.candidatos.filter { c ->
-            val cityOk = when {
-                chipBrenes.isChecked -> c.municipio.equals("Brenes", ignoreCase = true)
-                chipSevilla.isChecked -> c.municipio.equals("Sevilla", ignoreCase = true)
+        val filterCity: (String) -> Boolean = { municipio ->
+            when {
+                chipBrenes.isChecked -> municipio.equals("Brenes", ignoreCase = true)
+                chipSevilla.isChecked -> municipio.equals("Sevilla", ignoreCase = true)
                 else -> true
             }
-            val safetyOk = if (chipHideRisky.isChecked) c.nivelSeguridad <= 3 else true
-            cityOk && safetyOk
         }
-        candidateAdapter.update(filtered)
+        val filterSafety: (Int) -> Boolean = { nivel ->
+            if (chipHideRisky.isChecked) nivel <= 3 else true
+        }
+
+        val items = mutableListOf<MarketListItem>()
+        if (chipOnlyRetired.isChecked) {
+            val retired = payload.retirados.filter { filterCity(it.municipio) && filterSafety(it.nivelSeguridad) }
+            items.add(MarketListItem.SectionHeader("Salidos del mercado (${retired.size})"))
+            retired.forEach { items.add(MarketListItem.RetiredItem(it)) }
+        } else {
+            val active = payload.candidatos.filter { c ->
+                val cityOk = filterCity(c.municipio)
+                val safetyOk = filterSafety(c.nivelSeguridad)
+                val newOk = if (chipOnlyNew.isChecked) c.estado.equals("NUEVO", ignoreCase = true) else true
+                cityOk && safetyOk && newOk
+            }
+            active.forEach { items.add(MarketListItem.ActiveItem(it)) }
+
+            if (!chipOnlyNew.isChecked) {
+                val retired = payload.retirados.filter { filterCity(it.municipio) && filterSafety(it.nivelSeguridad) }
+                if (retired.isNotEmpty()) {
+                    items.add(MarketListItem.SectionHeader("Salidos del mercado (${retired.size})"))
+                    retired.forEach { items.add(MarketListItem.RetiredItem(it)) }
+                }
+            }
+        }
+        candidateAdapter.update(items)
     }
 
     private fun syncNow(silent: Boolean = false) {
@@ -194,11 +247,19 @@ class MainActivity : AppCompatActivity() {
                     discardedAdapter.update(payload.descartados)
                     if (currentTabId == R.id.nav_candidates) applyCandidateFilters()
 
-                    if (result.newCandidates.isNotEmpty()) {
-                        NotificationHelper.showNewMatchNotification(this, result.newCandidates)
-                        updateStatusBar("${result.newCandidates.size} nuevo(s) piso(s) detectado(s)")
+                    val hasChanges = result.newCandidates.isNotEmpty() || result.newlyRetired.isNotEmpty()
+                    if (hasChanges) {
+                        NotificationHelper.showMarketChangesNotification(
+                            this,
+                            result.newCandidates,
+                            result.newlyRetired
+                        )
+                        val msgParts = mutableListOf<String>()
+                        if (result.newCandidates.isNotEmpty()) msgParts.add("${result.newCandidates.size} nuevo(s)")
+                        if (result.newlyRetired.isNotEmpty()) msgParts.add("${result.newlyRetired.size} salido(s)")
+                        updateStatusBar(msgParts.joinToString(", "))
                     } else {
-                        updateStatusBar(if (silent) null else "Lista actualizada (sin nuevos matches)")
+                        updateStatusBar(if (silent) null else "Sin cambios")
                     }
                 }
             } catch (e: Exception) {
@@ -211,7 +272,7 @@ class MainActivity : AppCompatActivity() {
                             Toast.LENGTH_SHORT
                         ).show()
                     }
-                    updateStatusBar("Mostrando copia local")
+                    updateStatusBar("Copia local")
                 }
             }
         }
@@ -219,11 +280,14 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateStatusBar(prefix: String?) {
         val syncText = Repository.getLastSyncText(this)
-        val count = payload.candidatos.size
+        val newCount = payload.candidatos.count { it.estado.equals("NUEVO", ignoreCase = true) }
+        val activeCount = payload.candidatos.size - newCount
+        val retiredCount = payload.retirados.size
+        val summary = "$newCount nuevos · $activeCount activos · $retiredCount salidos"
         val base = if (!syncText.isNullOrBlank()) {
-            "$count pisos · Última sync: $syncText · Auto cada 6h"
+            "$summary · Sync: $syncText · Auto 6h"
         } else {
-            "$count pisos cargados · Auto cada 6h"
+            "$summary · Auto 6h"
         }
         tvStatusBar.text = if (!prefix.isNullOrBlank()) "$prefix · $base" else base
     }
@@ -242,6 +306,7 @@ class MainActivity : AppCompatActivity() {
         val text = buildString {
             appendLine("${item.titulo}")
             appendLine("${item.ubicacion}")
+            appendLine("Estado: ${item.estado}")
             appendLine("Precio: ${item.precioMensualEur} €/mes · ${item.habitaciones} hab." +
                 (item.metrosM2?.let { " · $it m²" } ?: ""))
             appendLine("Seguridad: Nivel ${item.nivelSeguridad}/5")

@@ -18,8 +18,12 @@ class SyncWorker(
     override fun doWork(): Result {
         return try {
             val sync = Repository.fetchRemoteAndCompare(applicationContext)
-            if (sync.newCandidates.isNotEmpty()) {
-                NotificationHelper.showNewMatchNotification(applicationContext, sync.newCandidates)
+            if (sync.newCandidates.isNotEmpty() || sync.newlyRetired.isNotEmpty()) {
+                NotificationHelper.showMarketChangesNotification(
+                    applicationContext,
+                    sync.newCandidates,
+                    sync.newlyRetired
+                )
             }
             Result.success()
         } catch (_: Exception) {

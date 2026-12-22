@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tvSectionHeader"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    android:paddingHorizontal="4dp"
+    android:text="Salidos del mercado (0)"
+    android:textColor="@color/retired_accent"
+    android:textSize="14sp"
+    android:textStyle="bold" />

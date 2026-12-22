@@ -52,6 +52,20 @@
                 android:text="@string/filter_all" />
 
             <com.google.android.material.chip.Chip
+                android:id="@+id/chipOnlyNew"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_only_new" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipOnlyRetired"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_retired" />
+
+            <com.google.android.material.chip.Chip
                 android:id="@+id/chipBrenes"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"

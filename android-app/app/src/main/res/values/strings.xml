@@ -8,6 +8,8 @@
     <string name="action_refresh">Actualizar</string>
     <string name="action_test_notification">Probar aviso</string>
     <string name="filter_all">Todos</string>
+    <string name="filter_only_new">Nuevos</string>
+    <string name="filter_retired">Salidos</string>
     <string name="filter_brenes">Brenes</string>
     <string name="filter_sevilla">Sevilla</string>
     <string name="filter_hide_risky">Ocultar Nivel 4-5</string>

@@ -43,14 +43,14 @@ jobs:
           name: AlquilerSevillaBrenes-apk
           path: AlquilerSevillaBrenes.apk
 
-      - name: Publish APK to GitHub Release v1.0.0
+      - name: Publish APK to GitHub Release v1.1.0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.0.0 >/dev/null 2>&1; then
-            gh release upload v1.0.0 AlquilerSevillaBrenes.apk --clobber
+          if gh release view v1.1.0 >/dev/null 2>&1; then
+            gh release upload v1.1.0 AlquilerSevillaBrenes.apk --clobber
           else
-            gh release create v1.0.0 AlquilerSevillaBrenes.apk \
-              --title "Alquiler Sevilla y Brenes v1.0.0" \
-              --notes "App Android nativa con sincronización automática cada 6 horas y notificaciones de nuevos pisos en Brenes y Sevilla (<800 €, ≥2 hab., priorizados por seguridad)."
+            gh release create v1.1.0 AlquilerSevillaBrenes.apk \
+              --title "Alquiler Sevilla y Brenes v1.1.0" \
+              --notes "v1.1.0: Seguimiento de nuevos (🆕 NUEVO) y salidos del mercado (❌ RETIRADO), resumen en la barra superior, filtros Nuevos/Salidos y notificaciones de cambios cada 6 horas."
           fi

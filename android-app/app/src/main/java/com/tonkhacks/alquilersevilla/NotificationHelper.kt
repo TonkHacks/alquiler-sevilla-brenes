@@ -40,25 +40,28 @@ object NotificationHelper {
         }
     }
 
-    fun showNewMatchNotification(context: Context, newCandidates: List<Candidate>) {
-        if (newCandidates.isEmpty() || !canNotify(context)) return
+    fun showMarketChangesNotification(
+        context: Context,
+        newCandidates: List<Candidate>,
+        newlyRetired: List<RetiredListing>
+    ) {
+        if ((newCandidates.isEmpty() && newlyRetired.isEmpty()) || !canNotify(context)) return
         ensureChannel(context)
 
-        val first = newCandidates.first()
-        val title = if (newCandidates.size == 1) {
-            "Nuevo piso: ${first.municipio} · ${first.precioMensualEur} €/mes"
-        } else {
-            "${newCandidates.size} nuevos pisos encontrados (Sevilla/Brenes)"
+        val titleParts = mutableListOf<String>()
+        if (newCandidates.isNotEmpty()) titleParts.add("${newCandidates.size} nuevo(s)")
+        if (newlyRetired.isNotEmpty()) titleParts.add("${newlyRetired.size} salido(s)")
+        val title = "Alquiler SVQ/Brenes: ${titleParts.joinToString(" · ")}"
+
+        val lines = mutableListOf<String>()
+        newCandidates.take(3).forEach {
+            lines.add("🆕 ${it.municipio} · ${it.precioMensualEur} € (Nivel ${it.nivelSeguridad})")
         }
-        val body = if (newCandidates.size == 1) {
-            "Nivel ${first.nivelSeguridad} · ${first.habitaciones} hab. · ${first.barrioOCalle}"
-        } else {
-            newCandidates.take(3).joinToString("\n") {
-                "• ${it.municipio} (${it.precioMensualEur} €, Nivel ${it.nivelSeguridad})"
-            }
+        newlyRetired.take(3).forEach {
+            lines.add("❌ Retirado: ${it.municipio} · ${it.precioMensualEur} €")
         }
 
-        postNotification(context, 1001, title, body)
+        postNotification(context, 1001, title, lines.joinToString("\n"))
     }
 
     fun showTestNotification(context: Context): Boolean {
@@ -68,7 +71,7 @@ object NotificationHelper {
             context,
             1002,
             "Aviso de prueba activado",
-            "Recibirás notificaciones aquí cuando aparezcan nuevos pisos en Sevilla o Brenes."
+            "Recibirás notificaciones cuando entren pisos nuevos o salgan del mercado en Sevilla o Brenes."
         )
         return true
     }

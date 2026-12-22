@@ -4,6 +4,9 @@ import android.content.Context
 import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 object Repository {
     const val REMOTE_JSON_URL =
@@ -12,6 +15,7 @@ object Repository {
     private const val PREFS_NAME = "alquiler_svq_prefs"
     private const val KEY_CACHED_JSON = "cached_json"
     private const val KEY_SEEN_IDS = "seen_ids"
+    private const val KEY_SEEN_RETIRED_IDS = "seen_retired_ids"
     private const val KEY_LAST_SYNC_TEXT = "last_sync_text"
 
     fun loadLocalPayload(context: Context): ListingPayload {
@@ -23,11 +27,17 @@ object Repository {
             context.assets.open("candidatos.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
         }
         val payload = parsePayload(raw)
+        val editor = prefs.edit()
+        var changed = false
         if (!prefs.contains(KEY_SEEN_IDS)) {
-            prefs.edit()
-                .putStringSet(KEY_SEEN_IDS, payload.candidatos.map { it.id }.toSet())
-                .apply()
+            editor.putStringSet(KEY_SEEN_IDS, payload.candidatos.map { it.id }.toSet())
+            changed = true
         }
+        if (!prefs.contains(KEY_SEEN_RETIRED_IDS)) {
+            editor.putStringSet(KEY_SEEN_RETIRED_IDS, payload.retirados.map { it.id }.toSet())
+            changed = true
+        }
+        if (changed) editor.apply()
         return payload
     }
 
@@ -37,6 +47,14 @@ object Repository {
     }
 
     fun fetchRemoteAndCompare(context: Context): SyncResult {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val previousRaw = prefs.getString(KEY_CACHED_JSON, null)
+        val previousCandidatesById = if (!previousRaw.isNullOrBlank()) {
+            runCatching { parsePayload(previousRaw).candidatos.associateBy { it.id } }.getOrDefault(emptyMap())
+        } else {
+            emptyMap()
+        }
+
         val urlWithTs = "$REMOTE_JSON_URL?t=${System.currentTimeMillis()}"
         val connection = (URL(urlWithTs).openConnection() as HttpURLConnection).apply {
             requestMethod = "GET"
@@ -57,9 +75,12 @@ object Repository {
         }
 
         val payload = parsePayload(body)
-        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
         val hasSeenBefore = prefs.contains(KEY_SEEN_IDS)
         val seenIds = prefs.getStringSet(KEY_SEEN_IDS, emptySet())?.toMutableSet() ?: mutableSetOf()
+        val seenRetiredIds = prefs.getStringSet(KEY_SEEN_RETIRED_IDS, emptySet())?.toMutableSet() ?: mutableSetOf()
+
+        val currentActiveIds = payload.candidatos.map { it.id }.toSet()
+        val today = SimpleDateFormat("yyyy-MM-dd", Locale("es", "ES")).format(Date())
 
         val newCandidates = if (hasSeenBefore) {
             payload.candidatos.filter { !seenIds.contains(it.id) }
@@ -67,18 +88,50 @@ object Repository {
             emptyList()
         }
 
-        seenIds.addAll(payload.candidatos.map { it.id })
+        val newlyRetired = if (hasSeenBefore) {
+            val fromArray = payload.retirados.filter { !seenRetiredIds.contains(it.id) }
+            val explicitIds = payload.retirados.map { it.id }.toSet()
+            val synthetic = previousCandidatesById.values
+                .filter { !currentActiveIds.contains(it.id) && !explicitIds.contains(it.id) && !seenRetiredIds.contains(it.id) }
+                .map { prev ->
+                    RetiredListing(
+                        id = prev.id,
+                        titulo = prev.titulo,
+                        portal = prev.portal,
+                        ubicacion = prev.ubicacion,
+                        municipio = prev.municipio,
+                        nivelSeguridad = prev.nivelSeguridad,
+                        precioMensualEur = prev.precioMensualEur,
+                        habitaciones = prev.habitaciones,
+                        metrosM2 = prev.metrosM2,
+                        fechaRetirada = today,
+                        motivoRetirada = "Ya no aparece en la lista activa",
+                        enlace = prev.enlace
+                    )
+                }
+            fromArray + synthetic
+        } else {
+            emptyList()
+        }
 
-        val nowLabel = java.text.SimpleDateFormat("dd/MM/yyyy HH:mm", java.util.Locale("es", "ES"))
-            .format(java.util.Date())
+        seenIds.addAll(currentActiveIds)
+        seenRetiredIds.addAll(payload.retirados.map { it.id })
+        seenRetiredIds.addAll(newlyRetired.map { it.id })
+
+        val nowLabel = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale("es", "ES")).format(Date())
 
         prefs.edit()
             .putString(KEY_CACHED_JSON, body)
             .putStringSet(KEY_SEEN_IDS, seenIds)
+            .putStringSet(KEY_SEEN_RETIRED_IDS, seenRetiredIds)
             .putString(KEY_LAST_SYNC_TEXT, nowLabel)
             .apply()
 
-        return SyncResult(payload = payload, newCandidates = newCandidates)
+        return SyncResult(
+            payload = payload,
+            newCandidates = newCandidates,
+            newlyRetired = newlyRetired
+        )
     }
 
     private fun parsePayload(rawJson: String): ListingPayload {
@@ -119,6 +172,31 @@ object Repository {
             }
         }
 
+        val retArray = root.optJSONArray("retirados")
+        val retirados = mutableListOf<RetiredListing>()
+        if (retArray != null) {
+            for (i in 0 until retArray.length()) {
+                val obj = retArray.getJSONObject(i)
+                val metros = if (obj.isNull("metros_m2")) null else obj.optInt("metros_m2")
+                retirados.add(
+                    RetiredListing(
+                        id = obj.optString("id", "ret-$i"),
+                        titulo = obj.optString("titulo"),
+                        portal = obj.optString("portal", ""),
+                        ubicacion = obj.optString("ubicacion", ""),
+                        municipio = obj.optString("municipio", ""),
+                        nivelSeguridad = obj.optInt("nivel_seguridad", 3),
+                        precioMensualEur = obj.optInt("precio_mensual_eur", 0),
+                        habitaciones = obj.optInt("habitaciones", 0),
+                        metrosM2 = metros,
+                        fechaRetirada = obj.optString("fecha_retirada", ""),
+                        motivoRetirada = obj.optString("motivo_retirada", "Ya no aparece activo en los portales"),
+                        enlace = obj.optString("enlace", "")
+                    )
+                )
+            }
+        }
+
         val discArray = root.optJSONArray("descartados")
         val descartados = mutableListOf<DiscardedListing>()
         if (discArray != null) {
@@ -136,9 +214,11 @@ object Repository {
         }
 
         val sorted = candidatos.sortedWith(compareBy<Candidate> { it.nivelSeguridad }.thenBy { it.precioMensualEur })
+        val sortedRetired = retirados.sortedByDescending { it.fechaRetirada }
         return ListingPayload(
             ultimaActualizacion = updated,
             candidatos = sorted,
+            retirados = sortedRetired,
             descartados = descartados
         )
     }
