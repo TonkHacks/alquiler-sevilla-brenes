@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T01:02:00+01:00",
+  "ultima_actualizacion": "2026-12-22T01:10:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -9,7 +9,7 @@
     ],
     "mascotas": "Incluir si permite o si no se indica (marcando preguntar); excluir solo si prohíbe explícitamente.",
     "excluir_temporada": true,
-    "excluir_larga_duracion_5_mas_anos": "Se incluyen contratos estándar de vivienda habitual LAU (1 año prorrogable) y se excluyen los que exijan compromiso/permanencia obligatoria de 5 o más años.",
+    "excluir_larga_duracion_5_mas_anos": "Se incluyen contratos estándar de vivienda habitual LAU (1 año prorrogable) y se excluyen los que exigen compromiso/permanencia obligatoria de 5 o más años.",
     "prioridad": "Nivel de seguridad ascendente (1 mejor -> 5 evitar), luego precio ascendente."
   },
   "candidatos": [
@@ -52,7 +52,7 @@
       "fianza": "1 mes legal obligatorio (700 € aprox.); confirmar si piden garantías adicionales o aval.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Larga duración / vivienda habitual (no temporada; confirmar ausencia de permanencia obligatoria 5+ años).",
-      "condiciones_especiales": "3ª planta sin ascensor, reformado, comunidad habitualmente incluida (confirmar en anuncio).",
+      "condiciones_especiales": "3ª planta exterior sin ascensor, cocina independiente, aire acondicionado y calefacción (ElCuarto Inmobiliaria). Confirmar si comunidad/agua están incluidas.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -75,7 +75,7 @@
       "fianza": "1 mes legal obligatorio (750 €); si lo gestiona Alquiler Seguro u otra agencia suelen pedir solvencia/nóminas y posible garantía adicional.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración exacta y no permanencia 5+ años).",
-      "condiciones_especiales": "1ª planta sin ascensor, exterior, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida.",
+      "condiciones_especiales": "1ª planta sin ascensor, exterior, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Nota de verificación: la Ref. 4101-000497 de Alquiler Seguro figura ya no disponible, aunque siguen indexadas referencias similares desde 750 €/mes en Idealista (confirmar disponibilidad y modalidad no temporal al contactar).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -90,7 +90,7 @@
       "municipio": "Sevilla",
       "barrio_o_calle": "Padre Pío - Palmete (Calle Villaverde)",
       "nivel_seguridad": 4,
-      "justificacion_seguridad": "Zona de baja renta media (INE) con denuncias vecinales por okupaciones ilegales, robos en garajes/trasteros y operaciones policiales en el eje La Negrilla - Palmete - Padre Pío.",
+      "justificacion_seguridad": "Zona de baja renta media (INE) con denuncias vecinales por okupaciones ilegales, robos en garajes/trasteros y operaciones policiales/persecuciones en el eje La Negrilla - Palmete - Padre Pío.",
       "precio_mensual_eur": 650,
       "habitaciones": 2,
       "banos": null,
@@ -98,7 +98,7 @@
       "fianza": "1 mes legal obligatorio (650 €); confirmar garantías adicionales.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "No marcado como temporada (confirmar duración exacta).",
-      "condiciones_especiales": "Bajo interior. Revisar iluminación, ventilación y seguridad del bloque antes de reservar.",
+      "condiciones_especiales": "Bajo interior sin ascensor. Revisar iluminación, ventilación y seguridad del bloque antes de reservar.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -109,7 +109,7 @@
       "id": "sevilla-los-pajaritos-gorrion-750",
       "titulo": "Piso exterior de 2 hab. cerca de metro 1º de Mayo",
       "portal": "Idealista",
-      "ubicacion": "Calle Gorrión, Los Pajaritos / Amate, Sevilla",
+      "ubicacion": "Calle Gorrión, 20, Los Pajaritos / Amate, Sevilla",
       "municipio": "Sevilla",
       "barrio_o_calle": "Los Pajaritos / Tres Barrios-Amate (Calle Gorrión)",
       "nivel_seguridad": 5,
@@ -121,7 +121,7 @@
       "fianza": "1 mes (750 €).",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Particular; no marcado como temporada (confirmar duración).",
-      "condiciones_especiales": "3ª planta sin ascensor, exterior, cerca de metro 1º de Mayo y CC Los Arcos. Se mantiene solo por cumplir precio/hab. con aviso explícito de zona conflictiva.",
+      "condiciones_especiales": "3ª planta exterior sin ascensor, cerca de metro 1º de Mayo y CC Los Arcos (disponible principios de enero). Se mantiene solo por cumplir precio/hab. con aviso explícito de zona conflictiva.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -140,13 +140,67 @@
       "titulo": "Casa/Piso Calle Carmen Gaona 'La del Petro' (Brenes, Zazume)",
       "precio_eur": 795,
       "habitaciones": 3,
-      "motivo": "Excluido por contrato de 5 años y prohibición explícita de mascotas (además exige 1 mes fianza + 1 mes garantía adicional + seguro RC)."
+      "motivo": "Excluido por contrato de 5 años y prohibición explícita de mascotas (además pide 1 mes fianza + 1 mes garantía adicional + seguro RC)."
+    },
+    {
+      "titulo": "Chalet adosado en Brenes (Idealista, 110 m², 2 plantas)",
+      "precio_eur": 750,
+      "habitaciones": 4,
+      "motivo": "Excluido por ser alquiler de temporada."
     },
     {
       "titulo": "Piso Calle Miguel Ángel (Bellavista, Sevilla)",
       "precio_eur": 750,
       "habitaciones": 2,
       "motivo": "Excluido provisionalmente: anuncios similares en esa calle se ofertan como temporada / sin mascotas. Vigilar por si entra como vivienda habitual con mascotas (Bellavista es Nivel 2)."
+    },
+    {
+      "titulo": "Piso Av. Doctor Fedriani (Macarena, Sevilla, Alquiler Seguro Ref. 4101-001773)",
+      "precio_eur": 675,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado en Alquiler Seguro (y anuncios equivalentes en la misma vía restringen mascotas)."
+    },
+    {
+      "titulo": "Piso Calle Pintarroja (San Jerónimo, Sevilla, Alquiler Seguro Ref. 4101-001772)",
+      "precio_eur": 795,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado según Alquiler Seguro."
+    },
+    {
+      "titulo": "Piso Plaza San Martín de Porres (Triana, Sevilla, Zazume)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado en Zazume."
+    },
+    {
+      "titulo": "Piso Calle Espinosa de los Monteros (Nervión / Ciudad Jardín, Sevilla, Alquiler Seguro)",
+      "precio_eur": 790,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
+    },
+    {
+      "titulo": "Piso Av. de la Cruz Roja (Macarena, Sevilla, Alquiler Seguro)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado en Alquiler Seguro (referencias de 750 € y 780 €)."
+    },
+    {
+      "titulo": "Piso Calle Águila Perdicera (Su Eminencia - La Oliva, Sevilla, Housfy)",
+      "precio_eur": 690,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado en Housfy."
+    },
+    {
+      "titulo": "Piso Calle José Hernández Gan (San Pablo, Sevilla, Idealista)",
+      "precio_eur": 800,
+      "habitaciones": 2,
+      "motivo": "Excluido por precio (>= 800 €), alquiler de temporada y no admite mascotas."
+    },
+    {
+      "titulo": "Piso Carretera de Carmona (Arroyo - Santa Justa, Sevilla, Idealista)",
+      "precio_eur": 800,
+      "habitaciones": 2,
+      "motivo": "Excluido por precio (>= 800 €)."
     },
     {
       "titulo": "Piso Paseo José Fernández Vega (Brenes, Sorte Inmobiliaria Ref. 340)",
@@ -161,10 +215,10 @@
       "motivo": "Excluido por precio (>= 800 €)."
     },
     {
-      "titulo": "Chalet adosado Calle Cabo Maqueda (Brenes, Sorte Inmobiliaria Ref. 335)",
+      "titulo": "Chalet adosado Calle Cabo Maqueda (Brenes, Sorte Inmobiliaria Ref. 335 / Fotocasa)",
       "precio_eur": 1050,
       "habitaciones": 5,
-      "motivo": "Excluido por precio (>= 800 €)."
+      "motivo": "Excluido por precio (>= 800 €; también anunciado en Fotocasa a 1.150 €)."
     }
   ]
 }
