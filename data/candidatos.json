@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T01:22:00+01:00",
+  "ultima_actualizacion": "2026-12-22T22:07:32+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -13,6 +13,29 @@
     "prioridad": "Nivel de seguridad ascendente (1 mejor -> 5 evitar), luego precio ascendente."
   },
   "candidatos": [
+    {
+      "id": "sevilla-bellavista-guadalajara-720",
+      "titulo": "Piso exterior amueblado con balcón y terraza en Bellavista (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Guadalajara, 132, Bellavista, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Bellavista (Calle Guadalajara, 132)",
+      "nivel_seguridad": 2,
+      "justificacion_seguridad": "Bellavista es un barrio tradicional tranquilo y familiar con buena convivencia vecinal y baja criminalidad violenta (Nivel 2 — Seguridad Alta).",
+      "precio_mensual_eur": 720,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 63,
+      "fianza": "1 mes legal obligatorio (720 €); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "1ª planta exterior sin ascensor, amueblado, cocina moderna integrada en el salón, aire acondicionado, balcón y terraza. Dos habitaciones (una de paso hacia la otra). Próximo a Mercadona, plaza de abastos, autobús, estación de Cercanías y N-IV.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/bellavista-jardines-de-hercules/bellavista/",
+      "enlace_tipo": "busqueda_portal",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "NUEVO"
+    },
     {
       "id": "sevilla-triana-tadeo-soler-790",
       "titulo": "Planta baja exterior con entrada independiente y patio (2 hab. + despacho)",
@@ -29,12 +52,12 @@
       "fianza": "1 mes legal obligatorio (790 € aprox.); confirmar si piden garantía adicional.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia 5+ años).",
-      "condiciones_especiales": "Bajo exterior con entrada independiente desde la calle, 2 dormitorios + 1 despacho, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles). Comunidad y agua incluidas según anuncio (también indexado en Pisos.com, Yaencontre, Enalquiler y Mitula).",
+      "condiciones_especiales": "Bajo exterior con entrada independiente desde la calle, 2 dormitorios + 1 despacho, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles). Comunidad y agua incluidas según anuncio (también indexado en Indomio, Pisos.com, Yaencontre, Enalquiler y Mitula).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/triana/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "brenes-av-constitucion-550",
@@ -52,12 +75,12 @@
       "fianza": "1 mes legal obligatorio (550 € aprox.); solicitan últimas nóminas.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "No marcado como temporada (confirmar contrato habitual LAU y ausencia de permanencia 5+ años).",
-      "condiciones_especiales": "2ª planta amueblada lista para entrar a vivir, anunciada también en Habitaclia y Waa2 (particulares). Muy bien comunicada con Cercanías y autobús a Sevilla.",
+      "condiciones_especiales": "2ª planta amueblada lista para entrar a vivir, anunciada también en Habitaclia, Waa2 y Rentumo (particulares). Muy bien comunicada con Cercanías y autobús a Sevilla.",
       "enlace": "https://www.fotocasa.es/es/alquiler/viviendas/brenes/todas-las-zonas/l",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "brenes-pablo-iglesias-650",
@@ -98,7 +121,7 @@
       "fianza": "1 mes legal obligatorio (700 €); en Yaencontre se indican 2 meses de fianza/garantía y solvencia demostrable.",
       "mascotas": "Admitidas según condiciones en Yaencontre — confirmar por escrito (en Idealista no detallado).",
       "tipo_contrato": "Larga duración / vivienda habitual (no temporada; confirmar ausencia de permanencia obligatoria 5+ años).",
-      "condiciones_especiales": "3ª planta exterior sin ascensor, sin amueblar, cocina independiente equipada con electrodomésticos nuevos, aire acondicionado y calefacción (ElCuarto Inmobiliaria). Confirmar si comunidad/agua están incluidas.",
+      "condiciones_especiales": "3ª planta exterior sin ascensor, sin amueblar, cocina independiente equipada con electrodomésticos nuevos, aire acondicionado y calefacción (ElCuarto Inmobiliaria). Comunidad y agua incluidas según Idealista (confirmar en contrato).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -121,7 +144,7 @@
       "fianza": "1 mes legal obligatorio (750 €); si lo gestiona agencia suelen pedir solvencia/nóminas y posible garantía adicional.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración exacta y no permanencia 5+ años).",
-      "condiciones_especiales": "1ª planta sin ascensor, exterior, amueblado, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Sigue indexado en Idealista y Fotocasa (en Alquiler Seguro Ref. 4101-000497 ya no figura).",
+      "condiciones_especiales": "1ª planta sin ascensor, exterior, amueblado, aire acondicionado, armarios empotrados, cocina equipada, comunidad incluida. Sigue indexado en Idealista y Fotocasa.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
@@ -149,7 +172,7 @@
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-cerro-aguila-juan-talavera-750",
@@ -167,9 +190,32 @@
       "fianza": "1 mes legal obligatorio (750 € aprox.); confirmar condiciones en Livix.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "No marcado como temporada (confirmar que sea vivienda habitual y no alquiler temporal/estudiantes).",
-      "condiciones_especiales": "49 m², 2 dormitorios, 1 baño (anunciado en Livix). Nota: comprobar al contactar que no se trate de alquiler por habitaciones ni temporal.",
+      "condiciones_especiales": "49 m², 2 dormitorios, 1 baño (anunciado activo en Livix). Nota: comprobar al contactar que no se trate de alquiler por habitaciones ni temporal.",
       "enlace": "https://www.livix.es",
       "enlace_tipo": "portal_raiz",
+      "primera_deteccion": "2026-12-22",
+      "ultima_verificacion": "2026-12-22",
+      "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-tiro-de-linea-nuestra-senora-mercedes-750",
+      "titulo": "Bajo recién reformado con jardín de particular en Tiro de Línea (2 hab., 2 baños)",
+      "portal": "Habitaclia",
+      "ubicacion": "Calle Nuestra Señora de las Mercedes, 12, Tiro de Línea (Distrito Sur), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Tiro de Línea (Calle Nuestra Señora de las Mercedes, 12)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Tiro de Línea (Distrito Sur, colindante con El Porvenir y Reina Mercedes) es un barrio obrero tradicional y comercial consolidado sin exclusión extrema (Nivel 3 — Media / Estándar Urbano). Matiz 2026: registró episodios puntuales mediatizados (Operación Lora contra punto de venta de droga en julio 2026 y hallazgo de armas abandonadas en octubre 2026), además de hurtos menores ocasionales; la calle concreta está muy próxima al entorno de El Porvenir.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "banos": 2,
+      "metros_m2": 50,
+      "fianza": "1 mes legal obligatorio (750 € aprox.); trato directo con particular (sin comisión de agencia).",
+      "mascotas": "No indicado — preguntar (al ser planta baja con jardín suele ser más negociable).",
+      "tipo_contrato": "No marcado como temporada (confirmar contrato habitual LAU, que no sea solo curso universitario y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "Planta baja interior con jardín, recién reformado en estado excelente, amueblado, cocina equipada, salón y aire acondicionado. Anunciado por particular en Habitaclia; bien comunicado con TUSSAM, Cercanías Virgen del Rocío y entorno de El Porvenir.",
+      "enlace": "https://www.habitaclia.com/alquiler-sevilla.htm",
+      "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
       "estado": "NUEVO"
@@ -190,12 +236,12 @@
       "fianza": "1 mes legal obligatorio (795 €); Alquiler Seguro suele exigir estudio de solvencia y posible garantía adicional.",
       "mascotas": "No indicado — preguntar.",
       "tipo_contrato": "Vivienda habitual (no marcado como temporada; confirmar duración y ausencia de permanencia 5+ años).",
-      "condiciones_especiales": "3ª planta exterior con ascensor, sin amueblar, armarios empotrados, cocina equipada con electrodomésticos nuevos, aire acondicionado, comunidad incluida. Reactivado/disponible en Alquiler Seguro, Idealista, Fotocasa, Yaencontre, Enalquiler e Indomio.",
+      "condiciones_especiales": "3ª planta exterior con ascensor, sin amueblar, armarios empotrados, cocina equipada con electrodomésticos nuevos, aire acondicionado, comunidad incluida. Listado como disponible en Alquiler Seguro, Idealista y Fotocasa.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
       "enlace_tipo": "busqueda_portal",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-22",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-los-pajaritos-gorrion-750",
@@ -266,10 +312,28 @@
       "motivo": "Excluido por ser alquiler de temporada (confirmado en Idealista; además habitualmente sin mascotas). Vigilar por si entra como vivienda habitual con mascotas (Bellavista es Nivel 2)."
     },
     {
+      "titulo": "Piso Calle Azafrán (Puerta Osario / Ponce de León, Casco Antiguo, Sevilla, 75 m², Alquiler Seguro / Idealista / Indomio / Habitaclia)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Excluido por prohibición explícita de mascotas ('no se aceptan animales' en Alquiler Seguro / Habitaclia; anunciado entre 750 € y 800 €)."
+    },
+    {
+      "titulo": "Piso Av. Doctor Fedriani (Macarena, Sevilla, 70 m², Idealista)",
+      "precio_eur": 700,
+      "habitaciones": 2,
+      "motivo": "Excluido por ser alquiler de temporada (estudiantes / personal sanitario)."
+    },
+    {
       "titulo": "Piso Av. / Costanilla Doctor Fedriani (Macarena, Sevilla, 62 m², Live4Life / Enalquiler / Indomio)",
       "precio_eur": 750,
       "habitaciones": 2,
       "motivo": "Excluido por ser alquiler de temporada (estudiantes/personal sanitario) y prohibir mascotas en esa modalidad."
+    },
+    {
+      "titulo": "Piso Calle Enladrillada (San Julián, Sevilla, 69 m², Housfy)",
+      "precio_eur": 650,
+      "habitaciones": 2,
+      "motivo": "Ya figura alquilado en Housfy."
     },
     {
       "titulo": "Piso Av. Doctor Fedriani (Macarena, Sevilla, Alquiler Seguro Ref. 4101-001773)",
@@ -278,10 +342,22 @@
       "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
     },
     {
-      "titulo": "Piso Calle Juan Talavera Heredia (Cerro del Águila, Sevilla, 73 m², Wolo)",
-      "precio_eur": 780,
-      "habitaciones": 3,
-      "motivo": "Ya figura Alquilado en Wolo (wolorent.com)."
+      "titulo": "Piso Calle Águila Perdicera (Su Eminencia - La Oliva, Sevilla, Housfy)",
+      "precio_eur": 690,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible / alquilado en Housfy."
+    },
+    {
+      "titulo": "Piso Calle Imaginero Luis Álvarez Duarte (Arroyo - Santa Justa, Sevilla, 68 m², Housfy)",
+      "precio_eur": 695,
+      "habitaciones": 2,
+      "motivo": "Ya figura alquilado en Housfy."
+    },
+    {
+      "titulo": "Piso Plaza Ángel Ripoll Pastor (Santa Aurelia, Sevilla, 71 m², Housfy)",
+      "precio_eur": 700,
+      "habitaciones": 2,
+      "motivo": "Ya figura alquilado en Housfy."
     },
     {
       "titulo": "Piso Plaza San Martín de Porres (Triana, Sevilla, Zazume)",
@@ -290,22 +366,28 @@
       "motivo": "Ya no disponible / alquilado en Zazume."
     },
     {
-      "titulo": "Piso Calle Espinosa de los Monteros (Nervión / Ciudad Jardín, Sevilla, Alquiler Seguro)",
-      "precio_eur": 790,
-      "habitaciones": 2,
-      "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
-    },
-    {
       "titulo": "Av. de la Cruz Roja (Macarena, Sevilla, Alquiler Seguro)",
       "precio_eur": 750,
       "habitaciones": 2,
       "motivo": "Ya no disponible / alquilado en Alquiler Seguro (referencias de 750 € y 780 €)."
     },
     {
-      "titulo": "Piso Calle Águila Perdicera (Su Eminencia - La Oliva, Sevilla, Housfy)",
-      "precio_eur": 690,
+      "titulo": "Piso Calle Juan Talavera Heredia (Cerro del Águila, Sevilla, 73 m², Wolo)",
+      "precio_eur": 780,
+      "habitaciones": 3,
+      "motivo": "Ya figura Alquilado en Wolo (wolorent.com)."
+    },
+    {
+      "titulo": "Piso Calle Espinosa de los Monteros (Nervión / Ciudad Jardín, Sevilla, Alquiler Seguro)",
+      "precio_eur": 790,
       "habitaciones": 2,
-      "motivo": "Ya no disponible / alquilado en Housfy."
+      "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
+    },
+    {
+      "titulo": "Piso Calle Bidasoa (Barrio León - Tardón / Triana, Sevilla, 60 m², Housfy)",
+      "precio_eur": 795,
+      "habitaciones": 2,
+      "motivo": "Ya figura alquilado en Housfy."
     },
     {
       "titulo": "Piso Calle José Hernández Gan (San Pablo, Sevilla, Idealista)",
@@ -320,9 +402,21 @@
       "motivo": "Excluido por precio (>= 800 €)."
     },
     {
+      "titulo": "Piso Pío XII / Macarena (Sevilla, Tecnocasa)",
+      "precio_eur": 800,
+      "habitaciones": 2,
+      "motivo": "Excluido por precio (>= 800 €) y modalidad de estancia media / temporada."
+    },
+    {
       "titulo": "Piso Paseo José Fernández Vega (Brenes, Sorte Inmobiliaria Ref. 340)",
       "precio_eur": 830,
       "habitaciones": 3,
+      "motivo": "Excluido por precio (>= 800 €)."
+    },
+    {
+      "titulo": "Piso Alameda / Casco Antiguo (Sevilla, Tecnocasa)",
+      "precio_eur": 850,
+      "habitaciones": 2,
       "motivo": "Excluido por precio (>= 800 €)."
     },
     {
