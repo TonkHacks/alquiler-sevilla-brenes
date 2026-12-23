@@ -1,4 +1,6 @@
 notificaciones.log
+logs/
+revision.lock
 *.apk
 android-app/.gradle/
 android-app/build/

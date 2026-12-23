@@ -34,6 +34,7 @@ class CandidateAdapter(
         val tvContract: TextView = view.findViewById(R.id.tvContract)
         val tvConditions: TextView = view.findViewById(R.id.tvConditions)
         val tvSafetyReason: TextView = view.findViewById(R.id.tvSafetyReason)
+        val tvVerification: TextView = view.findViewById(R.id.tvVerification)
         val btnOpen: MaterialButton = view.findViewById(R.id.btnOpenListing)
         val btnShare: MaterialButton = view.findViewById(R.id.btnShareListing)
     }
@@ -110,7 +111,8 @@ class CandidateAdapter(
         holder.tvPets.text = "Mascotas: ${item.mascotas}"
 
         val petsYes = item.mascotas.startsWith("Sí", ignoreCase = true) ||
-            item.mascotas.startsWith("Si", ignoreCase = true)
+            item.mascotas.startsWith("Si", ignoreCase = true) ||
+            item.mascotas.startsWith("Admit", ignoreCase = true)
         holder.tvPets.setBackgroundColor(
             ContextCompat.getColor(ctx, if (petsYes) R.color.pet_ok_bg else R.color.pet_warn_bg)
         )
@@ -123,10 +125,18 @@ class CandidateAdapter(
         holder.tvConditions.text = "Condiciones: ${item.condicionesEspeciales}"
         holder.tvSafetyReason.text = "Seguridad: ${item.justificacionSeguridad}"
 
-        holder.btnOpen.text = if (item.enlaceTipo == "busqueda_portal") {
-            "Ver zona en ${item.portal}"
-        } else {
-            ctx.getString(R.string.btn_view_listing)
+        val verificationText = when {
+            item.verificacionFuente.isNotBlank() -> item.verificacionFuente
+            item.ultimaVerificacion.isNotBlank() -> "Última verificación: ${item.ultimaVerificacion}"
+            else -> ""
+        }
+        holder.tvVerification.visibility = if (verificationText.isNotBlank()) View.VISIBLE else View.GONE
+        holder.tvVerification.text = verificationText
+
+        holder.btnOpen.text = when (item.enlaceTipo) {
+            "anuncio_directo" -> "Ver anuncio en ${item.portal}"
+            "busqueda_portal" -> "Ver zona en ${item.portal}"
+            else -> ctx.getString(R.string.btn_view_listing)
         }
         holder.btnOpen.setOnClickListener { onOpenClick(item) }
         holder.btnShare.setOnClickListener { onShareClick(item) }

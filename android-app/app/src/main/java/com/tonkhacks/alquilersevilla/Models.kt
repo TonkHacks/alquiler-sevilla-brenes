@@ -19,6 +19,7 @@ data class Candidate(
     val condicionesEspeciales: String,
     val enlace: String,
     val enlaceTipo: String,
+    val verificacionFuente: String = "",
     val primeraDeteccion: String,
     val ultimaVerificacion: String,
     val estado: String

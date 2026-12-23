@@ -1,0 +1,47 @@
+Ejecuta la revisión periódica de pisos en alquiler en Brenes y Sevilla:
+
+1. Lee los archivos base en C:\Users\tanke\.gemini\antigravity\scratch\alquiler-sevilla-brenes:
+   - portales_espana_sevilla.md
+   - indice_seguridad_zonas.md
+   - candidatos.json
+
+2. Usa search_web para buscar anuncios recientes y activos en los portales listados (Idealista, Fotocasa, Pisos.com, Habitaclia, Yaencontre, Indomio, Enalquiler, Tucasa, Milanuncios, Wallapop, Trovit, Mitula, Sorte Inmobiliaria, etc.) que cumplan TODOS estos criterios:
+   - Ubicación: Brenes o Sevilla capital.
+   - Precio: estrictamente inferior a 800 €/mes (<= 799 €).
+   - Habitaciones: mínimo 2.
+   - Mascotas: incluir si permite animales o si no se indica (marcando 'No indicado — preguntar'); excluir solo si prohíbe explícitamente.
+   - Excluir alquileres de temporada (1-11 meses, estudiantes, curso escolar, vacacional).
+   - Excluir contratos con permanencia obligatoria de 5 o más años (los contratos estándar LAU de vivienda habitual de 1 año prorrogable SÍ se incluyen).
+   - NO intentes evadir CAPTCHAs ni sistemas anti-bot ni raspes portales protegidos con curl/scripts; usa únicamente search_web. No inventes URLs ni guardes redirecciones temporales de vertexaisearch.
+   - **VERIFICACIÓN ESTRICTA DE FUENTE Y ENLACE (OBLIGATORIO)**:
+     - Prohibido añadir o mantener candidatos basándose únicamente en agregadores secundarios o cachés (`waa2.es`, `rentumo.es`, `trovit.es`, `mitula.com`, `nuroa.es`, `nestoria.es`, `m2bomber.com`, `1001portales.com`) ni en plataformas especializadas en estudiantes/temporada (`livix.es`, `live4life.com`, `spotahome.com`, `housinganywhere.com`).
+     - Antes de añadir un candidato nuevo o mantener uno existente como `ACTIVO`, comprueba con `search_web` usando `site:<ruta-exacta-del-enlace>` (por ejemplo, `site:idealista.com/alquiler-viviendas/sevilla/triana/` o `site:habitaclia.com/alquiler-brenes.htm`) que el anuncio aparece efectivamente listado en la fuente exacta a la que apunta `enlace`.
+     - Si el anuncio está gestionado por una agencia o proptech con web propia (`alquilerseguro.es`, `housfy.com`, `wolorent.com`, `zazume.com`, `sorteinmobiliaria.es`, etc.), comprueba también con `site:<dominio-agencia>` si figura como `"no está disponible"`, `"alquilado"` o `"dado de baja"`. Si la agencia gestora indica que no está disponible, muévelo a `retirados` aunque un portal externo mantenga caché.
+     - Prohibido guardar enlaces genéricos a portada (`enlace_tipo: "portal_raiz"`). Cada candidato debe llevar el enlace verificado más específico posible y el campo `"verificacion_fuente"` indicando brevemente la fuente primaria donde se verificó (ej. `"Verificado en vivo en Idealista (inmueble/106381805) el YYYY-MM-DD."`).
+   - **REGLAS ANTI-CACHÉ Y ANTI-REGRESIÓN (OBLIGATORIO)**:
+     - **Conserva siempre las URLs directas existentes** (`enlace_tipo: "anuncio_directo"`, p. ej. `idealista.com/inmueble/<id>/`, `habitaclia.com/alquiler/.../d`); **nunca** las degrades a listados de barrio.
+     - **Prohibidas URLs 404 conocidas**: `/sevilla/pedro-salvador/`, `con-precio-hasta_800,dos-habitaciones`, `alquilerseguro.es/alquiler-pisos-sevilla`, `sorteinmobiliaria.es/alquiler.php`.
+     - **Prohibido re-añadir** cualquier inmueble cuya calle/precio/m² ya figure en `retirados` o `descartados` salvo confirmación inequívoca de una **nueva referencia activa** (no caché antigua de buscador).
+     - **Todo candidato nuevo** debe incluir URL individual directa verificada (`enlace_tipo: "anuncio_directo"`). Si solo aparece en caché antigua de buscador sin fecha/ID de anuncio activo comprobable, **NO lo añadas** a `candidatos`.
+
+3. Para cada anuncio válido encontrado, asigna su nivel_seguridad (1=Muy Alta a 5=Evitar) según indice_seguridad_zonas.md. Si es un barrio o calle que no aparece en el índice, haz una búsqueda rápida en search_web de robos, agresiones o altercados recientes en esa zona antes de clasificarlo.
+
+4. Compara rigurosamente con la lista 'candidatos' previa de candidatos.json (comprueba uno por uno cada anuncio previo con `site:<ruta-exacta-del-enlace>` y, si aplica, con `site:<dominio-agencia>` para saber si sigue activo):
+   - NUEVO: anuncios que no existían previamente en 'candidatos' y pasan la verificación estricta de fuente y enlace. Añádelos con estado 'NUEVO', primera_deteccion, ultima_verificacion con la fecha actual y el campo 'verificacion_fuente'.
+   - ACTIVO: anuncios previos que siguen apareciendo disponibles en la fuente exacta enlazada (y no constan retirados en la web de la agencia gestora). Mantenlos actualizando su ultima_verificacion y verificacion_fuente (y cambia cualquier 'NUEVO' de la ejecución anterior a 'ACTIVO').
+   - RETIRADO (salido del mercado): anuncios que estaban en 'candidatos' en la ejecución anterior pero ya NO aparecen activos en la fuente enlazada, aparecen alquilados/retirados en los portales o en la web oficial de la agencia gestora, o no pasan la regla de fuente estricta (agregador/estudiantes/portal_raiz). Muévelos al array 'retirados' en candidatos.json (créalo si no existe) añadiendo estado 'RETIRADO', fecha_retirada con la fecha actual y motivo_retirada. Así la app Android seguirá mostrando solo los disponibles en 'candidatos'.
+   - Registra nuevos descartes relevantes (temporada, 5+ años, >= 800 € o sin mascotas) en 'descartados'.
+   - Actualiza 'ultima_actualizacion' en candidatos.json con la fecha y hora ISO actual (con zona horaria local +01:00/+02:00).
+   - Ordena 'candidatos' por nivel_seguridad ascendente y después por precio_mensual_eur ascendente.
+   - Regenera tanto C:\Users\tanke\.gemini\antigravity\scratch\alquiler-sevilla-brenes\candidatos.json como C:\Users\tanke\.gemini\antigravity\scratch\alquiler-sevilla-brenes\candidatos.md (incluyendo enlaces clicables, tabla resumen con estado, fichas detalladas, una sección de 'Salidos del mercado' con los retirados y la sección de 'Descartados').
+
+IMPORTANTE — PROHIBIDO ejecutar comandos de terminal (Bash / PowerShell / run_command):
+- NO ejecutes bajo ningún concepto herramientas de terminal/Bash/PowerShell en modo headless (están deshabilitadas por política y generan avisos `denied_actions: Bash`).
+- NO ejecutes notify_match.ps1 ni sync_github.ps1. El script envoltorio run_revision_headless.ps1 los ejecuta automáticamente de forma nativa al terminar tu ejecución.
+
+5. Respuesta final en Markdown (haya o no cambios):
+   - Empieza con un resumen rápido:
+     - **Nuevos en esta comprobación**: <número y lista breve, o 'Ninguno'>
+     - **Salidos del mercado en esta comprobación**: <número y lista breve, o 'Ninguno ha salido del mercado'>
+   - Muestra SIEMPRE la tabla Markdown actualizada completa de candidatos ordenada por nivel de seguridad y precio, con columnas: #, Nivel Seg., Municipio / Zona, Precio, Hab., m², Fianza, Mascotas, Estado (indicando claramente NUEVO o ACTIVO) y Enlace.
+   - Debajo, si hay pisos que acaban de retirarse en esta comprobación, muestra una tabla/lista titulada 'Salidos del mercado en esta comprobación' marcando cada uno como RETIRADO con su última ubicación, precio y motivo; si no hubo bajas, indica explícitamente: 'Ninguno ha salido del mercado en esta comprobación'.

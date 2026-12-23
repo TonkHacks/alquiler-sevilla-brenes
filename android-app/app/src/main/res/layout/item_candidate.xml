@@ -142,6 +142,15 @@
             android:textColor="@color/brand_text_primary"
             android:textSize="12sp" />
 
+        <TextView
+            android:id="@+id/tvVerification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Verificado en vivo"
+            android:textColor="@color/brand_text_secondary"
+            android:textSize="11sp" />
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

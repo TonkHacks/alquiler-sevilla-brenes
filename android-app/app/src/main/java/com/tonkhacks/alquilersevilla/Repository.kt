@@ -62,6 +62,7 @@ object Repository {
             readTimeout = 15_000
             useCaches = false
             setRequestProperty("Cache-Control", "no-cache")
+            setRequestProperty("Pragma", "no-cache")
         }
 
         val body = try {
@@ -164,6 +165,7 @@ object Repository {
                         condicionesEspeciales = obj.optString("condiciones_especiales", ""),
                         enlace = obj.optString("enlace"),
                         enlaceTipo = obj.optString("enlace_tipo", "busqueda_portal"),
+                        verificacionFuente = obj.optString("verificacion_fuente", ""),
                         primeraDeteccion = obj.optString("primera_deteccion"),
                         ultimaVerificacion = obj.optString("ultima_verificacion"),
                         estado = obj.optString("estado", "ACTIVO")
@@ -267,9 +269,11 @@ object Repository {
         PortalEntry("Prefiltrado · Brenes", "Fotocasa Brenes", "https://www.fotocasa.es/es/alquiler/viviendas/brenes/todas-las-zonas/l", "Oferta de agencias y particulares en Brenes."),
         PortalEntry("Prefiltrado · Brenes", "Trovit Brenes", "https://casas.trovit.es/alquiler-brenes", "Agregador que rastrea agencias pequeñas."),
         PortalEntry("Prefiltrado · Brenes", "Wallapop Brenes", "https://es.wallapop.com/inmobiliaria/alquilar-casa/brenes", "Chat directo con propietarios."),
-        PortalEntry("Inmobiliaria local · Brenes", "Sorte Inmobiliaria", "https://www.sorteinmobiliaria.es", "Principal agencia física en Brenes (C/ Blas Infante, 76)."),
-        PortalEntry("Prefiltrado · Sevilla", "Idealista Sevilla (2 hab. ≤800 €)", "https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/con-precio-hasta_800,dos-habitaciones/", "Filtro directo de 2 habitaciones hasta 800 €."),
+        PortalEntry("Inmobiliaria local · Brenes", "Sorte Inmobiliaria", "https://www.sorteinmobiliaria.es/inmobiliaria-brenes-sevilla-alqu.html", "Principal agencia física en Brenes (C/ Blas Infante, 76)."),
+        PortalEntry("Prefiltrado · Brenes", "Habitaclia Brenes", "https://www.habitaclia.com/alquiler/viviendas/sevilla-provincia/brenes/s", "Listado actualizado de alquiler en Brenes."),
+        PortalEntry("Prefiltrado · Sevilla", "Idealista Sevilla (por precio)", "https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/?ordenado-por=precios-asc", "Todo el alquiler en Sevilla capital ordenado por precio ascendente."),
         PortalEntry("Prefiltrado · Sevilla", "Idealista Sevilla (larga duración)", "https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/con-alquiler-de-larga-temporada/?ordenado-por=precios-asc", "Ordenado por precio ascendente."),
+        PortalEntry("Proptech · Sevilla", "Alquiler Seguro Sevilla", "https://www.alquilerseguro.es/viviendas?provincia=SEVILLA", "Cartera activa verificada en Sevilla provincia."),
         PortalEntry("Prefiltrado · Sevilla", "Enalquiler Sevilla (2 hab.)", "https://www.enalquiler.com/alquilar/alquiler-piso-2-habitaciones-sevilla_2_46424_43.html", "Portal 100 % especializado en alquiler."),
         PortalEntry("Prefiltrado · Sevilla", "Indomio Sevilla (2 hab.)", "https://www.indomio.es/alquiler-pisos/sevilla/dos-habitaciones/", "Grupo Immobiliare.it con agencias de Sevilla."),
         PortalEntry("Grandes portales", "Fotocasa", "https://www.fotocasa.es", "Segundo mayor portal de España."),

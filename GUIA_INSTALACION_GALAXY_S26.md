@@ -9,7 +9,7 @@ En el **Samsung Galaxy S26**, abre este enlace directo (o instala el archivo `Al
 
 https://github.com/TonkHacks/alquiler-sevilla-brenes/releases/latest/download/AlquilerSevillaBrenes.apk
 
-> *Si ya tenías instalada la versión 1.0.0, es recomendable desinstalarla antes de instalar la 1.1.0 para evitar conflictos.*
+> *Si ya tenías instalada una versión anterior (1.0.0 o 1.1.0), desinstálala antes o instala encima la 1.2.0.*
 
 ---
 

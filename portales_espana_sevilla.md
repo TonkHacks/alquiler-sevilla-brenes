@@ -1,7 +1,14 @@
 # Catálogo de Portales y Fuentes de Alquiler de Pisos en España (Foco: Sevilla y Brenes)
 
-> **Última actualización**: 2026-12-22
+> **Última actualización**: 2026-12-23 *(corrección de URLs 404 y advertencia anti-caché)*
 > **Objetivo**: Centralizar todas las fuentes activas de alquiler residencial en España, con énfasis especial en **Sevilla capital**, **provincia de Sevilla** y **Brenes**.
+
+> **Regla de verificación estricta de fuentes**:
+> - Los agregadores de la sección 2 (**Trovit, Mitula, Nuroa, Nestoria, Waa2, Rentumo, M2bomber, 1001portales**) sirven **únicamente para descubrimiento**, nunca para validar disponibilidad ni incluirse como fuente única en `candidatos.json`.
+> - Cada candidato activo debe verificarse directamente en la **ruta exacta enlazada** de un portal primario o web oficial de agencia (`site:<ruta-exacta-del-enlace>`), priorizando siempre la **URL directa del anuncio individual** (`enlace_tipo: "anuncio_directo"`).
+> - **Advertencia sobre caché de buscadores**: `search_web` puede devolver fichas antiguas ya retiradas o modificadas (p. ej. estudios de 0 hab. o anuncios de hace meses). Si un anuncio no tiene URL directa individual verificada (`idealista.com/inmueble/<id>/`, `habitaclia.com/alquiler/.../d`), marcarlo como pendiente/no confirmado en vez de darlo por válido a ciegas, y nunca degradar una URL directa existente a un listado de barrio.
+> - El estado en la **web oficial de la agencia gestora** (`alquilerseguro.es`, `housfy.com`, `wolorent.com`, `zazume.com`, `sorteinmobiliaria.es`, etc.) prevalece siempre sobre cachés de portales externos: si la agencia indica *"no está disponible"*, *"alquilado"* o *"dado de baja"*, el inmueble pasa a `retirados`.
+> - Quedan **excluidas** las plataformas especializadas en alojamiento estudiantil o media estancia (**Livix, Live4Life, Spotahome, HousingAnywhere**), así como enlaces genéricos a portada (`enlace_tipo: "portal_raiz"`).
 
 ---
 
@@ -60,7 +67,7 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 | **Wolo** | https://www.wolo.es | Alquiler digital directo entre propietarios e inquilinos verificados. |
 | **Housfy** | https://housfy.com | Gestión digitalizada de alquileres en Sevilla. |
 | **Zazume** | https://www.zazume.com | Plataforma digital de alquiler (frecuente en anuncios de Brenes/Sevilla; revisar condiciones de seguro, garantías y duración del contrato). |
-| **Alquiler Seguro** | https://www.alquilerseguro.es | Gestión integral con estudio de solvencia (presencia habitual en Macarena y Sevilla capital). |
+| **Alquiler Seguro** | https://www.alquilerseguro.es/viviendas?provincia=SEVILLA | Gestión integral con estudio de solvencia (presencia habitual en Macarena y Sevilla capital). *(Nota: la antigua ruta `/alquiler-pisos-sevilla` devuelve 404).* |
 | **Rentger** | https://www.rentger.com | Plataforma de gestión de alquileres que publica cartera propia/asociada. |
 
 ---
@@ -70,7 +77,7 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 ### 5.1 Brenes y comarca (Vega del Guadalquivir)
 | Agencia / Fuente | URL / Contacto | Notas |
 | :--- | :--- | :--- |
-| **Sorte Gestiones Inmobiliarias** | https://www.sorteinmobiliaria.es | C/ Blas Infante, 76, Local 1B, Brenes (Tel.: 854 78 00 39 / 955 196 329). Principal agencia local con cartera de alquiler en Brenes. |
+| **Sorte Gestiones Inmobiliarias** | https://www.sorteinmobiliaria.es/inmobiliaria-brenes-sevilla-alqu.html | C/ Blas Infante, 76, Local 1B, Brenes (Tel.: 854 78 00 39 / 955 196 329). Principal agencia local con cartera de alquiler en Brenes. *(Nota: `/alquiler.php` devuelve 404).* |
 | **Alvamen Consultores** | C/ Nuestra Señora del Rosario, Brenes | Agencia/consultora local habitual en portales como Habitaclia para Brenes. |
 | **Agencias de La Rinconada / San José** | Idealista / Fotocasa / webs locales | Cubren también municipios limítrofes como Brenes. |
 
@@ -122,10 +129,11 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 - **Fotocasa (Brenes, alquiler)**: https://www.fotocasa.es/es/alquiler/viviendas/brenes/todas-las-zonas/l
 - **Trovit (Brenes, alquiler)**: https://casas.trovit.es/alquiler-brenes
 - **Wallapop (Brenes, alquiler)**: https://es.wallapop.com/inmobiliaria/alquilar-casa/brenes
-- **Sorte Inmobiliaria (web local)**: https://www.sorteinmobiliaria.es
+- **Habitaclia (Brenes, alquiler)**: https://www.habitaclia.com/alquiler/viviendas/sevilla-provincia/brenes/s
+- **Sorte Inmobiliaria (alquileres Brenes)**: https://www.sorteinmobiliaria.es/inmobiliaria-brenes-sevilla-alqu.html
 
 ### Sevilla capital (< 800 € / ≥ 2 hab.)
-- **Idealista (Sevilla capital, 2 hab. hasta 800 €)**: https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/con-precio-hasta_800,dos-habitaciones/
+- **Idealista (Sevilla capital, ordenado por precio ascendente)**: https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/?ordenado-por=precios-asc
 - **Idealista (Sevilla capital, larga temporada ordenado por precio)**: https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/con-alquiler-de-larga-temporada/?ordenado-por=precios-asc
 - **Idealista (Macarena, 2 hab.)**: https://www.idealista.com/alquiler-viviendas/sevilla/macarena/con-de-dos-dormitorios/
 - **Idealista (Macarena - Pío XII)**: https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/
@@ -134,5 +142,7 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 - **Idealista (Bellavista)**: https://www.idealista.com/alquiler-viviendas/sevilla/bellavista-jardines-de-hercules/bellavista/
 - **Idealista (Este - Alcosa - Torreblanca)**: https://www.idealista.com/alquiler-viviendas/sevilla/este-alcosa-torreblanca/
 - **Idealista (Cerro - Amate)**: https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/
+- **Habitaclia (Tiro de Línea)**: https://www.habitaclia.com/alquiler/viviendas/sevilla-provincia/sevilla-capital/sur/tiro-de-linea/s
+- **Alquiler Seguro (Sevilla provincia)**: https://www.alquilerseguro.es/viviendas?provincia=SEVILLA
 - **Enalquiler (Sevilla, 2 hab.)**: https://www.enalquiler.com/alquilar/alquiler-piso-2-habitaciones-sevilla_2_46424_43.html
 - **Indomio (Sevilla, 2 hab.)**: https://www.indomio.es/alquiler-pisos/sevilla/dos-habitaciones/

@@ -47,6 +47,7 @@ class MainActivity : AppCompatActivity() {
 
     private val executor = Executors.newSingleThreadExecutor()
     private val mainHandler = Handler(Looper.getMainLooper())
+    private var lastSyncStartedMs: Long = 0L
 
     private val notificationPermissionLauncher =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
@@ -170,6 +171,14 @@ class MainActivity : AppCompatActivity() {
         syncNow(silent = true)
     }
 
+    override fun onResume() {
+        super.onResume()
+        val now = System.currentTimeMillis()
+        if (now - lastSyncStartedMs > 60_000L) {
+            syncNow(silent = true)
+        }
+    }
+
     private fun ensureAllCheckedIfNone() {
         if (!chipOnlyNew.isChecked && !chipOnlyRetired.isChecked && !chipBrenes.isChecked && !chipSevilla.isChecked) {
             chipAll.isChecked = true
@@ -237,6 +246,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun syncNow(silent: Boolean = false) {
+        lastSyncStartedMs = System.currentTimeMillis()
         if (!silent) swipeRefresh.isRefreshing = true
         executor.execute {
             try {
@@ -280,16 +290,30 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateStatusBar(prefix: String?) {
         val syncText = Repository.getLastSyncText(this)
+        val dataStamp = formatDatasetStamp(payload.ultimaActualizacion)
         val newCount = payload.candidatos.count { it.estado.equals("NUEVO", ignoreCase = true) }
         val activeCount = payload.candidatos.size - newCount
         val retiredCount = payload.retirados.size
         val summary = "$newCount nuevos · $activeCount activos · $retiredCount salidos"
-        val base = if (!syncText.isNullOrBlank()) {
-            "$summary · Sync: $syncText · Auto 6h"
-        } else {
-            "$summary · Auto 6h"
+        val parts = mutableListOf<String>()
+        if (!prefix.isNullOrBlank()) parts.add(prefix)
+        parts.add(summary)
+        if (!dataStamp.isNullOrBlank()) parts.add("Datos: $dataStamp")
+        if (!syncText.isNullOrBlank()) parts.add("Sync: $syncText")
+        parts.add("Auto 6h")
+        tvStatusBar.text = parts.joinToString(" · ")
+    }
+
+    private fun formatDatasetStamp(raw: String): String? {
+        if (raw.length < 16) return null
+        return try {
+            val month = raw.substring(5, 7)
+            val day = raw.substring(8, 10)
+            val time = raw.substring(11, 16)
+            "$day/$month $time"
+        } catch (_: Exception) {
+            null
         }
-        tvStatusBar.text = if (!prefix.isNullOrBlank()) "$prefix · $base" else base
     }
 
     private fun openUrl(url: String) {
