@@ -1,7 +1,7 @@
 # Listado de Candidatos de Alquiler — Brenes y Sevilla
 
-> **Última actualización**: 2026-12-23 18:05 (Europe/Madrid) *(3 nuevos matches detectados · 0 retirados en esta comprobación)*
-> **Total de candidatos activos**: 15 (ordenados por **Nivel de Seguridad** y después por **Precio**)
+> **Última actualización**: 2026-12-23 18:25 (Europe/Madrid) *(Auditoría en vivo: 3 nuevos verificados · 9 retirados por caché antigua / error de habitaciones)*
+> **Total de candidatos activos**: 9 (ordenados por **Nivel de Seguridad** y después por **Precio**, TODOS con **enlace directo** al anuncio individual)
 
 ## Filtros aplicados
 - **Precio**: Estrictamente inferior a **800 €/mes** (≤ 799 €).
@@ -11,9 +11,9 @@
 - **Duración**:
   - **Sin alquileres de temporada** (1–11 meses, estudiantes, curso escolar, vacacional).
   - **Sin permanencia obligatoria de 5+ años**. *(Nota legal LAU: en España los contratos de vivienda habitual suelen firmarse por 1 año con prórroga legal obligatoria para el arrendador hasta 5 años, pero el inquilino puede desistir a partir de los 6 meses. Se incluyen los estándar y se excluyen los que exigen permanencia cerrada de 5+ años).*
-- **Seguridad**: Priorizados según [indice_seguridad_zonas.md](file:///C:/Users/tanke/.gemini/antigravity/scratch/alquiler-sevilla-brenes/indice_seguridad_zonas.md) (con verificación puntual de prensa local 2025–2026 para zonas concretas como Pedro Salvador, Callejuela Tío Tuerto en Brenes, Tiro de Línea, Ronda de Capuchinos y Villegas - Los Príncipes).
+- **Seguridad**: Priorizados según [indice_seguridad_zonas.md](file:///C:/Users/tanke/.gemini/antigravity/scratch/alquiler-sevilla-brenes/indice_seguridad_zonas.md) (con verificación puntual de prensa local 2025–2026 para zonas como Pedro Salvador, Tablada, Tiro de Línea y Villegas - Los Príncipes).
 
-> **Nota sobre enlaces**: Los enlaces apuntan a URLs canónicas verificadas de búsqueda filtrada en cada portal primario para evitar inventar URLs o guardar redirecciones temporales.
+> **Nota sobre enlaces**: Tras la auditoría en vivo del 2026-12-23, todos los candidatos activos enlazan directamente a su **ficha individual verificada** (`anuncio_directo`) en Idealista o Habitaclia.
 
 ---
 
@@ -21,195 +21,117 @@
 
 | # | Nivel Seg. | Municipio / Zona | Precio | Hab. | m² | Fianza | Mascotas | Estado | Enlace |
 | :---: | :---: | :--- | :---: | :---: | :---: | :--- | :--- | :---: | :--- |
-| 1 | **Nivel 2** | **Sevilla** — Pedro Salvador (C/ Guadalimar) | **690 €/mes** | 3 | 70 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | 🆕 **NUEVO** | [Idealista Pedro Salvador](https://www.idealista.com/alquiler-viviendas/sevilla/pedro-salvador/) *(listado filtrado)* |
-| 2 | **Nivel 2** | **Sevilla** — Bellavista (C/ Guadalajara, 132) | **720 €/mes** | 2 | 63 | 1 mes legal (720 €) | No indicado — **preguntar** | ACTIVO | [Idealista Bellavista](https://www.idealista.com/alquiler-viviendas/sevilla/bellavista-jardines-de-hercules/bellavista/) *(listado filtrado)* |
-| 3 | **Nivel 2** | **Sevilla** — Triana (C/ Tadeo Soler) | **790 €/mes** | 2 (+desp.) | 60 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista Triana](https://www.idealista.com/alquiler-viviendas/sevilla/triana/) *(listado filtrado)* |
-| 4 | **Nivel 3** | **Brenes** — Centro (Callejuela Tío Tuerto, 6) | **600 €/mes** | 3 | 110 | 1 mes legal (600 €) | No indicado — **preguntar** | 🆕 **NUEVO** | [Idealista Brenes](https://www.idealista.com/alquiler-viviendas/brenes-sevilla/) *(listado filtrado)* |
-| 5 | **Nivel 3** | **Brenes** — C/ Pablo Iglesias s/n | **650 €/mes** | 3 | 120 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista Brenes](https://www.idealista.com/alquiler-viviendas/brenes-sevilla/?ordenado-por=precios-desc) *(listado filtrado)* |
-| 6 | **Nivel 3** | **Sevilla** — Macarena / Cruz Roja (Ronda de Capuchinos, 7) | **650 €/mes** | 2 | 60 | 2 meses + avalista | No indicado — **preguntar** | ACTIVO | [Idealista Cruz Roja - Capuchinos](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/cruz-roja-capuchinos/) *(listado filtrado)* |
-| 7 | **Nivel 3** | **Sevilla** — Macarena / Pío XII (Ronda de Pío XII, 31) | **685 €/mes** *(650 € + 35 € com.)* | 3 | 70 | 1 mes legal + nóminas y avalista | No indicado — **preguntar** | ACTIVO | [Idealista Pío XII](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/) *(listado filtrado)* |
-| 8 | **Nivel 3** | **Sevilla** — San Jerónimo (C/ Mejillón) | **700 €/mes** | 2 | 60 | 1–2 meses (confirmar en agencia) | Admitidas según Yaencontre — **confirmar** | ACTIVO | [Idealista San Jerónimo](https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/) *(listado filtrado)* |
-| 9 | **Nivel 3** | **Sevilla** — Pino Montano (C/ Parque Sierra Norte) | **725 €/mes** *(garaje y com. incl.)* | 3 | 80 | 1 mes legal (confirmar extras Alquiler Seguro) | No indicado — **preguntar** | ACTIVO | [Idealista Pino Montano](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pino-montano/) *(listado filtrado)* |
-| 10 | **Nivel 3** | **Brenes** — Casco urbano (Habitaclia Ref. 333) | **750 €/mes** | 3 | 78 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Habitaclia Brenes](https://www.habitaclia.com/alquiler-brenes.htm) *(listado filtrado)* |
-| 11 | **Nivel 3** | **Sevilla** — Cerro del Águila (C/ Juan Talavera Heredia) | **750 €/mes** | 2 | 49 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | 🆕 **NUEVO** | [Idealista Cerro del Águila](https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/cerro-del-aguila/) *(listado filtrado)* |
-| 12 | **Nivel 3** | **Sevilla** — Macarena / Parlamento - Torneo (C/ de León XIII) | **750 €/mes** | 2 | 78 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista Parlamento - Torneo](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/parlamento-torneo/) *(listado filtrado)* |
-| 13 | **Nivel 3** | **Sevilla** — Tiro de Línea (C/ Ntra. Sra. de las Mercedes, 12) | **750 €/mes** | 2 | 50 | 1 mes legal (particular) | No indicado — **preguntar** | ACTIVO | [Habitaclia Tiro de Línea](https://www.habitaclia.com/alquiler-tiro_de_linea-sevilla.htm) *(listado filtrado)* |
-| 14 | **Nivel 4** | **Sevilla** — Parque Alcosa (Av. Ildefonso Marañón Lavín, 6) | **750 €/mes** | 3 | 85 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista Parque Alcosa](https://www.idealista.com/alquiler-viviendas/sevilla/este-alcosa-torreblanca/alcosa/) *(listado filtrado)* |
-| 15 | **Nivel 5** | **Sevilla** — Los Pajaritos (C/ Gorrión, 20) ⚠️ | **750 €/mes** | 2 | 55 | 1 mes (750 €) | No indicado — **preguntar** | ACTIVO | [Idealista Cerro-Amate](https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/) *(listado filtrado)* |
+| 1 | **Nivel 2** | **Sevilla** — Pedro Salvador / Bami - Pineda (C/ Guadalimar, 8) | **690 €/mes** | 3 | 70 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista 106381805](https://www.idealista.com/inmueble/106381805/) |
+| 2 | **Nivel 2** | **Sevilla** — Tablada (junto a Los Remedios) | **750 €/mes** *(com. incl.)* | 2 | 75 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | 🆕 **NUEVO** | [Idealista 99172835](https://www.idealista.com/inmueble/99172835/) |
+| 3 | **Nivel 2** | **Sevilla** — Triana (C/ Tadeo Soler) | **790 €/mes** *(com. y agua incl.)* | 2 (+desp.) | 60 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista 113312557](https://www.idealista.com/inmueble/113312557/) |
+| 4 | **Nivel 2** | **Sevilla** — Nervión / Gran Plaza (C/ Padre Pedro Ayala, 68) | **795 €/mes** | 2 | 55 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | 🆕 **NUEVO** | [Idealista 113217692](https://www.idealista.com/inmueble/113217692/) |
+| 5 | **Nivel 3** | **Brenes** — C/ Pablo Iglesias s/n | **650 €/mes** | 3 | 120 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | ACTIVO | [Idealista 113098178](https://www.idealista.com/inmueble/113098178/) |
+| 6 | **Nivel 3** | **Sevilla** — Macarena / Parlamento - Torneo (C/ de León XIII) | **750 €/mes** | 2 | 78 | 1 mes legal (Rpb sa Ref. 2) | No indicado — **preguntar** | ACTIVO | [Idealista 111442155](https://www.idealista.com/inmueble/111442155/) |
+| 7 | **Nivel 3** | **Sevilla** — Tiro de Línea (C/ Ntra. Sra. de las Mercedes, 12) | **750 €/mes** | 2 | 50 | 1 mes legal (particular) | No indicado — **preguntar** | ACTIVO | [Habitaclia ficha directa](https://www.habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d) |
+| 8 | **Nivel 3** | **Sevilla** — Macarena / Villegas - Los Príncipes (C/ Pilistra, 2) | **775 €/mes** | 3 | 62 | 1 mes legal (solvencia demostrable) | No indicado — **preguntar** | 🆕 **NUEVO** | [Idealista 99875685](https://www.idealista.com/inmueble/99875685/) |
+| 9 | **Nivel 5** | **Sevilla** — Los Pajaritos (C/ Gorrión, 20) ⚠️ | **750 €/mes** | 2 | 55 | 1 mes (750 €) | No indicado — **preguntar** | ACTIVO | [Idealista 83932039](https://www.idealista.com/inmueble/83932039/) |
 
 ---
 
 ## Fichas detalladas
 
-### 1. Piso exterior de larga temporada — Calle Guadalimar, Pedro Salvador (Sevilla) 🆕
+### 1. Piso exterior de larga temporada — Calle Guadalimar, 8, Pedro Salvador / Bami - Pineda (Sevilla)
 - **Nivel de seguridad**: **2 / 5 (Alta)**
-  - *Motivo*: Pedro Salvador (barriada Santa Ana, Distrito Bellavista - La Palmera, junto a Heliópolis y Los Bermejales) es un núcleo residencial tradicional muy tranquilo y familiar sin conflictividad violenta estructural. *Matiz 2025–2026*: robos oportunistas puntuales en viviendas ("escaladores") en el ámbito general del Distrito Sur / La Palmera.
+  - *Motivo*: Pedro Salvador (barriada Santa Ana, Distrito Bellavista - La Palmera, junto a Heliópolis y Los Bermejales) es un núcleo residencial tradicional muy tranquilo y familiar sin conflictividad violenta estructural. *Matiz 2025–2026*: robos oportunistas puntuales en viviendas en el entorno general Sur / La Palmera.
 - **Precio**: **690 €/mes**
-- **Características**: 3 habitaciones · 1 baño · 70 m² · 3ª planta exterior sin ascensor · Bien comunicado con SE-30, Av. de Jerez, Heliópolis y transporte urbano (contacto preferente por WhatsApp según anuncio).
+- **Características**: 3 habitaciones · 1 baño · 70 m² · 3ª planta exterior sin ascensor · Amueblado · Cocina equipada · Balcón, trastero y orientación sur · Disponible a partir del 15 de enero de 2027 (contacto preferente por WhatsApp).
 - **Fianza**: 1 mes legal obligatorio (aprox. 690 €). Confirmar si piden garantías adicionales.
 - **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Alquiler de **larga temporada** (especifica expresamente que no es alquiler de corta duración ni por habitaciones; confirmar contrato LAU estándar y ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Pedro Salvador](https://www.idealista.com/alquiler-viviendas/sevilla/pedro-salvador/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Pedro Salvador) el 2026-12-23.
-- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `NUEVO`
+- **Contrato / Condiciones**: Solo alquiler de **larga temporada** (especifica expresamente que no es corta duración ni por habitaciones; confirmar contrato LAU estándar y ausencia de permanencia obligatoria 5+ años).
+- **Portal / Enlace**: Idealista — [Ver anuncio 106381805](https://www.idealista.com/inmueble/106381805/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/106381805`) el 2026-12-23.
+- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
 
-### 2. Piso exterior amueblado con balcón y terraza — Calle Guadalajara, 132, Bellavista (Sevilla)
+### 2. Piso reformado bajo exterior con ascensor — Tablada, junto a Los Remedios (Sevilla) 🆕
 - **Nivel de seguridad**: **2 / 5 (Alta)**
-  - *Motivo*: Bellavista es un barrio tradicional tranquilo y familiar con buena convivencia vecinal y baja criminalidad violenta.
-- **Precio**: **720 €/mes**
-- **Características**: 2 habitaciones *(una de paso hacia la otra)* · 1 baño · 63 m² construidos · 1ª planta exterior sin ascensor · Amueblado · Cocina moderna integrada en el salón · Aire acondicionado · **Balcón y terraza** · Próximo a Mercadona, plaza de abastos, autobús, estación de Cercanías y N-IV.
-- **Fianza**: 1 mes legal obligatorio (720 €). Confirmar si piden garantías adicionales.
+  - *Motivo*: Tablada (entorno Los Remedios / Club Pineda) es una zona residencial tranquila de baja densidad sin focos de conflictividad violenta. Búsqueda 2025–2026 solo refleja incidencias aisladas en vehículos estacionados.
+- **Precio**: **750 €/mes** *(comunidad incluida)*
+- **Características**: 2 habitaciones · **2 baños** · 75 m² · Bajo exterior con **ascensor** · Reformado · Cocina equipada con electrodomésticos, aire acondicionado frío/calor y suelos de gres.
+- **Fianza**: 1 mes legal obligatorio (aprox. 750 €). Confirmar si piden garantías adicionales.
 - **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Bellavista](https://www.idealista.com/alquiler-viviendas/sevilla/bellavista-jardines-de-hercules/bellavista/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Bellavista) el 2026-12-23.
-- **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
+- **Contrato / Condiciones**: Residencial (confirmar en ficha/visita que sea vivienda habitual LAU, no temporada, y sin permanencia obligatoria 5+ años).
+- **Portal / Enlace**: Idealista — [Ver anuncio 99172835](https://www.idealista.com/inmueble/99172835/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/99172835`) el 2026-12-23.
+- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `NUEVO`
 
 ### 3. Planta baja exterior con entrada independiente y patio — Calle Tadeo Soler, Triana (Sevilla)
 - **Nivel de seguridad**: **2 / 5 (Alta)**
   - *Motivo*: Zona residencial consolidada de Triana (entorno López de Gomara / Esperanza de Triana). Búsqueda específica de sucesos 2025–2026 sin incidentes graves registrados en estas vías.
-- **Precio**: **790 €/mes** *(comunidad y agua incluidas según oferta)*
-- **Características**: 2 dormitorios + **1 despacho** · 1 baño · 60 m² · Planta baja exterior sin ascensor · Entrada independiente desde la calle, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles).
+- **Precio**: **790 €/mes** *(comunidad y agua incluidas)*
+- **Características**: 2 dormitorios + **1 despacho** · 1 baño · 60 m² · Bajo exterior sin ascensor · Entrada independiente desde la calle, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles), cocina equipada.
 - **Fianza**: 1 mes legal obligatorio (aprox. 790 €). Confirmar si piden garantías adicionales.
 - **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia 5+ años). Indexado en Idealista, Indomio, Pisos.com, Yaencontre, Enalquiler y Mitula.
-- **Portal / Enlace**: Idealista — [Listado alquiler Triana](https://www.idealista.com/alquiler-viviendas/sevilla/triana/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Triana) el 2026-12-23.
+- **Contrato / Condiciones**: Larga duración / vivienda habitual (sin mención a temporada en la ficha en vivo; confirmar contrato LAU estándar y ausencia de permanencia 5+ años).
+- **Portal / Enlace**: Idealista — [Ver anuncio 113312557](https://www.idealista.com/inmueble/113312557/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/113312557`) el 2026-12-23.
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
 
-### 4. Piso exterior amueblado con terraza y balcones — Callejuela Tío Tuerto, 6, Centro de Brenes 🆕
-- **Nivel de seguridad**: **3 / 5 (Media — calle residencial céntrica)**
-  - *Motivo*: Calle residencial céntrica de Brenes sin registros específicos de robos ni agresiones en prensa. Se mantiene el Nivel 3 general del municipio por alertas locales recientes (2025–ene 2026, especialmente en el entorno de la estación de tren), resultando preferible esta ubicación céntrica.
-- **Precio**: **600 €/mes**
-- **Características**: 3 habitaciones · 1 baño completo · 110 m² construidos *(100 m² útiles)* · 1ª planta exterior sin ascensor · Amueblado · Cocina equipada · **Terraza y balcones** · Muy luminoso.
-- **Fianza**: 1 mes legal obligatorio (600 €). Confirmar si piden garantías adicionales.
+### 4. Piso exterior de 2 hab. junto a metro Gran Plaza — Calle Padre Pedro Ayala, 68, Nervión (Sevilla) 🆕
+- **Nivel de seguridad**: **2 / 5 (Alta)**
+  - *Motivo*: Nervión (entorno Gran Plaza / Ciudad Jardín) es una zona residencial y comercial consolidada y muy segura.
+- **Precio**: **795 €/mes**
+- **Características**: 2 habitaciones · 1 baño · 55 m² · 3ª planta exterior sin ascensor · Salón, cocina con lavadero · Muy próximo a la parada de metro Gran Plaza.
+- **Fianza**: 1 mes legal obligatorio (aprox. 795 €). Confirmar si piden garantías adicionales.
 - **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Brenes](https://www.idealista.com/alquiler-viviendas/brenes-sevilla/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Brenes) el 2026-12-23.
+- **Contrato / Condiciones**: Residencial (confirmar contrato habitual LAU y que no sea solo temporada universitaria —zona con alta demanda estudiantil— ni permanencia 5+ años).
+- **Portal / Enlace**: Idealista — [Ver anuncio 113217692](https://www.idealista.com/inmueble/113217692/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/113217692`) el 2026-12-23.
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `NUEVO`
 
 ### 5. Casa independiente en planta baja — Calle Pablo Iglesias s/n, Brenes
 - **Nivel de seguridad**: **3 / 5 (Media — precaución puntual en entorno estación)**
   - *Motivo*: Brenes suele ser tranquilo, pero en 2025–enero 2026 hubo asaltos y tirones violentos (incluido entorno de la estación de tren) atendidos por la Guardia Civil. Revisar ubicación exacta y ambiente de la calle durante la visita.
-- **Precio**: **650 €/mes** *(en Trovit indexada también en torno a 600 €/mes — confirmar precio vigente)*
-- **Características**: 3 habitaciones · 1 baño · 120 m² · Planta baja equipada con **patio y lavadero** (cerca del CEIP Manuel de Falla y estación).
+- **Precio**: **650 €/mes**
+- **Características**: 3 habitaciones · 1 baño · 120 m² · Casa o chalet independiente en planta baja, amueblada y con cocina equipada, **patio y lavadero** (cerca del CEIP Manuel de Falla y estación).
 - **Fianza**: 1 mes legal obligatorio (aprox. 650 €). Confirmar si piden garantías adicionales.
-- **Mascotas**: **No indicado — preguntar** (al ser planta baja con patio suele ser más negociable).
+- **Mascotas**: **No indicado — preguntar** (al tener patio y ser planta baja suele ser más negociable).
 - **Contrato / Condiciones**: Vivienda habitual (no marcado como temporada; confirmar que no exija permanencia obligatoria de 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Brenes](https://www.idealista.com/alquiler-viviendas/brenes-sevilla/?ordenado-por=precios-desc) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Brenes) el 2026-12-23.
+- **Portal / Enlace**: Idealista — [Ver anuncio 113098178](https://www.idealista.com/inmueble/113098178/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/113098178`) el 2026-12-23.
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
 
-### 6. Piso de larga duración sin amueblar — Ronda de Capuchinos, 7, Cruz Roja - Capuchinos (Sevilla)
+### 6. Piso exterior sin amueblar — Calle de León XIII, Parlamento - Torneo (Sevilla)
 - **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Macarena (Cruz Roja / Ronda de Capuchinos) es un entorno urbano consolidado de Nivel 3. Búsqueda específica de sucesos 2025–2026 sin robos violentos ni agresiones graves destacadas en la propia Ronda de Capuchinos.
-- **Precio**: **650 €/mes** *(opción con trastero por 700 €/mes)*
-- **Características**: 2 dormitorios independientes · 1 baño · 60 m² · 1ª planta interior sin ascensor (edificio de 2 plantas) · Salón con cocina independiente amueblada y equipada con electrodomésticos; resto sin amueblar.
-- **Fianza**: **2 meses de fianza/garantía** y exigencia expresa de **avalista**.
-- **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Alquiler de **larga duración** (confirmar contrato habitual LAU y ausencia de permanencia obligatoria de 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Cruz Roja - Capuchinos](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/cruz-roja-capuchinos/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Cruz Roja - Capuchinos) el 2026-12-23.
-- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
-
-### 7. Piso exterior con balcón — Ronda de Pío XII, 31, Villegas - Los Príncipes (Sevilla)
-- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Macarena (Pío XII / Villegas - Los Príncipes) corresponde a Nivel 3. En la barriada Los Príncipes se registran intervenciones policiales puntuales por robos en vehículos o trasteros sin ser foco de exclusión extrema.
-- **Precio**: **685 €/mes** *(650 €/mes de renta + 35 €/mes de comunidad)*
-- **Características**: 3 dormitorios · 1 baño · 70 m² · 2ª planta exterior sin ascensor · Salón, cocina y balcón · Sin amueblar (cuenta con algunos muebles aprovechables).
-- **Fianza**: 1 mes legal obligatorio (aprox. 650 €); imprescindible aportar **nóminas** y **avalista** solvente.
-- **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Pío XII](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Pío XII / Villegas - Los Príncipes) el 2026-12-23.
-- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
-
-### 8. Piso reformado de larga duración — Calle Mejillón, San Jerónimo (Sevilla)
-- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Barrio residencial tranquilo en la ribera norte, sin focos de alta conflictividad estructural; incidencias menores puntuales de periferia.
-- **Precio**: **700 €/mes** *(comunidad y agua incluidas según Idealista; confirmar en contrato)*
-- **Características**: 2 habitaciones · 1 baño · 60 m² · 3ª planta exterior sin ascensor · Sin amueblar · Cocina independiente recién reformada y equipada con electrodomésticos nuevos, aire acondicionado y calefacción (ElCuarto Inmobiliaria).
-- **Fianza**: 1 mes legal obligatorio (700 €); en Yaencontre se indican 2 meses de fianza/garantía y solvencia económica demostrable.
-- **Mascotas**: **Admitidas según condiciones en Yaencontre — confirmar por escrito** (en Idealista no se detalla).
-- **Contrato / Condiciones**: Larga duración / vivienda habitual (no temporada; confirmar ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler San Jerónimo](https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado San Jerónimo) el 2026-12-23.
-- **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
-
-### 9. Piso amueblado con garaje y ascensor — Calle Parque Sierra Norte, Pino Montano (Sevilla)
-- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Pino Montano es un barrio obrero/familiar consolidado sin titulares de criminalidad extrema; quejas vecinales intermitentes por robos en trasteros, comercios o vehículos.
-- **Precio**: **725 €/mes** *(comunidad y **plaza de garaje incluidos**)*
-- **Características**: 3 dormitorios · **2 baños** · 80 m² · 4ª planta exterior con **ascensor** · Amueblado · Cocina totalmente equipada, armarios empotrados, aire acondicionado, zonas ajardinadas comunitarias · Junto a Carrefour Macarena, Ronda Norte y acceso SE-30 (gestionado por Alquiler Seguro).
-- **Fianza**: 1 mes legal obligatorio (725 €); confirmar posibles garantías adicionales con Alquiler Seguro.
-- **Mascotas**: **No indicado — preguntar** *(confirmar expresamente con Alquiler Seguro antes de reservar, ya que muchas fichas de esta agencia restringen mascotas)*.
-- **Contrato / Condiciones**: Alquiler de **larga duración** (confirmado en Fotocasa; confirmar contrato LAU estándar y ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Pino Montano](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pino-montano/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Pino Montano) y disponible en `alquilerseguro.es` el 2026-12-23.
-- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
-
-### 10. Piso amueblado de 3 habitaciones — Brenes (Habitaclia Ref. 333)
-- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Casco urbano de Brenes. Confirmar calle exacta durante la visita teniendo en cuenta la precaución puntual en el entorno de la estación de tren.
-- **Precio**: **750 €/mes** *(suministros no incluidos)*
-- **Características**: 3 habitaciones · 1 baño con plato de ducha · 78 m² · 1ª planta completamente amueblada · Salón-comedor, cocina equipada, aire acondicionado en una habitación (agencia Rafael López Navarro, Ref. 333).
-- **Fianza**: 1 mes legal obligatorio (aprox. 750 €). Confirmar garantías adicionales.
-- **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: No marcado como temporada (confirmar duración habitual LAU y ausencia de permanencia 5+ años).
-- **Portal / Enlace**: Habitaclia — [Listado alquiler Brenes](https://www.habitaclia.com/alquiler-brenes.htm) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Habitaclia (alquiler-brenes.htm, Ref. 333) el 2026-12-23.
-- **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
-
-### 11. Piso exterior reformado con pequeña terraza — Calle Juan Talavera Heredia, Cerro del Águila (Sevilla) 🆕
-- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Cerro del Águila (Cerro-Amate) es un barrio tradicional consolidado con fuerte tejido comercial y vecinal; quejas puntuales por vandalismo nocturno o robos en vehículos estacionados, sin ser foco de exclusión extrema.
+  - *Motivo*: Macarena (León XIII / Parlamento - Torneo) es zona urbana consolidada junto al Hospital Virgen Macarena, con operativos policiales rutinarios de prevención sin tratarse de zona de exclusión severa.
 - **Precio**: **750 €/mes**
-- **Características**: 2 dormitorios · 1 baño · 49 m² · 2ª planta exterior sin ascensor · Reformado hace pocos años · Salón con cocina americana amueblada con electrodomésticos, **pequeña terraza**, suelos de gres, ventanas climalit y aire acondicionado · Próximo a metro La Plata / Cocheras y TUSSAM.
-- **Fianza**: 1 mes legal obligatorio (aprox. 750 €). Confirmar si piden garantías adicionales.
-- **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: No marcado como temporada en Idealista *(confirmar contrato habitual LAU, que no sea modalidad estudiantes/temporada —un inmueble similar estuvo indexado anteriormente en Livix— y ausencia de permanencia obligatoria 5+ años)*.
-- **Portal / Enlace**: Idealista — [Listado alquiler Cerro del Águila](https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/cerro-del-aguila/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Cerro del Águila) el 2026-12-23.
-- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `NUEVO`
-
-### 12. Piso exterior sin amueblar — Calle de León XIII, Parlamento - Torneo, Macarena (Sevilla)
-- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Macarena (León XIII / Parlamento - Torneo) es zona urbana consolidada junto al Hospital Universitario Virgen Macarena de Nivel 3, con operativos policiales rutinarios de prevención sin tratarse de zona de exclusión severa.
-- **Precio**: **750 €/mes**
-- **Características**: 2 habitaciones · 1 baño · 78 m² · 1ª planta exterior sin ascensor · **Sin muebles, sin electrodomésticos y sin aire acondicionado** · A pocos minutos del Hospital Universitario Virgen Macarena y bien comunicado con transporte público.
-- **Fianza**: 1 mes legal obligatorio (aprox. 750 €). Confirmar si piden garantías adicionales.
-- **Mascotas**: **No indicado — preguntar** *(al entregarse sin muebles suele ser más negociable)*.
-- **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Parlamento - Torneo](https://www.idealista.com/alquiler-viviendas/sevilla/macarena/parlamento-torneo/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Parlamento - Torneo / Macarena) el 2026-12-23.
+- **Características**: 2 habitaciones · 1 baño · 78 m² construidos *(72 m² útiles)* · 1ª planta exterior sin ascensor · **Sin amueblar, sin electrodomésticos** (cocina sin equipar), sin aire acondicionado ni calefacción.
+- **Fianza**: 1 mes legal obligatorio (750 €). Gestionado por Rpb sa (Ref. 2).
+- **Mascotas**: **No indicado — preguntar** (al entregarse sin muebles suele ser más negociable).
+- **Contrato / Condiciones**: Vivienda habitual / larga duración (máx. 4 personas, admite niños; confirmar ausencia de permanencia obligatoria 5+ años).
+- **Portal / Enlace**: Idealista — [Ver anuncio 111442155](https://www.idealista.com/inmueble/111442155/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/111442155`) el 2026-12-23.
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
 
-### 13. Bajo recién reformado con jardín de particular — Calle Nuestra Señora de las Mercedes, 12, Tiro de Línea (Sevilla)
+### 7. Bajo recién reformado con jardín de particular — Calle Nuestra Señora de las Mercedes, 12, Tiro de Línea (Sevilla)
 - **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
-  - *Motivo*: Barrio obrero tradicional y comercial consolidado del Distrito Sur, colindante con El Porvenir y campus de Reina Mercedes (sin exclusión extrema). *Matiz prensa 2026*: registró dos sucesos puntuales mediatizados (Operación Lora contra un punto de venta de droga en julio 2026 y hallazgo de armas abandonadas en la vía pública en octubre 2026), además de hurtos menores ocasionales. La calle concreta se sitúa en la zona próxima a El Porvenir.
+  - *Motivo*: Barrio obrero tradicional y comercial consolidado del Distrito Sur, colindante con El Porvenir y campus de Reina Mercedes (sin exclusión extrema). *Matiz prensa 2026*: registró episodios puntuales mediatizados (Operación Lora contra punto de venta de droga en julio 2026 y hallazgo de armas abandonadas en octubre 2026), además de hurtos menores ocasionales; la calle concreta está muy próxima al entorno de El Porvenir.
 - **Precio**: **750 €/mes** *(particular, sin comisión de agencia)*
-- **Características**: 2 dormitorios · **2 baños** · 50 m² · Planta baja interior con **jardín** · Recién reformado (estado excelente) · Amueblado · Cocina equipada · Salón · Aire acondicionado.
+- **Características**: 2 dormitorios · **2 baños** · 50 m² · Planta baja interior con **jardín** · Recién reformado · Amueblado · Cocina equipada · Salón · Aire acondicionado.
 - **Fianza**: 1 mes legal obligatorio (aprox. 750 €). Trato directo con particular.
 - **Mascotas**: **No indicado — preguntar** (al ser planta baja con jardín suele ser más negociable).
-- **Contrato / Condiciones**: No marcado como temporada (confirmar duración habitual LAU, que no sea exclusivo para curso escolar/universitario y ausencia de permanencia 5+ años).
-- **Portal / Enlace**: Habitaclia — [Listado alquiler Tiro de Línea](https://www.habitaclia.com/alquiler-tiro_de_linea-sevilla.htm) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Habitaclia (alquiler-tiro_de_linea-sevilla.htm, particular) el 2026-12-23.
+- **Contrato / Condiciones**: No marcado como temporada (confirmar contrato habitual LAU, que no sea solo curso universitario y ausencia de permanencia 5+ años).
+- **Portal / Enlace**: Habitaclia — [Ver anuncio en Habitaclia](https://www.habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d)
+- **Verificación de fuente**: Verificado en vivo en Habitaclia (ficha directa C/ Ntra. Sra. de las Mercedes, 12) el 2026-12-23.
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
 
-### 14. Piso exterior amueblado con terraza y ascensor — Av. Ildefonso Marañón Lavín, 6, Parque Alcosa (Sevilla)
-- **Nivel de seguridad**: **4 / 5 (Baja — Precaución Alta)**
-  - *Motivo*: En 2025–2026 Parque Alcosa registró fuertes movilizaciones vecinales por inseguridad y una agresión sexual en el colindante Parque del Tamarguillo (falta de iluminación y vigilancia), además de robos en trasteros.
-- **Precio**: **750 €/mes**
-- **Características**: 3 habitaciones · 1 baño · 85 m² construidos · 7ª planta exterior con **ascensor** · Amueblado · Salón con acceso a **terraza**, cocina equipada (frigorífico, lavadora, vitrocerámica, termo eléctrico, extractor), aire acondicionado y TV. *(El anunciante filtra estrictamente perfiles antes de responder).*
-- **Fianza**: 1 mes legal obligatorio (aprox. 750 €). Confirmar si piden garantías adicionales.
+### 8. Piso amueblado exterior — Calle Pilistra, 2, Villegas - Los Príncipes (Sevilla) 🆕
+- **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
+  - *Motivo*: Macarena (Villegas - Los Príncipes) corresponde a Nivel 3: barrio residencial popular con actuaciones policiales puntuales en vehículos o trasteros sin ser foco de exclusión extrema.
+- **Precio**: **775 €/mes**
+- **Características**: 3 habitaciones *(2 dormitorios con cama de matrimonio + 1 habitación estudio)* · 1 baño · 62 m² · 3ª planta exterior sin ascensor · Amueblado · Salón y cocina equipada.
+- **Fianza**: 1 mes legal obligatorio (aprox. 775 €); solicita solvencia económica demostrable.
 - **Mascotas**: **No indicado — preguntar**.
-- **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).
-- **Portal / Enlace**: Idealista — [Listado alquiler Parque Alcosa](https://www.idealista.com/alquiler-viviendas/sevilla/este-alcosa-torreblanca/alcosa/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Parque Alcosa) el 2026-12-23.
-- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
+- **Contrato / Condiciones**: Residencial (confirmar contrato habitual LAU, no temporada, y ausencia de permanencia 5+ años).
+- **Portal / Enlace**: Idealista — [Ver anuncio 99875685](https://www.idealista.com/inmueble/99875685/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/99875685`) el 2026-12-23.
+- **Detección**: 2026-12-23 · **Última verificación**: 2026-12-23 · **Estado**: `NUEVO`
 
-### 15. Piso exterior cerca de metro 1º de Mayo — Calle Gorrión, 20, Los Pajaritos (Sevilla) ⚠️
+### 9. Piso exterior cerca de metro 1º de Mayo — Calle Gorrión, 20, Los Pajaritos (Sevilla) ⚠️
 - **Nivel de seguridad**: **5 / 5 (Muy baja — EVITAR)**
   - *Motivo*: Los Pajaritos / Tres Barrios-Amate figura de forma reiterada entre las zonas de menor renta media de España (INE) y mayor conflictividad social (hurtos, vandalismo, reyertas). *Se lista únicamente por cumplir precio y habitaciones, con advertencia explícita.*
 - **Precio**: **750 €/mes**
@@ -217,19 +139,28 @@
 - **Fianza**: 1 mes (750 €).
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Particular; no marcado como temporada (confirmar duración).
-- **Portal / Enlace**: Idealista — [Listado alquiler Cerro-Amate](https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/) *(listado filtrado)*
-- **Verificación de fuente**: Verificado activo en Idealista (listado Cerro-Amate) el 2026-12-23.
+- **Portal / Enlace**: Idealista — [Ver anuncio 83932039](https://www.idealista.com/inmueble/83932039/)
+- **Verificación de fuente**: Verificado en vivo en Idealista (`inmueble/83932039`) el 2026-12-23.
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-23 · **Estado**: `ACTIVO`
 
 ---
 
 ## Salidos del mercado
 
-> **En esta comprobación (2026-12-23 18:05)**: Ninguno ha salido del mercado en esta comprobación. Los 12 candidatos previos siguen activos en sus respectivas fuentes primarias.
+> **En esta comprobación en vivo (2026-12-23 18:25)**: **9 pisos retirados** tras comprobar directamente las páginas en vivo de Idealista, Habitaclia y Alquiler Seguro (8 eran cachés antiguas de buscador ya no publicadas y 1 figuraba como Estudio de 0 habitaciones).
 
 ### Histórico de retirados
 | Inmueble | Nivel Seg. | Precio | Hab. | Fecha retirada | Motivo | Estado |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
+| **Brenes** — Centro (Callejuela Tío Tuerto, 6, 110 m²) | Nivel 3 | 600 €/mes | 3 | 2026-12-23 | No aparece en vivo en Idealista Brenes (caché antigua de buscador; solo constan activos <800 € C/ Pablo Iglesias 650 € y C/ 28 de Febrero 450 € de temporada). | ❌ **RETIRADO** |
+| **Sevilla** — Bellavista (C/ Guadalajara, 132, 63 m²) | Nivel 2 | 720 €/mes | 2 | 2026-12-23 | No aparece en vivo en Idealista Bellavista (en C/ Guadalajara hoy solo existen anuncios de 1 habitación). | ❌ **RETIRADO** |
+| **Sevilla** — Macarena / Cruz Roja (Ronda de Capuchinos, 7, 60 m²) | Nivel 3 | 650 €/mes | 2 | 2026-12-23 | Error de habitaciones comprobado en vivo: en Idealista (`inmueble/111582196`) figura como **Estudio de 0 habitaciones**, incumpliendo el mínimo de 2 habitaciones. | ❌ **RETIRADO** |
+| **Sevilla** — Macarena / Pío XII (Ronda de Pío XII, 31, 70 m²) | Nivel 3 | 685 €/mes | 3 | 2026-12-23 | No aparece en vivo en Idealista Sevilla (caché antigua de buscador). | ❌ **RETIRADO** |
+| **Sevilla** — San Jerónimo (C/ Mejillón, 60 m²) | Nivel 3 | 700 €/mes | 2 | 2026-12-23 | No aparece en vivo en Idealista Sevilla (caché antigua de buscador). | ❌ **RETIRADO** |
+| **Sevilla** — Pino Montano (C/ Parque Sierra Norte, 80 m²) | Nivel 3 | 725 €/mes | 3 | 2026-12-23 | No aparece en vivo ni en Idealista ni en el buscador activo de Alquiler Seguro (Ref. 4101-000595 devuelve sin resultados). | ❌ **RETIRADO** |
+| **Brenes** — Casco urbano (Habitaclia Ref. 333, 78 m²) | Nivel 3 | 750 €/mes | 3 | 2026-12-23 | No aparece en vivo en Habitaclia Brenes (los 4 anuncios activos en Brenes cuestan entre 830 € y 1.050 €). | ❌ **RETIRADO** |
+| **Sevilla** — Cerro del Águila (C/ Juan Talavera Heredia, 49 m²) | Nivel 3 | 750 €/mes | 2 | 2026-12-23 | No aparece en vivo en Idealista Sevilla (caché antigua de buscador; correspondía al mismo piso de 49 m² ya retirado previamente de Livix). | ❌ **RETIRADO** |
+| **Sevilla** — Parque Alcosa (Av. Ildefonso Marañón Lavín, 6, 85 m²) | Nivel 4 | 750 €/mes | 3 | 2026-12-23 | No aparece en vivo en Idealista Sevilla (caché antigua de buscador). | ❌ **RETIRADO** |
 | **Sevilla** — Macarena / Pío XII (C/ Sor Francisca Dorotea, 80 m²) | Nivel 3 | 750 €/mes | 2 | 2026-12-22 | La agencia gestora (Alquiler Seguro, Ref. 4101-000497) indica expresamente en su web *"Esta vivienda ya no está disponible"*, pese a permanecer indexada en caché de Idealista. | ❌ **RETIRADO** |
 | **Sevilla** — San Jerónimo (C/ Pintarroja, Ref. 4101-001772, 80 m²) | Nivel 3 | 795 €/mes | 2 | 2026-12-22 | La agencia gestora (Alquiler Seguro, Ref. 4101-001772) indica expresamente en su web *"Esta vivienda ya no está disponible"*. | ❌ **RETIRADO** |
 | **Sevilla** — Cerro del Águila (C/ Juan Talavera Heredia, 49 m², Livix) | Nivel 3 | 750 €/mes | 2 | 2026-12-22 | Retirado tras auditoría estricta de fuente: Livix (`livix.es`) es una plataforma especializada en alojamiento para estudiantes/temporada y el enlace apuntaba solo a la portada del portal sin anuncio residencial verificable. | ❌ **RETIRADO** |
@@ -250,14 +181,16 @@
 | **Madre de Dios / Ronda del Tamarguillo (Los Pajaritos, Idealista, 65 m²)** | 700 €/mes | 3 | **Prohíbe explícitamente mascotas** (*"no se admiten animales"*). |
 | **Piso en San Pablo (Sevilla, Idealista)** | 700 €/mes | 3 | **Alquiler de temporada / curso escolar** para estudiantes. |
 | **C/ Farruca (San Pablo, Idealista, 70–75 m²)** | 750 €/mes | 3 | **Alquiler temporal** (estudiantes o trabajadores temporales; rebajado de 850 € a 750 €). |
-| **Piso reformado integralmente en San Jerónimo (Idealista, 60 m²)** | 750 €/mes | 2 | **Prohíbe explícitamente mascotas** (*"no admite mascotas"*) y **alquiler de temporada**. |
-| **C/ Eva Cervantes, 11 (Juan XXIII, Idealista, 70 m²)** | 750 €/mes | 3 | **Prohíbe explícitamente mascotas** (*"no se admiten mascotas"*). |
-| **C/ Castillo de Constantina, 1 (Bami - Pineda, Idealista, 90 m²)** | 750 €/mes | 3 | **Alquiler de temporada** (frente al Hospital Virgen del Rocío / zona universitaria). |
+| **Piso reformado integralmente en San Jerónimo (Idealista, 60 m²)** | 750 €/mes | 2 | **Prohíbe explícitamente mascotas** y **alquiler de temporada**. |
+| **C/ Eva Cervantes, 11 (Juan XXIII, Idealista, 70 m²)** | 750 €/mes | 3 | **Prohíbe explícitamente mascotas**. |
+| **C/ Castillo de Constantina, 1 (Bami - Pineda, Idealista, 90 m²)** | 750 €/mes | 3 | **Alquiler de temporada** (frente a Hospital Virgen del Rocío). |
 | **C/ Camino de la Ermita de Virgen de Valme (Bellavista, Idealista, 75 m²)** | 750 €/mes | 3 | **Alquiler de temporada**. |
-| **Zona Doctor Fedriani (Macarena, Idealista, 67 m²)** | 750 €/mes | 3 | **Alquiler de temporada** para estudiantes. |
-| **C/ Miguel Ángel (Bellavista, Sevilla, Idealista)** | 750 €/mes | 2 | **Alquiler de temporada** (confirmado en Idealista; además habitualmente sin mascotas). *(Vigilar: Bellavista es **Nivel 2**; si reaparece como vivienda habitual compatible con mascotas, sería prioridad alta).* |
+| **Zona Doctor Fedriani (Macarena, Idealista, 67 m²)** | 750 €/mes | 3 | **Alquiler de temporada** (estudiantes). |
+| **C/ Miguel Ángel (Bellavista, Sevilla, Idealista)** | 750 €/mes | 2 | **Alquiler de temporada** (confirmado en Idealista; además habitualmente sin mascotas). *(Vigilar: Bellavista es **Nivel 2**).* |
+| **C/ López de Gomara (Triana, Idealista/Hogalia Ref. 12483, 49 m²)** | 750 €/mes | 2 | **Alquiler de temporada / corta duración** (verificado en vivo en Idealista `inmueble/91726136`). |
+| **C/ Primavera, 6-8 (Doctor Fedriani, Macarena, Idealista, 70 m²)** | 700 €/mes | 2 | **Alquiler de temporada dirigido a estudiantes** (verificado en vivo en Idealista `inmueble/112460574`). |
 | **C/ Azafrán (Puerta Osario / Ponce de León, Casco Antiguo, 75 m², Alquiler Seguro / Idealista / Indomio / Habitaclia)** | 750 €/mes | 2 (+desp.) | **Prohíbe explícitamente mascotas** (*"no se aceptan animales"* en Alquiler Seguro / Habitaclia; anunciado entre 750 € y 800 €). |
-| **C/ López de Gómara (Triana, Alquiler Seguro, 75 m²)** | 750 €/mes | 2 | **Ya no disponible** en Alquiler Seguro y **prohíbe explícitamente mascotas** (*"no acepta animales"*). |
+| **C/ López de Gómara (Triana, Alquiler Seguro, 75 m²)** | 750 €/mes | 2 | **Ya no disponible** en Alquiler Seguro y **no acepta animales**. |
 | **Av. de los Gavilanes (Sevilla, Alquiler Seguro, 75 m²)** | 750 €/mes | 3 | **Ya no disponible** en Alquiler Seguro. |
 | **Plaza Oriente (Sevilla, Alquiler Seguro, 81 m²)** | 750 €/mes | 2 | **Ya no disponible** en Alquiler Seguro. |
 | **Av. Doctor Fedriani (Macarena, 70 m², Idealista)** | 700 €/mes | 2 | **Alquiler de temporada** (estudiantes / personal sanitario). |
@@ -272,7 +205,7 @@
 | **Av. de la Cruz Roja (Macarena, Alquiler Seguro)** | 750 €/mes | 2 | **Ya no disponible / alquilado** en Alquiler Seguro (referencias de 750 € y 780 €). |
 | **C/ Juan Talavera Heredia (Cerro del Águila, Wolo, 73 m²)** | 780 €/mes | 3 | **Alquilado** según Wolo (`wolorent.com`). |
 | **C/ Espinosa de los Monteros (Nervión / Ciudad Jardín, Alquiler Seguro)** | 790 €/mes | 2 | **Ya no disponible / alquilado** en Alquiler Seguro. |
-| **C/ Fray Isidoro de Sevilla (Macarena, Zazume, 116 m²)** | 790 €/mes | 3 | **RESERVADO / No disponible** en Zazume. |
+| **C/ Fray Isidoro de Sevilla (Macarena, Zazume, 116 m²)** | 790 €/mes | 3 | **Reservado / no disponible** en Zazume. |
 | **C/ Bidasoa (Barrio León - Tardón / Triana, Housfy, 60 m²)** | 795 €/mes | 2 | **Alquilado** en Housfy. |
 | **C/ Demófilo (Sevilla Este / Av. de las Ciencias, Housfy, 110 m²)** | 795 €/mes | 4 | **Alquilado** en Housfy. |
 | **C/ San Juan Bosco (Sevilla, Wolo)** | 600 €/mes | 2 | **Alquilado** en Wolo (`wolorent.com`) y **no admite mascotas**. |
@@ -283,7 +216,7 @@
 | **Carretera de Carmona (Arroyo - Santa Justa, Idealista)** | 800 €/mes | 2 | Precio **≥ 800 €**. |
 | **Pío XII / Macarena (Sevilla, Tecnocasa)** | 800 €/mes | 2 | Precio **≥ 800 €** y **alquiler de estancia media / temporada**. |
 | **Paseo José Fernández Vega (Brenes, Sorte Ref. 340)** | 830 €/mes | 3 | Precio **≥ 800 €**. |
-| **C/ León XIII (Parlamento - Torneo, Alquiler Seguro, 100 m²)** | 850 €/mes | 4 | Precio **≥ 800 €** y **prohíbe explícitamente mascotas** (*"no se aceptan animales"*). |
+| **C/ León XIII (Parlamento - Torneo, Alquiler Seguro, 100 m²)** | 850 €/mes | 4 | Precio **≥ 800 €** y **no se aceptan animales**. |
 | **Alameda / Casco Antiguo (Sevilla, Tecnocasa)** | 850 €/mes | 2 | Precio **≥ 800 €**. |
 | **Barriada de la Paz (Brenes, Habitaclia, 95 m²)** | 850 €/mes | 4 | Precio **≥ 800 €**. |
 | **C/ Real (Brenes, Habitaclia, 200 m²)** | 900 €/mes | 3 | Precio **≥ 800 €** y **alquiler temporal**. |
