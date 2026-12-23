@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22T22:26:00+01:00",
+  "ultima_actualizacion": "2026-12-23T01:35:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -32,9 +32,9 @@
       "condiciones_especiales": "1ª planta exterior sin ascensor, amueblado, cocina moderna integrada en el salón, aire acondicionado, balcón y terraza. Dos habitaciones (una de paso hacia la otra). Próximo a Mercadona, plaza de abastos, autobús, estación de Cercanías y N-IV.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/bellavista-jardines-de-hercules/bellavista/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Bellavista) el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Bellavista) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
     },
     {
@@ -56,9 +56,9 @@
       "condiciones_especiales": "Bajo exterior con entrada independiente desde la calle, 2 dormitorios + 1 despacho, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles). Comunidad y agua incluidas según anuncio (también indexado en Indomio, Pisos.com, Yaencontre, Enalquiler y Mitula).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/triana/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Triana) el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Triana) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
     },
     {
@@ -80,10 +80,58 @@
       "condiciones_especiales": "Casa equipada en planta baja con patio y lavadero. Nota: vista también indexada en Trovit en torno a 600 €/mes (confirmar precio final al contactar).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/brenes-sevilla/?ordenado-por=precios-desc",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Brenes) el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Brenes) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-macarena-ronda-capuchinos-650",
+      "titulo": "Piso de larga duración sin amueblar en Ronda de Capuchinos, 7 (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Ronda de Capuchinos, 7 (Cruz Roja - Capuchinos, Macarena), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Macarena — Cruz Roja / Capuchinos (Ronda de Capuchinos, 7)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Macarena (entorno Cruz Roja / Ronda de Capuchinos) es zona urbana consolidada de Nivel 3 (Media / Estándar Urbano). Búsqueda de sucesos 2025-2026 sin incidentes graves ni robos violentos destacados en Ronda de Capuchinos.",
+      "precio_mensual_eur": 650,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 60,
+      "fianza": "2 meses de fianza/garantía y exigencia expresa de avalista.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Alquiler de larga duración (confirmar contrato estándar LAU y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "1ª planta interior sin ascensor (edificio de 2 plantas). Salón, cocina independiente amueblada y equipada con electrodomésticos; resto de la vivienda sin amueblar. Opción de trastero por 700 €/mes.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/cruz-roja-capuchinos/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Cruz Roja - Capuchinos) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
+    },
+    {
+      "id": "sevilla-macarena-ronda-pio-xii-650",
+      "titulo": "Piso exterior con balcón en Ronda de Pío XII, 31 (3 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Ronda de Pío XII, 31 (Villegas - Los Príncipes, Macarena), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Macarena — Pío XII / Villegas - Los Príncipes (Ronda de Pío XII, 31)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Macarena (Pío XII / Villegas - Los Príncipes) corresponde a Nivel 3 (Media / Estándar Urbano). En Los Príncipes constan actuaciones policiales puntuales por robos en vehículos o trasteros sin tratarse de una zona de exclusión severa.",
+      "precio_mensual_eur": 685,
+      "habitaciones": 3,
+      "banos": 1,
+      "metros_m2": 70,
+      "fianza": "1 mes legal obligatorio (650 € aprox.); imprescindible aportar nóminas y avalista solvente.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "Renta base 650 €/mes + 35 €/mes de comunidad (685 €/mes total). 2ª planta exterior sin ascensor, 3 dormitorios, salón, cocina y balcón; sin amueblar (cuenta con algunos muebles aprovechables).",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Pío XII) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
     },
     {
       "id": "sevilla-san-jeronimo-mejillon-700",
@@ -104,10 +152,34 @@
       "condiciones_especiales": "3ª planta exterior sin ascensor, sin amueblar, cocina independiente equipada con electrodomésticos nuevos, aire acondicionado y calefacción (ElCuarto Inmobiliaria). Comunidad y agua incluidas según Idealista (confirmar en contrato).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/san-jeronimo/san-jeronimo/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado San Jerónimo) y Yaencontre el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado San Jerónimo) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-pino-montano-parque-sierra-norte-725",
+      "titulo": "Piso amueblado con garaje y ascensor en Pino Montano (3 hab., 2 baños)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Parque Sierra Norte, Pino Montano - Consolación (Ronda Norte), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Pino Montano (Calle Parque Sierra Norte)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Pino Montano es un barrio obrero/familiar consolidado (Nivel 3 — Media / Estándar Urbano), sin titulares de criminalidad extrema; quejas vecinales intermitentes por robos en trasteros o vehículos.",
+      "precio_mensual_eur": 725,
+      "habitaciones": 3,
+      "banos": 2,
+      "metros_m2": 80,
+      "fianza": "1 mes legal obligatorio (725 €); confirmar posibles garantías adicionales y política concreta de mascotas con Alquiler Seguro.",
+      "mascotas": "No indicado — preguntar (confirmar expresamente con Alquiler Seguro antes de reservar).",
+      "tipo_contrato": "Alquiler de larga duración (confirmado en Fotocasa; confirmar contrato LAU estándar y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "4ª planta exterior con ascensor, amueblado, cocina totalmente equipada, armarios empotrados, aire acondicionado, zonas ajardinadas en la finca. Comunidad y plaza de garaje incluidas en el precio; junto a Carrefour Macarena y acceso a SE-30.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pino-montano/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Pino Montano) y Habitaclia el 2026-12-23; registrado en alquilerseguro.es sin aviso de baja.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
     },
     {
       "id": "brenes-habitaclia-ref333-750",
@@ -128,9 +200,9 @@
       "condiciones_especiales": "1ª planta completamente amueblada, baño con plato de ducha, cocina independiente equipada, aire acondicionado en una habitación. Suministros no incluidos.",
       "enlace": "https://www.habitaclia.com/alquiler-brenes.htm",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Habitaclia (alquiler-brenes.htm, Ref. 333) el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Habitaclia (alquiler-brenes.htm, Ref. 333) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
     },
     {
@@ -152,10 +224,34 @@
       "condiciones_especiales": "Planta baja interior con jardín, recién reformado en estado excelente, amueblado, cocina equipada, salón y aire acondicionado. Anunciado por particular en Habitaclia; bien comunicado con TUSSAM, Cercanías Virgen del Rocío y entorno de El Porvenir.",
       "enlace": "https://www.habitaclia.com/alquiler-tiro_de_linea-sevilla.htm",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Habitaclia (alquiler-tiro_de_linea-sevilla.htm, particular) el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Habitaclia (alquiler-tiro_de_linea-sevilla.htm, particular) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-alcosa-ildefonso-maranon-750",
+      "titulo": "Piso exterior amueblado con terraza y ascensor en Parque Alcosa (3 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Avenida Ildefonso Marañón Lavín, Parque Alcosa, Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Parque Alcosa (Av. Ildefonso Marañón Lavín)",
+      "nivel_seguridad": 4,
+      "justificacion_seguridad": "Parque Alcosa figura en Nivel 4 (Seguridad Baja / Precaución Alta): en 2025-2026 registró movilizaciones vecinales por inseguridad y sucesos graves en el colindante Parque del Tamarguillo (iluminación/vigilancia insuficiente), además de robos en trasteros.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 3,
+      "banos": 1,
+      "metros_m2": 85,
+      "fianza": "1 mes legal obligatorio (750 € aprox.); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "7ª planta exterior con ascensor, amueblado, salón con acceso a terraza, cocina equipada (frigorífico, lavadora, vitrocerámica, termo eléctrico, extractor), aire acondicionado y TV. El anunciante realiza filtrado estricto de perfiles antes de responder.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/este-alcosa-torreblanca/alcosa/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Parque Alcosa) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
     },
     {
       "id": "sevilla-los-pajaritos-gorrion-750",
@@ -176,9 +272,9 @@
       "condiciones_especiales": "3ª planta exterior sin ascensor, cerca de metro 1º de Mayo y CC Los Arcos (disponible principios de enero). Se mantiene solo por cumplir precio/hab. con aviso explícito de zona conflictiva.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Cerro-Amate) el 2026-12-22.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Cerro-Amate) el 2026-12-23.",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-22",
+      "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
     }
   ],
@@ -280,6 +376,12 @@
       "motivo": "Excluido por ser alquiler de temporada (profesores/trabajadores desplazados)."
     },
     {
+      "titulo": "Piso Calle Mejillón (San Jerónimo, Sevilla, Wolo, 52 m²)",
+      "precio_eur": 570,
+      "habitaciones": 3,
+      "motivo": "Excluido por prohibición explícita de mascotas ('no se admiten mascotas') y figurar no disponible para visitas en wolorent.com."
+    },
+    {
       "titulo": "Casa/Piso Calle Carmen Gaona 'La del Petro' (Brenes, Zazume)",
       "precio_eur": 795,
       "habitaciones": 3,
@@ -290,6 +392,24 @@
       "precio_eur": 750,
       "habitaciones": 4,
       "motivo": "Excluido por ser alquiler de temporada."
+    },
+    {
+      "titulo": "Piso Torreblanca - Hacienda San Antonio (Sevilla, Hogalia Ref. 16239 / Idealista / Fotocasa, 80 m²)",
+      "precio_eur": 700,
+      "habitaciones": 3,
+      "motivo": "Excluido por prohibición explícita de mascotas ('no admite mascotas')."
+    },
+    {
+      "titulo": "Piso en San Pablo (Sevilla, Idealista)",
+      "precio_eur": 700,
+      "habitaciones": 3,
+      "motivo": "Excluido por ser alquiler de temporada / curso escolar para estudiantes."
+    },
+    {
+      "titulo": "Piso Calle Farruca (San Pablo, Sevilla, Idealista, 70-75 m²)",
+      "precio_eur": 750,
+      "habitaciones": 3,
+      "motivo": "Excluido por ser alquiler temporal (estudiantes o trabajadores temporales; rebajado de 850 € a 750 €)."
     },
     {
       "titulo": "Piso Calle Miguel Ángel (Bellavista, Sevilla, Idealista)",
@@ -397,7 +517,7 @@
       "titulo": "Piso Carretera de Carmona (Sevilla, 75 m², Alquiler Seguro)",
       "precio_eur": 795,
       "habitaciones": 3,
-      "motivo": "Ya figura no disponible en Alquiler Seguro y habitualmente no admite animales."
+      "motivo": "Ya figura no disponible en Alquiler Seguro y habitualmente no admite mascotas."
     },
     {
       "titulo": "Piso Calle José Hernández Gan (San Pablo, Sevilla, Idealista)",
@@ -406,7 +526,7 @@
       "motivo": "Excluido por precio (>= 800 €), alquiler de temporada y no admite mascotas."
     },
     {
-      "titulo": "Piso Carretera de Carmona (Arroyo - Santa Justa, Sevilla, Idealista)",
+      "titulo": "Piso Carretera de Carmona (Arroyo - Santa Justa, Idealista)",
       "precio_eur": 800,
       "habitaciones": 2,
       "motivo": "Excluido por precio (>= 800 €)."
