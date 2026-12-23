@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-23T01:35:00+01:00",
+  "ultima_actualizacion": "2026-12-23T12:18:16+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -107,7 +107,7 @@
       "verificacion_fuente": "Verificado activo en Idealista (listado Cruz Roja - Capuchinos) el 2026-12-23.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-macarena-ronda-pio-xii-650",
@@ -131,7 +131,7 @@
       "verificacion_fuente": "Verificado activo en Idealista (listado Pío XII) el 2026-12-23.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-san-jeronimo-mejillon-700",
@@ -176,10 +176,10 @@
       "condiciones_especiales": "4ª planta exterior con ascensor, amueblado, cocina totalmente equipada, armarios empotrados, aire acondicionado, zonas ajardinadas en la finca. Comunidad y plaza de garaje incluidas en el precio; junto a Carrefour Macarena y acceso a SE-30.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pino-montano/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Pino Montano) y Habitaclia el 2026-12-23; registrado en alquilerseguro.es sin aviso de baja.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Pino Montano) el 2026-12-23; registrado en alquilerseguro.es sin aviso de baja.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "brenes-habitaclia-ref333-750",
@@ -204,6 +204,30 @@
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
+    },
+    {
+      "id": "sevilla-macarena-leon-xiii-750",
+      "titulo": "Piso exterior sin amueblar en Calle de León XIII (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle de León XIII (Parlamento - Torneo, Macarena), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Macarena — Parlamento - Torneo (Calle de León XIII)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Macarena (León XIII / Parlamento - Torneo) es zona urbana consolidada junto al Hospital Virgen Macarena de Nivel 3 (Media / Estándar Urbano), con operativos policiales rutinarios de prevención sin tratarse de zona de exclusión severa.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 78,
+      "fianza": "1 mes legal obligatorio (750 € aprox.); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar (al entregarse sin muebles suele ser más negociable).",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "1ª planta exterior sin ascensor. Se entrega sin muebles, sin electrodomésticos y sin aire acondicionado; a pocos minutos del Hospital Universitario Virgen Macarena y bien comunicado con transporte público.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/parlamento-torneo/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Parlamento - Torneo / Macarena) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
     },
     {
       "id": "sevilla-tiro-de-linea-nuestra-senora-mercedes-750",
@@ -233,9 +257,9 @@
       "id": "sevilla-alcosa-ildefonso-maranon-750",
       "titulo": "Piso exterior amueblado con terraza y ascensor en Parque Alcosa (3 hab.)",
       "portal": "Idealista",
-      "ubicacion": "Avenida Ildefonso Marañón Lavín, Parque Alcosa, Sevilla",
+      "ubicacion": "Avenida Ildefonso Marañón Lavín, 6, Parque Alcosa, Sevilla",
       "municipio": "Sevilla",
-      "barrio_o_calle": "Parque Alcosa (Av. Ildefonso Marañón Lavín)",
+      "barrio_o_calle": "Parque Alcosa (Av. Ildefonso Marañón Lavín, 6)",
       "nivel_seguridad": 4,
       "justificacion_seguridad": "Parque Alcosa figura en Nivel 4 (Seguridad Baja / Precaución Alta): en 2025-2026 registró movilizaciones vecinales por inseguridad y sucesos graves en el colindante Parque del Tamarguillo (iluminación/vigilancia insuficiente), además de robos en trasteros.",
       "precio_mensual_eur": 750,
@@ -251,7 +275,7 @@
       "verificacion_fuente": "Verificado activo en Idealista (listado Parque Alcosa) el 2026-12-23.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-los-pajaritos-gorrion-750",
@@ -259,7 +283,7 @@
       "portal": "Idealista",
       "ubicacion": "Calle Gorrión, 20, Los Pajaritos / Amate, Sevilla",
       "municipio": "Sevilla",
-      "barrio_o_calle": "Los Pajaritos / Tres Barrios-Amate (Calle Gorrión)",
+      "barrio_o_calle": "Los Pajaritos / Tres Barrios-Amate (Calle Gorrión, 20)",
       "nivel_seguridad": 5,
       "justificacion_seguridad": "ALERTA DE SEGURIDAD: Los Pajaritos / Tres Barrios-Amate figura de forma reiterada entre las zonas de menor renta media de España (INE) y mayor vulnerabilidad/conflictividad social (hurtos, vandalismo, reyertas).",
       "precio_mensual_eur": 750,
@@ -400,6 +424,12 @@
       "motivo": "Excluido por prohibición explícita de mascotas ('no admite mascotas')."
     },
     {
+      "titulo": "Piso Madre de Dios / Ronda del Tamarguillo (Los Pajaritos, Sevilla, Idealista, 65 m²)",
+      "precio_eur": 700,
+      "habitaciones": 3,
+      "motivo": "Excluido por prohibición explícita de mascotas ('no se admiten animales')."
+    },
+    {
       "titulo": "Piso en San Pablo (Sevilla, Idealista)",
       "precio_eur": 700,
       "habitaciones": 3,
@@ -412,6 +442,36 @@
       "motivo": "Excluido por ser alquiler temporal (estudiantes o trabajadores temporales; rebajado de 850 € a 750 €)."
     },
     {
+      "titulo": "Piso reformado integralmente en San Jerónimo (Sevilla, Idealista, 60 m²)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Excluido por prohibición explícita de mascotas ('no admite mascotas') y ser alquiler de temporada."
+    },
+    {
+      "titulo": "Piso Calle Eva Cervantes, 11 (Juan XXIII, Sevilla, Idealista, 70 m²)",
+      "precio_eur": 750,
+      "habitaciones": 3,
+      "motivo": "Excluido por prohibición explícita de mascotas ('no se admiten mascotas')."
+    },
+    {
+      "titulo": "Piso Calle Castillo de Constantina, 1 (Bami - Pineda, Sevilla, Idealista, 90 m²)",
+      "precio_eur": 750,
+      "habitaciones": 3,
+      "motivo": "Excluido por ser alquiler de temporada (frente al Hospital Virgen del Rocío / zona universitaria)."
+    },
+    {
+      "titulo": "Piso Calle Camino de la Ermita de Virgen de Valme (Bellavista, Sevilla, Idealista, 75 m²)",
+      "precio_eur": 750,
+      "habitaciones": 3,
+      "motivo": "Excluido por ser alquiler de temporada."
+    },
+    {
+      "titulo": "Piso Zona Doctor Fedriani (Macarena, Sevilla, Idealista, 67 m²)",
+      "precio_eur": 750,
+      "habitaciones": 3,
+      "motivo": "Excluido por ser alquiler de temporada para estudiantes."
+    },
+    {
       "titulo": "Piso Calle Miguel Ángel (Bellavista, Sevilla, Idealista)",
       "precio_eur": 750,
       "habitaciones": 2,
@@ -422,6 +482,18 @@
       "precio_eur": 750,
       "habitaciones": 2,
       "motivo": "Excluido por prohibición explícita de mascotas ('no se aceptan animales' en Alquiler Seguro / Habitaclia; anunciado entre 750 € y 800 €)."
+    },
+    {
+      "titulo": "Piso Avenida de los Gavilanes (Sevilla, Alquiler Seguro, 75 m²)",
+      "precio_eur": 750,
+      "habitaciones": 3,
+      "motivo": "Ya no disponible en Alquiler Seguro."
+    },
+    {
+      "titulo": "Piso Plaza Oriente (Sevilla, Alquiler Seguro, 81 m²)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible en Alquiler Seguro."
     },
     {
       "titulo": "Piso Av. Doctor Fedriani (Macarena, Sevilla, 70 m², Idealista)",
@@ -542,6 +614,12 @@
       "precio_eur": 830,
       "habitaciones": 3,
       "motivo": "Excluido por precio (>= 800 €)."
+    },
+    {
+      "titulo": "Piso Calle León XIII (Parlamento - Torneo, Macarena, Sevilla, Alquiler Seguro, 100 m²)",
+      "precio_eur": 850,
+      "habitaciones": 4,
+      "motivo": "Excluido por precio (>= 800 €) y prohibición explícita de mascotas ('no se aceptan animales')."
     },
     {
       "titulo": "Piso Alameda / Casco Antiguo (Sevilla, Tecnocasa)",
