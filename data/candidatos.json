@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-23T18:25:00+01:00",
+  "ultima_actualizacion": "2026-12-23T19:35:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -32,7 +32,7 @@
       "condiciones_especiales": "3ª planta exterior sin ascensor, amueblado, cocina equipada, balcón, trastero y orientación sur. Disponible a partir del 15 de enero de 2027; contacto preferente por WhatsApp.",
       "enlace": "https://www.idealista.com/inmueble/106381805/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/106381805) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/106381805, 690 €/mes, C/ Guadalimar 8) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
@@ -56,10 +56,10 @@
       "condiciones_especiales": "Bajo exterior con ascensor, reformado, comunidad incluida en el precio, cocina equipada con electrodomésticos, aire acondicionado frío/calor y suelos de gres.",
       "enlace": "https://www.idealista.com/inmueble/99172835/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/99172835) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/99172835, 750 €/mes) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-triana-tadeo-soler-790",
@@ -80,34 +80,10 @@
       "condiciones_especiales": "Bajo exterior sin ascensor con entrada independiente desde la calle, 2 dormitorios + 1 despacho, pequeño patio, aire acondicionado, semiamueblado (opción con o sin muebles), cocina equipada. Comunidad y agua incluidas.",
       "enlace": "https://www.idealista.com/inmueble/113312557/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/113312557) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/113312557, 790 €/mes, Urbanarte Sevilla) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
-    },
-    {
-      "id": "sevilla-nervion-padre-pedro-ayala-795",
-      "titulo": "Piso exterior de 2 hab. junto a metro Gran Plaza en Nervión",
-      "portal": "Idealista",
-      "ubicacion": "Calle Padre Pedro Ayala, 68, Gran Plaza - Ciudad Jardín (Nervión), Sevilla",
-      "municipio": "Sevilla",
-      "barrio_o_calle": "Nervión — Gran Plaza (Calle Padre Pedro Ayala, 68)",
-      "nivel_seguridad": 2,
-      "justificacion_seguridad": "Nervión (entorno Gran Plaza / Ciudad Jardín) es una zona residencial y comercial consolidada y muy segura (Nivel 2 — Seguridad Alta).",
-      "precio_mensual_eur": 795,
-      "habitaciones": 2,
-      "banos": 1,
-      "metros_m2": 55,
-      "fianza": "1 mes legal obligatorio (795 € aprox.); confirmar si piden garantía adicional.",
-      "mascotas": "No indicado — preguntar.",
-      "tipo_contrato": "Residencial (confirmar contrato habitual LAU y que no sea solo temporada universitaria —zona con alta demanda estudiantil— ni permanencia 5+ años).",
-      "condiciones_especiales": "3ª planta exterior sin ascensor, salón, cocina con lavadero, muy próximo a la parada de metro Gran Plaza.",
-      "enlace": "https://www.idealista.com/inmueble/113217692/",
-      "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/113217692) el 2026-12-23.",
-      "primera_deteccion": "2026-12-23",
-      "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
     },
     {
       "id": "brenes-pablo-iglesias-650",
@@ -128,7 +104,7 @@
       "condiciones_especiales": "Casa o chalet independiente en planta baja, amueblada y con cocina equipada, patio y lavadero (cerca CEIP Manuel de Falla y estación).",
       "enlace": "https://www.idealista.com/inmueble/113098178/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/113098178) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/113098178, 650 €/mes, C/ Pablo Iglesias s/n) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
@@ -152,7 +128,7 @@
       "condiciones_especiales": "1ª planta exterior sin ascensor (78 m² construidos / 72 m² útiles). Sin amueblar, sin electrodomésticos (cocina sin equipar), sin aire acondicionado ni calefacción. Junto al Hospital Virgen Macarena.",
       "enlace": "https://www.idealista.com/inmueble/111442155/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/111442155) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/111442155, 750 €/mes, C/ de León XIII) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
@@ -176,7 +152,7 @@
       "condiciones_especiales": "Planta baja interior con jardín, recién reformado en estado excelente, amueblado, cocina equipada, salón y aire acondicionado. Anunciado por particular en Habitaclia; bien comunicado con TUSSAM, Cercanías Virgen del Rocío y entorno de El Porvenir.",
       "enlace": "https://www.habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Habitaclia (ficha directa C/ Ntra. Sra. de las Mercedes, 12) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Habitaclia (ficha directa C/ Ntra. Sra. de las Mercedes, 12, 750 €/mes) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
@@ -200,10 +176,10 @@
       "condiciones_especiales": "3ª planta exterior sin ascensor, amueblado, distribuido en 2 dormitorios con cama de matrimonio + 1 habitación destinada a estudio, salón y cocina equipada.",
       "enlace": "https://www.idealista.com/inmueble/99875685/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/99875685) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/99875685, 775 €/mes, C/ Pilistra 2) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-los-pajaritos-gorrion-750",
@@ -224,13 +200,31 @@
       "condiciones_especiales": "3ª planta exterior sin ascensor, cerca de metro 1º de Mayo y CC Los Arcos (disponible principios de enero). Se mantiene solo por cumplir precio/hab. con aviso explícito de zona conflictiva.",
       "enlace": "https://www.idealista.com/inmueble/83932039/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/83932039) el 2026-12-23.",
+      "verificacion_fuente": "Verificado en vivo en Idealista (inmueble/83932039, 750 €/mes, C/ Gorrión 20) el 2026-12-23 (19:35).",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
     }
   ],
   "retirados": [
+    {
+      "id": "sevilla-nervion-padre-pedro-ayala-795",
+      "titulo": "Piso exterior de 2 hab. junto a metro Gran Plaza en Nervión",
+      "portal": "Idealista",
+      "ubicacion": "Calle Padre Pedro Ayala, 68, Gran Plaza - Ciudad Jardín (Nervión), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Nervión — Gran Plaza (Calle Padre Pedro Ayala, 68)",
+      "nivel_seguridad": 2,
+      "precio_mensual_eur": 795,
+      "habitaciones": 2,
+      "metros_m2": 55,
+      "enlace": "https://www.idealista.com/inmueble/113217692/",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "fecha_retirada": "2026-12-23",
+      "motivo_retirada": "No supera la verificación de fuente exacta: site:idealista.com/inmueble/113217692/ no devuelve anuncio activo en Sevilla (sin resultados con barra final y apunta a un piso en venta en Madrid sin ella, sin ficha directa activa alternativa en portales primarios).",
+      "estado": "RETIRADO"
+    },
     {
       "id": "brenes-callejuela-tio-tuerto-600",
       "titulo": "Piso exterior amueblado con terraza y balcones en el centro de Brenes (3 hab.)",
@@ -483,6 +477,12 @@
     }
   ],
   "descartados": [
+    {
+      "titulo": "Piso exterior en Torreblanca (Sevilla, Yaencontre, 1ª planta)",
+      "precio_eur": 600,
+      "habitaciones": 2,
+      "motivo": "Excluido por prohibición explícita de mascotas ('No se admiten mascotas'); exige además 2 meses entre fianza y garantía adicional y avalista imprescindible."
+    },
     {
       "titulo": "Piso Calle 28 de Febrero (Brenes)",
       "precio_eur": 450,
