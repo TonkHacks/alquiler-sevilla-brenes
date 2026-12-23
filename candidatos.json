@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-23T12:18:16+01:00",
+  "ultima_actualizacion": "2026-12-23T18:05:07+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -13,6 +13,30 @@
     "prioridad": "Nivel de seguridad ascendente (1 mejor -> 5 evitar), luego precio ascendente."
   },
   "candidatos": [
+    {
+      "id": "sevilla-pedro-salvador-guadalimar-690",
+      "titulo": "Piso exterior de larga temporada en Pedro Salvador (3 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Guadalimar, Pedro Salvador (Bellavista - La Palmera), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Pedro Salvador (Calle Guadalimar)",
+      "nivel_seguridad": 2,
+      "justificacion_seguridad": "Pedro Salvador (barriada Santa Ana, Distrito Bellavista - La Palmera, junto a Heliópolis y Los Bermejales) es un núcleo residencial tradicional muy tranquilo y familiar sin conflictividad violenta estructural (Nivel 2 — Seguridad Alta; matiz habitual en prensa 2025-2026 de robos oportunistas en viviendas en el entorno Sur / La Palmera).",
+      "precio_mensual_eur": 690,
+      "habitaciones": 3,
+      "banos": 1,
+      "metros_m2": 70,
+      "fianza": "1 mes legal obligatorio (690 € aprox.); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Alquiler de larga temporada (el anuncio especifica expresamente que no es alquiler de corta duración ni por habitaciones; confirmar contrato LAU estándar y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "3ª planta exterior sin ascensor. Contacto preferente por WhatsApp según el anuncio; bien comunicado con SE-30, Av. de Jerez, Heliópolis y transporte urbano.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/pedro-salvador/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Pedro Salvador) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
+    },
     {
       "id": "sevilla-bellavista-guadalajara-720",
       "titulo": "Piso exterior amueblado con balcón y terraza en Bellavista (2 hab.)",
@@ -60,6 +84,30 @@
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
+    },
+    {
+      "id": "brenes-callejuela-tio-tuerto-600",
+      "titulo": "Piso exterior amueblado con terraza y balcones en el centro de Brenes (3 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Callejuela Tío Tuerto, 6 (centro urbano), Brenes, Sevilla",
+      "municipio": "Brenes",
+      "barrio_o_calle": "Centro de Brenes (Callejuela Tío Tuerto, 6)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Calle residencial céntrica de Brenes sin registros de robos ni agresiones en prensa. Se mantiene Nivel 3 general del municipio (Media / Estándar Urbano) por alertas locales recientes 2025-ene 2026 (especialmente en el entorno de la estación de tren), siendo preferible el centro urbano.",
+      "precio_mensual_eur": 600,
+      "habitaciones": 3,
+      "banos": 1,
+      "metros_m2": 110,
+      "fianza": "1 mes legal obligatorio (600 €); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (no marcado como temporada; confirmar duración habitual LAU y ausencia de permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "1ª planta exterior sin ascensor (110 m² construidos / 100 m² útiles), luminoso, amueblado, cocina equipada, terraza y balcones.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/brenes-sevilla/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Brenes) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
     },
     {
       "id": "brenes-pablo-iglesias-650",
@@ -128,7 +176,7 @@
       "condiciones_especiales": "Renta base 650 €/mes + 35 €/mes de comunidad (685 €/mes total). 2ª planta exterior sin ascensor, 3 dormitorios, salón, cocina y balcón; sin amueblar (cuenta con algunos muebles aprovechables).",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Pío XII) el 2026-12-23.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Pío XII / Villegas - Los Príncipes) el 2026-12-23.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
@@ -176,7 +224,7 @@
       "condiciones_especiales": "4ª planta exterior con ascensor, amueblado, cocina totalmente equipada, armarios empotrados, aire acondicionado, zonas ajardinadas en la finca. Comunidad y plaza de garaje incluidas en el precio; junto a Carrefour Macarena y acceso a SE-30.",
       "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pino-montano/",
       "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado activo en Idealista (listado Pino Montano) el 2026-12-23; registrado en alquilerseguro.es sin aviso de baja.",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Pino Montano) y disponible en alquilerseguro.es el 2026-12-23.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
       "estado": "ACTIVO"
@@ -206,6 +254,30 @@
       "estado": "ACTIVO"
     },
     {
+      "id": "sevilla-cerro-aguila-juan-talavera-idealista-750",
+      "titulo": "Piso exterior reformado con pequeña terraza en Cerro del Águila (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle Juan Talavera Heredia, Cerro del Águila (Cerro-Amate), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Cerro del Águila (Calle Juan Talavera Heredia)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Cerro del Águila es un barrio tradicional consolidado de Nivel 3 (Media / Estándar Urbano); quejas puntuales por vandalismo nocturno o robos en vehículos estacionados, sin tratarse de zona de exclusión severa.",
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "banos": 1,
+      "metros_m2": 49,
+      "fianza": "1 mes legal obligatorio (750 € aprox.); confirmar si piden garantía adicional.",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "No marcado como temporada en Idealista (confirmar contrato habitual LAU, que no sea solo temporada/estudiantes —anuncio similar estuvo indexado en Livix— y ausencia de permanencia 5+ años).",
+      "condiciones_especiales": "2ª planta exterior sin ascensor, reformado hace pocos años, salón con cocina americana amueblada con electrodomésticos, pequeña terraza, suelos de gres, ventanas climalit y aire acondicionado. Próximo a metro La Plata / Cocheras y TUSSAM.",
+      "enlace": "https://www.idealista.com/alquiler-viviendas/sevilla/cerro-amate/cerro-del-aguila/",
+      "enlace_tipo": "busqueda_portal",
+      "verificacion_fuente": "Verificado activo en Idealista (listado Cerro del Águila) el 2026-12-23.",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-23",
+      "estado": "NUEVO"
+    },
+    {
       "id": "sevilla-macarena-leon-xiii-750",
       "titulo": "Piso exterior sin amueblar en Calle de León XIII (2 hab.)",
       "portal": "Idealista",
@@ -227,7 +299,7 @@
       "verificacion_fuente": "Verificado activo en Idealista (listado Parlamento - Torneo / Macarena) el 2026-12-23.",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-23",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-tiro-de-linea-nuestra-senora-mercedes-750",
@@ -484,6 +556,12 @@
       "motivo": "Excluido por prohibición explícita de mascotas ('no se aceptan animales' en Alquiler Seguro / Habitaclia; anunciado entre 750 € y 800 €)."
     },
     {
+      "titulo": "Piso Calle López de Gómara (Triana, Sevilla, 75 m², Alquiler Seguro)",
+      "precio_eur": 750,
+      "habitaciones": 2,
+      "motivo": "Ya no disponible en Alquiler Seguro y prohíbe explícitamente mascotas ('no acepta animales')."
+    },
+    {
       "titulo": "Piso Avenida de los Gavilanes (Sevilla, Alquiler Seguro, 75 m²)",
       "precio_eur": 750,
       "habitaciones": 3,
@@ -511,6 +589,12 @@
       "titulo": "Piso Calle Enladrillada (San Julián, Sevilla, 69 m², Housfy)",
       "precio_eur": 650,
       "habitaciones": 2,
+      "motivo": "Ya figura alquilado en Housfy."
+    },
+    {
+      "titulo": "Piso Calle Malaquita (Doctor Fedriani / Macarena, Sevilla, 90 m², Housfy)",
+      "precio_eur": 650,
+      "habitaciones": 3,
       "motivo": "Ya figura alquilado en Housfy."
     },
     {
@@ -562,9 +646,21 @@
       "motivo": "Ya no disponible / alquilado en Alquiler Seguro."
     },
     {
+      "titulo": "Piso Calle Fray Isidoro de Sevilla (Macarena, Sevilla, 116 m², Zazume)",
+      "precio_eur": 790,
+      "habitaciones": 3,
+      "motivo": "Figura RESERVADO / No disponible en Zazume."
+    },
+    {
       "titulo": "Piso Calle Bidasoa (Barrio León - Tardón / Triana, Sevilla, 60 m², Housfy)",
       "precio_eur": 795,
       "habitaciones": 2,
+      "motivo": "Ya figura alquilado en Housfy."
+    },
+    {
+      "titulo": "Piso Calle Demófilo (Sevilla Este / Av. de las Ciencias, Sevilla, 110 m², Housfy)",
+      "precio_eur": 795,
+      "habitaciones": 4,
       "motivo": "Ya figura alquilado en Housfy."
     },
     {
@@ -580,13 +676,13 @@
       "motivo": "Ya figura Alquilado en Wolo (wolorent.com) y además prohíbe explícitamente mascotas ('no se admiten mascotas')."
     },
     {
-      "titulo": "Piso Av. del Romanticismo (Macarena / Cartuja, Sevilla, 90 m², Alquiler Seguro)",
+      "titulo": "Av. del Romanticismo (Macarena / Cartuja, Sevilla, 90 m², Alquiler Seguro)",
       "precio_eur": 795,
       "habitaciones": 3,
       "motivo": "Excluido por prohibición explícita de mascotas ('No se aceptan animales' en Alquiler Seguro)."
     },
     {
-      "titulo": "Piso Carretera de Carmona (Sevilla, 75 m², Alquiler Seguro)",
+      "titulo": "Carretera de Carmona (Sevilla, 75 m², Alquiler Seguro)",
       "precio_eur": 795,
       "habitaciones": 3,
       "motivo": "Ya figura no disponible en Alquiler Seguro y habitualmente no admite mascotas."
