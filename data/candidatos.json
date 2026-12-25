@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-25T06:05:05+01:00",
+  "ultima_actualizacion": "2026-12-25T12:05:06+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -624,6 +624,24 @@
     }
   ],
   "descartados": [
+    {
+      "titulo": "Piso Calle Rosa Chacel, 10 (La Rinconada, Idealista, 90 m², garaje incl.)",
+      "precio_eur": 760,
+      "habitaciones": 3,
+      "motivo": "Excluido por contrato inicial de alquiler de temporada (10-11 meses, dirigido a personas solas o parejas / trabajadores temporales; verificado en Idealista el 2026-12-25)."
+    },
+    {
+      "titulo": "Piso Calle Párroco Antonio González Abato (entorno Virgen del Rocío, Sevilla, Wolo, 74 m²)",
+      "precio_eur": 795,
+      "habitaciones": 2,
+      "motivo": "Excluido por prohibición explícita de mascotas ('Mascotas: No admitidas' en wolorent.com) y por figurar actualmente no disponible para visitas (verificado el 2026-12-25)."
+    },
+    {
+      "titulo": "Casa/Chalet Camino Betis, 379 (Urbanización Tarazona, La Rinconada, Idealista/caché, 98 m²)",
+      "precio_eur": 740,
+      "habitaciones": 2,
+      "motivo": "No incorporado a candidatos por regla anti-caché: no se ha podido verificar URL directa individual activa (idealista.com/inmueble/<id>/) ni fecha/política de mascotas (además, Urbanización Tarazona registró la Operación policial 'Derbi' en nov. 2026)."
+    },
     {
       "titulo": "Piso Calle Doctores González Meneses (Doctor Fedriani / Macarena, Sevilla, Idealista, 50 m²)",
       "precio_eur": 700,

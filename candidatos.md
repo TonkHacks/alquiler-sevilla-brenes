@@ -1,6 +1,6 @@
 # Listado de Candidatos de Alquiler — Sevilla, Brenes y Municipios Conectados
 
-> **Última actualización**: 2026-12-25 06:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 12 activos · 0 retirados en esta comprobación)*
+> **Última actualización**: 2026-12-25 12:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 12 activos · 0 retirados en esta comprobación)*
 > **Total de candidatos activos**: 12 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
 
 ## Filtros aplicados
@@ -198,7 +198,7 @@
 
 ## Salidos del mercado
 
-> **En esta comprobación (2026-12-25 06:05)**: **Ninguno ha salido del mercado en esta comprobación.**
+> **En esta comprobación (2026-12-25 12:05)**: **Ninguno ha salido del mercado en esta comprobación.**
 
 ### Histórico de retirados
 | Inmueble | Nivel Seg. | Precio | Hab. | Fecha retirada | Motivo | Estado |
@@ -226,6 +226,9 @@
 
 | Inmueble | Precio | Hab. | Motivo de descarte |
 | :--- | :---: | :---: | :--- |
+| **C/ Rosa Chacel, 10 (La Rinconada, Idealista, 90 m², garaje incl.)** | 760 €/mes | 3 | **Alquiler de temporada** (contrato inicial de 10–11 meses, dirigido a personas solas o parejas / trabajadores desplazados; verificado en Idealista el 2026-12-25). |
+| **C/ Párroco Antonio González Abato (entorno Virgen del Rocío, Sevilla, Wolo, 74 m²)** | 795 €/mes | 2 | **Prohíbe explícitamente mascotas** (*"Mascotas: No admitidas"* en `wolorent.com`) y figura **no disponible para visitas** (verificado el 2026-12-25). |
+| **Camino Betis, 379 (Urbanización Tarazona, La Rinconada, Idealista/caché, 98 m²)** | 740 €/mes | 2 | **No verificable en URL directa individual** (`idealista.com/inmueble/<id>/`) ni política de mascotas — excluido por regla anti-caché (además, Urbanización Tarazona registró la Operación policial *Derbi* en nov. 2026). |
 | **C/ Doctores González Meneses (Doctor Fedriani / Macarena, Sevilla, Idealista, 50 m²)** | 700 €/mes | 2 | **Alquiler de temporada / "solo para estudiantes"** (verificado en Idealista el 2026-12-25; incluye agua, comunidad e internet). |
 | **C/ Heliche (Olivares, Zazume / Idealista, 80 m²)** | 600 €/mes | 2 | **Alquilado / no disponible** en la web oficial de la agencia gestora (Zazume) y **prohíbe explícitamente mascotas** (*"No se aceptan mascotas"*). |
 | **Zona Plaza de San Fernando (Los Rosales / Tocina, Idealista)** | — | — | **Alquiler de temporada**. |
