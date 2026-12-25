@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-25T00:05:07+01:00",
+  "ultima_actualizacion": "2026-12-25T06:05:05+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -624,6 +624,12 @@
     }
   ],
   "descartados": [
+    {
+      "titulo": "Piso Calle Doctores González Meneses (Doctor Fedriani / Macarena, Sevilla, Idealista, 50 m²)",
+      "precio_eur": 700,
+      "habitaciones": 2,
+      "motivo": "Excluido por ser alquiler de temporada ('solo para estudiantes', verificado en Idealista el 2026-12-25; incluye agua, comunidad e internet)."
+    },
     {
       "titulo": "Piso / Dúplex Calle Heliche (Olivares, Zazume / Idealista, 80 m²)",
       "precio_eur": 600,

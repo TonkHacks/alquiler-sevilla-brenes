@@ -1,6 +1,6 @@
 # Listado de Candidatos de Alquiler — Sevilla, Brenes y Municipios Conectados
 
-> **Última actualización**: 2026-12-25 00:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 12 activos · 0 retirados en esta comprobación)*
+> **Última actualización**: 2026-12-25 06:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 12 activos · 0 retirados en esta comprobación)*
 > **Total de candidatos activos**: 12 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
 
 ## Filtros aplicados
@@ -198,7 +198,7 @@
 
 ## Salidos del mercado
 
-> **En esta comprobación (2026-12-25 00:05)**: **Ninguno ha salido del mercado en esta comprobación.**
+> **En esta comprobación (2026-12-25 06:05)**: **Ninguno ha salido del mercado en esta comprobación.**
 
 ### Histórico de retirados
 | Inmueble | Nivel Seg. | Precio | Hab. | Fecha retirada | Motivo | Estado |
@@ -226,6 +226,7 @@
 
 | Inmueble | Precio | Hab. | Motivo de descarte |
 | :--- | :---: | :---: | :--- |
+| **C/ Doctores González Meneses (Doctor Fedriani / Macarena, Sevilla, Idealista, 50 m²)** | 700 €/mes | 2 | **Alquiler de temporada / "solo para estudiantes"** (verificado en Idealista el 2026-12-25; incluye agua, comunidad e internet). |
 | **C/ Heliche (Olivares, Zazume / Idealista, 80 m²)** | 600 €/mes | 2 | **Alquilado / no disponible** en la web oficial de la agencia gestora (Zazume) y **prohíbe explícitamente mascotas** (*"No se aceptan mascotas"*). |
 | **Zona Plaza de San Fernando (Los Rosales / Tocina, Idealista)** | — | — | **Alquiler de temporada**. |
 | **Casa adosada en Villanueva del Ariscal (Idealista, ~140 m²)** | 850 €/mes | 3 | Precio **≥ 800 €**. |
