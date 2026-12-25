@@ -1,6 +1,6 @@
 # Listado de Candidatos de Alquiler — Sevilla, Brenes y Municipios Conectados
 
-> **Última actualización**: 2026-12-25 12:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 12 activos · 0 retirados en esta comprobación)*
+> **Última actualización**: 2026-12-25 18:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 12 activos · 0 retirados en esta comprobación)*
 > **Total de candidatos activos**: 12 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
 
 ## Filtros aplicados
@@ -198,7 +198,7 @@
 
 ## Salidos del mercado
 
-> **En esta comprobación (2026-12-25 12:05)**: **Ninguno ha salido del mercado en esta comprobación.**
+> **En esta comprobación (2026-12-25 18:05)**: **Ninguno ha salido del mercado en esta comprobación.**
 
 ### Histórico de retirados
 | Inmueble | Nivel Seg. | Precio | Hab. | Fecha retirada | Motivo | Estado |
@@ -226,6 +226,12 @@
 
 | Inmueble | Precio | Hab. | Motivo de descarte |
 | :--- | :---: | :---: | :--- |
+| **C/ Gardenia (Zona Pío XII, Macarena, Sevilla, Wolo, 64 m²)** | 780 €/mes | 3 | **Prohíbe explícitamente mascotas** (*"Mascotas. No admitidas"* en `wolorent.com`; verificado el 2026-12-25). |
+| **Barriada Nuestra Señora de la Oliva (Su Eminencia - La Oliva, Sevilla, Idealista, 58 m²)** | 750 €/mes | 3 | **Alquiler de temporada** (verificado en Idealista el 2026-12-25). |
+| **C/ Eva Cervantes (Sevilla, Wolo, 80 m²)** | 750 €/mes | 3 | **Alquilado** en la web oficial de Wolo (`wolorent.com`; verificado el 2026-12-25). |
+| **C/ Telescopio (Sevilla, Zazume, 56 m²)** | 550 €/mes | 2 | **Reservado / no disponible** en la web oficial de Zazume (verificado el 2026-12-25). |
+| **C/ Soleá de Triana (Villanueva del Ariscal, Aljasol / Idealista caché, 120 m²)** | 650 €/mes | 2 | **No verificable en vivo / regla anti-caché**: no figura en el listado activo de Idealista Villanueva del Ariscal ni en la cartera activa de Aljasol (donde solo consta Ref. 2614 a 850 €/mes) y carece de URL directa individual verificable (2026-12-25). |
+| **Casa adosada / Dúplex Ref. 2614 (Villanueva del Ariscal, Aljasol, 190 m²)** | 850 €/mes | 3 | Precio **≥ 800 €** (verificado en `aljasol.com` el 2026-12-25). |
 | **C/ Rosa Chacel, 10 (La Rinconada, Idealista, 90 m², garaje incl.)** | 760 €/mes | 3 | **Alquiler de temporada** (contrato inicial de 10–11 meses, dirigido a personas solas o parejas / trabajadores desplazados; verificado en Idealista el 2026-12-25). |
 | **C/ Párroco Antonio González Abato (entorno Virgen del Rocío, Sevilla, Wolo, 74 m²)** | 795 €/mes | 2 | **Prohíbe explícitamente mascotas** (*"Mascotas: No admitidas"* en `wolorent.com`) y figura **no disponible para visitas** (verificado el 2026-12-25). |
 | **Camino Betis, 379 (Urbanización Tarazona, La Rinconada, Idealista/caché, 98 m²)** | 740 €/mes | 2 | **No verificable en URL directa individual** (`idealista.com/inmueble/<id>/`) ni política de mascotas — excluido por regla anti-caché (además, Urbanización Tarazona registró la Operación policial *Derbi* en nov. 2026). |
