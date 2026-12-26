@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-26T00:05:06+01:00",
+  "ultima_actualizacion": "2026-12-26T01:31:00+01:00",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 2,
@@ -41,7 +41,7 @@
       "condiciones_especiales": "3ª planta exterior sin ascensor, amueblado, cocina equipada, balcón, trastero y orientación sur. Disponible a partir del 15 de enero de 2027; contacto preferente por WhatsApp.",
       "enlace": "https://www.idealista.com/inmueble/106381805/",
       "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en Idealista (inmueble/106381805 y listado Sevilla, 690 €/mes, C/ Guadalimar 8) el 2026-12-26.",
+      "verificacion_fuente": "Verificado en Idealista (inmueble/106381805 y listado bami-pineda, 690 €/mes, C/ Guadalimar 8) el 2026-12-26.",
       "transporte_sevilla": "TUSSAM L3, L37 · Cercanías C-1/C-4/C-5 (Virgen del Rocío)",
       "tiempo_viaje_sevilla": "~15–20 min al centro",
       "primera_deteccion": "2026-12-23",
@@ -205,32 +205,6 @@
       "estado": "ACTIVO"
     },
     {
-      "id": "sevilla-macarena-leon-xiii-750",
-      "titulo": "Piso exterior sin amueblar en Calle de León XIII (2 hab.)",
-      "portal": "Idealista",
-      "ubicacion": "Calle de León XIII (Parlamento - Torneo, Macarena), Sevilla",
-      "municipio": "Sevilla",
-      "barrio_o_calle": "Macarena — Parlamento - Torneo (Calle de León XIII)",
-      "nivel_seguridad": 3,
-      "justificacion_seguridad": "Macarena (León XIII / Parlamento - Torneo) es zona urbana consolidada junto al Hospital Virgen Macarena de Nivel 3 (Media / Estándar Urbano), con operativos policiales rutinarios de prevención sin tratarse de zona de exclusión severa.",
-      "precio_mensual_eur": 750,
-      "habitaciones": 2,
-      "banos": 1,
-      "metros_m2": 78,
-      "fianza": "1 mes legal obligatorio (750 €). Gestionado por Rpb sa (Ref. 2).",
-      "mascotas": "No indicado — preguntar (al entregarse sin muebles suele ser más negociable).",
-      "tipo_contrato": "Vivienda habitual / larga duración (máx. 4 personas, admite niños; confirmar ausencia de permanencia obligatoria 5+ años).",
-      "condiciones_especiales": "1ª planta exterior sin ascensor (78 m² construidos / 72 m² útiles). Sin amueblar, sin electrodomésticos (cocina sin equipar), sin aire acondicionado ni calefacción. Junto al Hospital Virgen Macarena.",
-      "enlace": "https://www.idealista.com/inmueble/111442155/",
-      "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en Idealista (inmueble/111442155 y listado Macarena, 750 €/mes, C/ de León XIII) el 2026-12-26.",
-      "transporte_sevilla": "TUSSAM L1, L2, L3, L6, C1–C4",
-      "tiempo_viaje_sevilla": "~10–15 min al centro",
-      "primera_deteccion": "2026-12-23",
-      "ultima_verificacion": "2026-12-26",
-      "estado": "ACTIVO"
-    },
-    {
       "id": "sevilla-tiro-de-linea-nuestra-senora-mercedes-750",
       "titulo": "Bajo recién reformado con jardín de particular en Tiro de Línea (2 hab., 2 baños)",
       "portal": "Habitaclia",
@@ -281,6 +255,26 @@
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-26",
       "estado": "ACTIVO"
+    }
+  ],
+  "retirados": [
+    {
+      "id": "sevilla-macarena-leon-xiii-750",
+      "titulo": "Piso exterior sin amueblar en Calle de León XIII (2 hab.)",
+      "portal": "Idealista",
+      "ubicacion": "Calle de León XIII (Parlamento - Torneo, Macarena), Sevilla",
+      "municipio": "Sevilla",
+      "barrio_o_calle": "Macarena — Parlamento - Torneo (Calle de León XIII)",
+      "nivel_seguridad": 3,
+      "precio_mensual_eur": 750,
+      "habitaciones": 2,
+      "metros_m2": 78,
+      "enlace": "https://www.idealista.com/inmueble/111442155/",
+      "primera_deteccion": "2026-12-23",
+      "ultima_verificacion": "2026-12-26",
+      "fecha_retirada": "2026-12-26",
+      "motivo_retirada": "No supera la verificación estricta de fuente exacta: site:idealista.com/inmueble/111442155/ (con y sin barra final) devuelve anuncio eliminado o no disponible en Idealista y site:idealista.com/alquiler-viviendas/sevilla/macarena/ no halla oferta activa a 750 €/mes en C/ León XIII (el sub-listado parlamento-torneo/ conserva caché; sin ficha directa alternativa y sin degradar a listado de barrio).",
+      "estado": "RETIRADO"
     },
     {
       "id": "sevilla-macarena-pilistra-775",
@@ -290,23 +284,15 @@
       "municipio": "Sevilla",
       "barrio_o_calle": "Macarena — Villegas - Los Príncipes (Calle Pilistra, 2)",
       "nivel_seguridad": 3,
-      "justificacion_seguridad": "Macarena (Villegas - Los Príncipes) corresponde a Nivel 3 (Media / Estándar Urbano): barrio residencial popular con actuaciones policiales puntuales en vehículos o trasteros sin ser foco de exclusión extrema.",
       "precio_mensual_eur": 775,
       "habitaciones": 3,
-      "banos": 1,
       "metros_m2": 62,
-      "fianza": "1 mes legal obligatorio (775 € aprox.); solicita solvencia económica demostrable.",
-      "mascotas": "No indicado — preguntar.",
-      "tipo_contrato": "Residencial (confirmar contrato habitual LAU, no temporada, y ausencia de permanencia 5+ años).",
-      "condiciones_especiales": "3ª planta exterior sin ascensor, amueblado, distribuido en 2 dormitorios con cama de matrimonio + 1 habitación destinada a estudio, salón y cocina equipada.",
       "enlace": "https://www.idealista.com/inmueble/99875685/",
-      "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en Idealista (listado Macarena e inmueble/99875685, 775 €/mes, C/ Pilistra 2) el 2026-12-26.",
-      "transporte_sevilla": "TUSSAM L1, L2, L11, L12, L13",
-      "tiempo_viaje_sevilla": "~15–20 min al centro",
       "primera_deteccion": "2026-12-23",
       "ultima_verificacion": "2026-12-26",
-      "estado": "ACTIVO"
+      "fecha_retirada": "2026-12-26",
+      "motivo_retirada": "No supera la verificación estricta de fuente exacta: site:idealista.com/inmueble/99875685/ (con y sin barra final) no devuelve ficha activa en Idealista (los listados de barrio macarena/ y villegas-los-principes/ conservan caché; sin ficha directa alternativa en otros portales primarios y sin degradar a listado de barrio).",
+      "estado": "RETIRADO"
     },
     {
       "id": "sevilla-los-pajaritos-gorrion-750",
@@ -316,26 +302,16 @@
       "municipio": "Sevilla",
       "barrio_o_calle": "Los Pajaritos / Tres Barrios-Amate (Calle Gorrión, 20)",
       "nivel_seguridad": 5,
-      "justificacion_seguridad": "ALERTA DE SEGURIDAD: Los Pajaritos / Tres Barrios-Amate figura de forma reiterada entre las zonas de menor renta media de España (INE) y mayor vulnerabilidad/conflictividad social (hurtos, vandalismo, reyertas).",
       "precio_mensual_eur": 750,
       "habitaciones": 2,
-      "banos": null,
       "metros_m2": 55,
-      "fianza": "1 mes (750 €).",
-      "mascotas": "No indicado — preguntar.",
-      "tipo_contrato": "Particular; no marcado como temporada (confirmar duración).",
-      "condiciones_especiales": "3ª planta exterior sin ascensor, cerca de metro 1º de Mayo y CC Los Arcos (disponible principios de enero). Se mantiene solo por cumplir precio/hab. con aviso explícito de zona conflictiva.",
       "enlace": "https://www.idealista.com/inmueble/83932039/",
-      "enlace_tipo": "anuncio_directo",
-      "verificacion_fuente": "Verificado en Idealista (inmueble/83932039 y listado Cerro-Amate, 750 €/mes, C/ Gorrión 20) el 2026-12-26.",
-      "transporte_sevilla": "Metro L1 (1º de Mayo) · TUSSAM L22, L24, L29",
-      "tiempo_viaje_sevilla": "~15 min al centro",
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-26",
-      "estado": "ACTIVO"
-    }
-  ],
-  "retirados": [
+      "fecha_retirada": "2026-12-26",
+      "motivo_retirada": "No supera la verificación estricta de fuente exacta: site:idealista.com/inmueble/83932039/ (con y sin barra final) no devuelve ficha activa en Idealista (los listados de barrio cerro-amate/ y los-pajaritos/ conservan caché; sin ficha directa alternativa en otros portales primarios y sin degradar a listado de barrio).",
+      "estado": "RETIRADO"
+    },
     {
       "id": "utrera-consolacion-condes-vistahermosa-750",
       "titulo": "Casa / chalet de 2 plantas con garaje en Consolación — admite mascotas (3 hab., 3 baños)",
@@ -624,6 +600,18 @@
     }
   ],
   "descartados": [
+    {
+      "titulo": "Piso Calle Castillo de Alcalá de Guadaíra (Bami, Sevilla, Wolo, 90 m²)",
+      "precio_eur": 795,
+      "habitaciones": 2,
+      "motivo": "Figura Alquilado / ya no disponible en la web oficial de la agencia gestora (wolorent.com; verificado el 2026-12-26)."
+    },
+    {
+      "titulo": "Piso Calle Thailandia (Sevilla Este, Alquiler Seguro, 90 m²)",
+      "precio_eur": 790,
+      "habitaciones": 3,
+      "motivo": "Figura 'la vivienda ya no se encuentra disponible' en la web oficial de la agencia gestora (alquilerseguro.es; verificado el 2026-12-26)."
+    },
     {
       "titulo": "Chalet adosado Avenida de la Industria, 1b (Olivares, Habitaclia / Fotocasa, 190 m²)",
       "precio_eur": 750,
