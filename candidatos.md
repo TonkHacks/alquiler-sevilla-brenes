@@ -1,6 +1,6 @@
 # Listado de Candidatos de Alquiler — Sevilla, Brenes y Municipios Conectados
 
-> **Última actualización**: 2026-12-26 22:10 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 9 activos · 0 retirados en esta comprobación)*
+> **Fecha de actualización de los datos**: 2026-12-26 22:10 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 9 activos · 0 retirados en esta comprobación)*
 > **Total de candidatos activos**: 9 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
 
 ## Filtros aplicados
