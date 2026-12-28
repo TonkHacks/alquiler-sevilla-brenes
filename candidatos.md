@@ -1,6 +1,6 @@
 # Listado de Candidatos de Alquiler — Sevilla, Brenes y Municipios Conectados
 
-> **Fecha de actualización de los datos**: 2026-12-28 13:20 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 8 activos · 0 retirados en esta comprobación)*
+> **Fecha de actualización de los datos**: 2026-12-28 18:05 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 8 activos · 0 retirados en esta comprobación)*
 > **Total de candidatos activos**: 8 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
 
 ## Filtros aplicados
@@ -44,7 +44,7 @@
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Residencial (confirmar en ficha/visita que sea vivienda habitual LAU, no temporada, y sin permanencia obligatoria 5+ años).
 - **Portal / Enlace**: Idealista — [Ver anuncio 99172835](https://www.idealista.com/inmueble/99172835/)
-- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/99172835/` y listado `sevilla/los-remedios/tablada/`, Tablada / Los Remedios, particular, 750 €/mes, 75 m², 2 hab., 2 baños) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/99172835/` y listado `sevilla/los-remedios/tablada/`, Tablada / Los Remedios, particular `aticozahara`, 750 €/mes, 75 m², 2 hab., 2 baños) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 2. Piso reformado de 3 hab. junto a la estación de tren — San José de la Rinconada (La Rinconada)
@@ -57,7 +57,7 @@
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar contrato habitual LAU y ausencia de permanencia obligatoria 5+ años).
 - **Portal / Enlace**: Idealista — [Ver listado La Rinconada](https://www.idealista.com/alquiler-viviendas/la-rinconada-sevilla/)
-- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/la-rinconada-sevilla/`, 775 €/mes, 86 m², 3 hab., junto a estación) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/la-rinconada-sevilla/`, 775 €/mes, 86 m², 3 hab., junto a estación) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 3. Planta baja exterior con entrada independiente y patio — Calle Tadeo Soler, Triana (Sevilla)
@@ -70,7 +70,7 @@
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Larga duración / vivienda habitual (sin mención a temporada en la ficha en vivo; confirmar contrato LAU estándar y ausencia de permanencia 5+ años).
 - **Portal / Enlace**: Idealista — [Ver anuncio 113312557](https://www.idealista.com/inmueble/113312557/)
-- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/113312557/` y listado `sevilla/triana/`, 790 €/mes, Urbanarte Sevilla; también activo en Indomio, Pisos.com y Yaencontre) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/113312557/` y listado `sevilla/triana/`, 790 €/mes, Urbanarte Sevilla; también activo en Indomio y Pisos.com) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 4. Casa independiente en planta baja — Calle Pablo Iglesias s/n, Brenes
@@ -83,7 +83,7 @@
 - **Mascotas**: **No indicado — preguntar** (al tener patio y ser planta baja suele ser más negociable).
 - **Contrato / Condiciones**: Vivienda habitual (no marcado como temporada; confirmar que no exija permanencia obligatoria de 5+ años).
 - **Portal / Enlace**: Idealista — [Ver anuncio 113098178](https://www.idealista.com/inmueble/113098178/)
-- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/ "113098178"` y listado `brenes-sevilla/`, 650 €/mes, C/ Pablo Iglesias s/n, 120 m², 3 hab., particular Antonio) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/113098178/` y listado `brenes-sevilla/`, 650 €/mes, C/ Pablo Iglesias s/n, 120 m², 3 hab., particular Antonio) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 5. Piso exterior de 2 hab. sin honorarios — Av. del Matadero, Zona Centro (Utrera)
@@ -96,7 +96,7 @@
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar contrato habitual LAU y ausencia de permanencia obligatoria 5+ años).
 - **Portal / Enlace**: Idealista — [Ver listado Utrera](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/)
-- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/utrera-sevilla/`, Av. del Matadero, 690 €/mes, 73 m², 2 hab.) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/utrera-sevilla/`, Av. del Matadero, 690 €/mes, 73 m², 2 hab.) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 6. Piso céntrico amueblado de particular — Calle de la Priora, 22 (Lora del Río)
@@ -109,7 +109,7 @@
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Alquiler de larga duración (confirmar contrato habitual LAU y ausencia de permanencia obligatoria 5+ años).
 - **Portal / Enlace**: Fotocasa — [Ver listado Lora del Río](https://www.fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l)
-- **Verificación de fuente**: Verificado en Fotocasa (`site:fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l`, C/ de la Priora 22, 700 €/mes, 90 m², 3 hab., particular) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Fotocasa (`site:fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l`, C/ de la Priora 22, 700 €/mes, 90 m², 3 hab., particular) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 7. Bajo recién reformado con jardín de particular — Calle Nuestra Señora de las Mercedes, 12, Tiro de Línea (Sevilla)
@@ -122,7 +122,7 @@
 - **Mascotas**: **No indicado — preguntar** (al ser planta baja con jardín suele ser más negociable).
 - **Contrato / Condiciones**: No marcado como temporada (confirmar contrato habitual LAU, que no sea solo curso universitario y ausencia de permanencia 5+ años).
 - **Portal / Enlace**: Habitaclia — [Ver anuncio en Habitaclia](https://www.habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d)
-- **Verificación de fuente**: Verificado en Habitaclia (`site:habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d`, 750 €/mes, particular, ref. `8dd6dc621232`) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Habitaclia (`site:habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d`, 750 €/mes, particular, ref. `8dd6dc621232`) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ### 8. Piso amplio a estrenar — El Junquillo - Campoverde (Utrera)
@@ -135,14 +135,14 @@
 - **Mascotas**: **No indicado — preguntar**.
 - **Contrato / Condiciones**: Residencial (no marcado como temporada; confirmar contrato habitual LAU y ausencia de permanencia obligatoria 5+ años).
 - **Portal / Enlace**: Idealista — [Ver listado Utrera](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/)
-- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/utrera-sevilla/`, El Junquillo-Campoverde, 750 €/mes, 126 m², 4 hab., 2 baños) el 2026-12-28 (13:20).
+- **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/utrera-sevilla/`, El Junquillo-Campoverde, 750 €/mes, 126 m², 4 hab., 2 baños) el 2026-12-28 (18:05).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-28 · **Estado**: `ACTIVO`
 
 ---
 
 ## Salidos del mercado
 
-> **En esta comprobación (2026-12-28 13:20)**: Ninguno ha salido del mercado. Los 8 candidatos activos siguen verificados en sus fuentes exactas.
+> **En esta comprobación (2026-12-28 18:05)**: Ninguno ha salido del mercado. Los 8 candidatos activos siguen verificados en sus fuentes exactas.
 
 ### Histórico de retirados
 | Inmueble | Nivel Seg. | Precio | Hab. | Fecha retirada | Motivo | Estado |
@@ -174,6 +174,14 @@
 
 | Inmueble | Precio | Hab. | Motivo de descarte |
 | :--- | :---: | :---: | :--- |
+| **Barriada del Carmen (Torre Cruz - Los Molinos, Utrera, Idealista, 90 m²)** | 650 €/mes | 2 | **Alquiler de temporada / corta estancia** y **prohíbe explícitamente mascotas** (*"No se admiten animales"*; verificado en Idealista el 2026-12-28). |
+| **Casa / chalet independiente C/ Águila Perdicera, 2 (Cerro del Águila, Sevilla, Idealista, 68 m², parcela 100 m²)** | 650 €/mes | 2 | **No verificable en URL directa individual (`anuncio_directo`) / regla anti-caché**: carece de URL `idealista.com/inmueble/<id>/` verificable y no constan verificadas política de mascotas ni modalidad de contrato el 2026-12-28 (18:05). |
+| **Plaza Alegre (Ronda del Tamarguillo / Su Eminencia, Sevilla, Idealista, 54 m²)** | 750 €/mes | 2 | **No verificable en URL directa individual (`anuncio_directo`) / regla anti-caché**: carece de URL individual directa de alquiler verificable (`idealista.com/inmueble/<id>/`) y no constan verificadas política de mascotas ni modalidad de contrato el 2026-12-28 (18:05). |
+| **C/ Marruecos (San Jerónimo, Sevilla, Alquiler Seguro, 66 m²)** | 650 €/mes | 3 | **Ya no está disponible** en la web oficial de la agencia gestora (`alquilerseguro.es`; verificado el 2026-12-28). |
+| **C/ Ágata (Macarena, Sevilla, Alquiler Seguro, 65 m²)** | 700 €/mes | 3 | **Ya no está disponible** en la web oficial de la agencia gestora (`alquilerseguro.es`) y **prohíbe explícitamente mascotas** (*"no se aceptan animales"*; verificado el 2026-12-28). |
+| **C/ Francisco García Fuente (San José de la Rinconada, La Rinconada, Idealista, 50 m²)** | 650 €/mes | 1 | **Menos de 2 habitaciones** (1 hab.; verificado en Idealista el 2026-12-28). |
+| **Estudio / Apartamento Zona San José (San José de la Rinconada, La Rinconada, Idealista, 57 m², garaje incl.)** | 700 €/mes | 1 | **Alquiler de temporada** (estudiantes/funcionarios) y **menos de 2 habitaciones** (verificado en Idealista el 2026-12-28). |
+| **C/ Escultor Antonio Susillo (Torre Cruz - Los Molinos, Utrera, Idealista, 70 m²)** | 700 €/mes | 2 | **Alquiler de temporada escolar / docentes** (verificado en Idealista el 2026-12-28). |
 | **Residencial Vista Alegre / C/ Escritor Francisco Rivero (Vistalegre, Utrera, Idealista, 96 m²)** | 740 €/mes | 3 | **No verificable en URL directa individual (`anuncio_directo`) / regla anti-caché**: carece de URL `idealista.com/inmueble/<id>/` verificable, presenta horquilla de precios en la vía (740–900 €) y no constan verificadas política de mascotas ni modalidad de contrato el 2026-12-28 (13:20). |
 | **Piso próximo a Renfe (Centro / Estación, Utrera, Idealista, 97 m²)** | 735 €/mes | 3 | **Alquiler de temporada** (verificado en Idealista el 2026-12-28). |
 | **Zona Centro Ref. 0220918 (Utrera, Aruncy / Idealista, 95 m², garaje incl.)** | 800 €/mes | 3 | Precio **≥ 800 €** (verificado en Idealista / Aruncy el 2026-12-28). |
