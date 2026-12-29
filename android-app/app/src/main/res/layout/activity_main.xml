@@ -12,7 +12,7 @@
         android:layout_height="?attr/actionBarSize"
         android:background="@color/brand_primary"
         app:menu="@menu/top_app_bar_menu"
-        app:subtitle="Sevilla y Brenes · &lt;800 € · ≥2 hab."
+        app:subtitle="Sevilla y Brenes · &lt;800 € · ≥1 hab."
         app:subtitleTextColor="#DDF2EF"
         app:title="@string/app_name"
         app:titleTextColor="@android:color/white" />

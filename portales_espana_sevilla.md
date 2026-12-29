@@ -1,12 +1,14 @@
-# Catálogo de Portales y Fuentes de Alquiler de Pisos en España (Foco: Sevilla y Brenes)
+# Catálogo de Portales y Fuentes de Alquiler de Pisos en España (Foco: Sevilla Capital, Brenes y Municipios Conectados)
 
-> **Última actualización**: 2026-12-23 *(corrección de URLs 404 y advertencia anti-caché)*
-> **Objetivo**: Centralizar todas las fuentes activas de alquiler residencial en España, con énfasis especial en **Sevilla capital**, **provincia de Sevilla** y **Brenes**.
+> **Última actualización**: 2026-12-29 *(filtro ≥ 1 hab. y búsqueda dual / anti-falso-retiro universal en todos los portales)*
+> **Objetivo**: Centralizar todas las fuentes activas de alquiler residencial en España, con énfasis especial en **Sevilla capital**, **Brenes**, **La Rinconada / San José de la Rinconada**, **Cantillana**, **Tocina / Los Rosales**, **Lora del Río**, **Utrera**, **Arahal (El Arahal)**, **Benacazón**, **Villanueva del Ariscal** y **Olivares**.
 
 > **Regla de verificación estricta de fuentes**:
 > - Los agregadores de la sección 2 (**Trovit, Mitula, Nuroa, Nestoria, Waa2, Rentumo, M2bomber, 1001portales**) sirven **únicamente para descubrimiento**, nunca para validar disponibilidad ni incluirse como fuente única en `candidatos.json`.
 > - Cada candidato activo debe verificarse directamente en la **ruta exacta enlazada** de un portal primario o web oficial de agencia (`site:<ruta-exacta-del-enlace>`), priorizando siempre la **URL directa del anuncio individual** (`enlace_tipo: "anuncio_directo"`).
-> - **Advertencia sobre caché de buscadores**: `search_web` puede devolver fichas antiguas ya retiradas o modificadas (p. ej. estudios de 0 hab. o anuncios de hace meses). Si un anuncio no tiene URL directa individual verificada (`idealista.com/inmueble/<id>/`, `habitaclia.com/alquiler/.../d`), marcarlo como pendiente/no confirmado en vez de darlo por válido a ciegas, y nunca degradar una URL directa existente a un listado de barrio.
+> - **Cobertura de habitaciones y estado**: buscar siempre pisos/apartamentos/casas de **≥ 1 habitación** (1, 2, 3+ hab.; excluir solo estudios de 0 hab. sin dormitorio independiente), tanto **amueblados** como **sin amueblar (`no-amueblado`)**.
+> - **Búsqueda dual y protección anti-falso-retiro universal (TODOS los portales primarios)**: en Idealista, Fotocasa, Habitaclia, Pisos.com, Yaencontre, Indomio, Enalquiler, Tucasa, Hogaria, Globaliza, Ventadepisos, Milanuncios, Wallapop y webs de agencias/proptechs (`alquilerseguro.es`, `wolorent.com`, `zazume.com`, `housfy.com`, `sorteinmobiliaria.es`, etc.), buscar siempre tanto en rutas de **ficha individual** como en **listados de municipio/barrio/calle** (cubriendo `1, 2, 3+` hab., tanto amueblados como sin amueblar / `no-amueblado`). Si una URL directa no aparece indexada aún en Google (0 resultados sin mensaje explícito de baja/eliminado), comprobar respaldo en el listado vivo del municipio/calle del mismo portal y en la agencia gestora antes de darlo por retirado.
+> - **Advertencia sobre caché de buscadores**: `search_web` puede devolver fichas antiguas ya retiradas o modificadas, o bien retrasar la indexación de fichas `/d` recién publicadas. Se prioriza siempre `anuncio_directo`; solo si el anuncio recién publicado se confirma en el listado vivo de un portal primario (con calle/zona, precio `< 800 €`, hab. `≥ 1` y m² coincidentes, y sin constar no disponible en la agencia gestora) se permite incorporarlo provisionalmente como `busqueda_portal` para actualizarlo a `anuncio_directo` en cuanto se indexe. Nunca degradar una URL directa existente a un listado de barrio.
 > - El estado en la **web oficial de la agencia gestora** (`alquilerseguro.es`, `housfy.com`, `wolorent.com`, `zazume.com`, `sorteinmobiliaria.es`, etc.) prevalece siempre sobre cachés de portales externos: si la agencia indica *"no está disponible"*, *"alquilado"* o *"dado de baja"*, el inmueble pasa a `retirados`.
 > - Quedan **excluidas** las plataformas especializadas en alojamiento estudiantil o media estancia (**Livix, Live4Life, Spotahome, HousingAnywhere**), así como enlaces genéricos a portada (`enlace_tipo: "portal_raiz"`).
 
@@ -122,7 +124,7 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 
 ---
 
-## 8. Enlaces directos de búsqueda prefiltrada (Brenes y Sevilla)
+## 8. Enlaces directos de búsqueda prefiltrada (Sevilla, Brenes y municipios conectados)
 
 ### Brenes (Sevilla)
 - **Idealista (Brenes, alquiler)**: https://www.idealista.com/alquiler-viviendas/brenes-sevilla/
@@ -132,8 +134,11 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 - **Habitaclia (Brenes, alquiler)**: https://www.habitaclia.com/alquiler/viviendas/sevilla-provincia/brenes/s
 - **Sorte Inmobiliaria (alquileres Brenes)**: https://www.sorteinmobiliaria.es/inmobiliaria-brenes-sevilla-alqu.html
 
-### Sevilla capital (< 800 € / ≥ 2 hab.)
+### Sevilla capital (< 800 € / ≥ 1 hab.)
 - **Idealista (Sevilla capital, ordenado por precio ascendente)**: https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/?ordenado-por=precios-asc
+- **Idealista (Sevilla capital, 1 hab.)**: https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/con-de-un-dormitorio/
+- **Fotocasa (Sevilla capital, 1 hab.)**: https://www.fotocasa.es/es/alquiler/viviendas/sevilla-capital/1-habitacion/l
+- **Indomio (Sevilla, todos)**: https://www.indomio.es/alquiler-pisos/sevilla/
 - **Idealista (Sevilla capital, larga temporada ordenado por precio)**: https://www.idealista.com/alquiler-viviendas/sevilla-sevilla/con-alquiler-de-larga-temporada/?ordenado-por=precios-asc
 - **Idealista (Macarena, 2 hab.)**: https://www.idealista.com/alquiler-viviendas/sevilla/macarena/con-de-dos-dormitorios/
 - **Idealista (Macarena - Pío XII)**: https://www.idealista.com/alquiler-viviendas/sevilla/macarena/pio-xii/
@@ -146,3 +151,32 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 - **Alquiler Seguro (Sevilla provincia)**: https://www.alquilerseguro.es/viviendas?provincia=SEVILLA
 - **Enalquiler (Sevilla, 2 hab.)**: https://www.enalquiler.com/alquilar/alquiler-piso-2-habitaciones-sevilla_2_46424_43.html
 - **Indomio (Sevilla, 2 hab.)**: https://www.indomio.es/alquiler-pisos/sevilla/dos-habitaciones/
+
+### Municipios añadidos (Vega, Campiña y Aljarafe)
+- **La Rinconada / San José de la Rinconada**: [Idealista](https://www.idealista.com/alquiler-viviendas/la-rinconada-sevilla/) · [Fotocasa](https://www.fotocasa.es/es/alquiler/viviendas/la-rinconada/)
+- **Cantillana**: [Idealista](https://www.idealista.com/alquiler-viviendas/cantillana-sevilla/) · [Habitaclia](https://www.habitaclia.com/alquiler-en-cantillana.htm)
+- **Tocina / Los Rosales**: [Idealista](https://www.idealista.com/alquiler-viviendas/tocina-sevilla/)
+- **Lora del Río**: [Idealista](https://www.idealista.com/alquiler-viviendas/lora-del-rio-sevilla/) · [Fotocasa](https://www.fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l)
+- **Utrera**: [Idealista](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/) · [Fotocasa](https://www.fotocasa.es/es/alquiler/viviendas/utrera/)
+- **Arahal (El Arahal)**: [Idealista](https://www.idealista.com/alquiler-viviendas/arahal-sevilla/)
+- **Benacazón**: [Idealista](https://www.idealista.com/alquiler-viviendas/benacazon-sevilla/)
+- **Villanueva del Ariscal**: [Idealista](https://www.idealista.com/alquiler-viviendas/villanueva-del-ariscal-sevilla/)
+- **Olivares**: [Idealista](https://www.idealista.com/alquiler-viviendas/olivares-sevilla/)
+
+---
+
+## 9. Matriz de conexiones de transporte público a Sevilla (Cercanías / Bus y tiempos estimados)
+
+| Municipio | Líneas de Cercanías / Tren y Bus | Tiempo aproximado a Sevilla |
+| :--- | :--- | :--- |
+| **Sevilla capital** | Red urbana TUSSAM / Metro L1 / Cercanías | 10–20 min al centro según barrio |
+| **La Rinconada / San José de la Rinconada** | Cercanías C-1 (y C-3) · Bus M-111, M-112, M-115 | C-1: 10–15 min · Bus: 30–40 min |
+| **Brenes** | Cercanías C-1 · Bus M-216 | C-1: 20–25 min · Bus: 50–60 min |
+| **Utrera** | Cercanías C-1 · Bus M-221 | C-1: 25–30 min · Bus: 35–45 min |
+| **Cantillana** | Cercanías C-1 y C-3 · Bus interurbano (Autocares Paulino) | C-1: 28–33 min · Bus: 40–55 min |
+| **Tocina / Los Rosales** | Cercanías C-1 y C-3 (est. Los Rosales) · Bus interurbano (Monbus) | C-1/C-3: 30–35 min · Bus: 45–50 min |
+| **Villanueva del Ariscal** | Cercanías C-5 (est. Villanueva del Ariscal y Olivares) · Bus M-166, M-167 | C-5: 35–40 min · Bus: 30–35 min |
+| **Olivares** | Cercanías C-5 (est. Villanueva del Ariscal y Olivares) · Bus M-175 | C-5: 35–40 min · Bus: 35–45 min |
+| **Arahal (El Arahal)** | Renfe Media Distancia (directo) · Bus interurbano (Monbus) | Tren MD: 36–45 min · Bus: 45–60 min |
+| **Lora del Río** | Cercanías C-1 · Bus interurbano (Monbus) | C-1: 39–55 min · Bus: 60–75 min |
+| **Benacazón** | Cercanías C-5 · Bus M-168 (y circular M-102) | C-5: 45–50 min · Bus: 35–55 min |

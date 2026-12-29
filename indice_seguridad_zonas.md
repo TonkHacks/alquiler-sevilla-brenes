@@ -1,6 +1,6 @@
-# Índice de Seguridad por Zonas — Sevilla Capital y Brenes
+# Índice de Seguridad por Zonas — Sevilla Capital, Brenes y Municipios del Área Metropolitana / Vega / Campiña / Aljarafe
 
-> **Última actualización**: 2026-12-22
+> **Última actualización**: 2026-12-23 *(ampliado a La Rinconada, Cantillana, Tocina/Los Rosales, Lora del Río, Utrera, Arahal, Benacazón, Villanueva del Ariscal y Olivares)*
 > **Aclaración metodológica**: El **Balance de Criminalidad del Ministerio del Interior** publica datos oficiales agregados a nivel de **municipio** (no desglosa estadísticas por barrio). Para priorizar zonas de forma rigurosa, esta matriz combina:
 > 1. Balances de criminalidad oficiales del Ministerio del Interior (Sevilla municipio y provincia).
 > 2. Indicadores socioeconómicos del INE (renta media, desempleo) y zonas de actuación preferente ERACIS (Junta de Andalucía).
@@ -36,6 +36,9 @@
 - **Bellavista**: Barrio tradicional tranquilo y familiar, buena convivencia vecinal y baja criminalidad violenta.
 - **San Pablo / Santa Justa** *(entorno estación/Av. El Greco)*: Bien comunicado y funcional, criminalidad estándar de gran ciudad. *(Nota: muy escasa oferta < 800 €).*
 - **Sevilla Este** *(zonas residenciales consolidadas: Av. Emilio Lemos / Alcalde Luis Uruñuela / Colores-Entreparques)*: Urbanizaciones cerradas y ambiente familiar; *matiz*: en 2025–2026 la Policía Nacional desarticuló grupos dedicados a robos con fuerza en bloques residenciales y garajes del distrito Este.
+- **La Rinconada / San José de la Rinconada**: Tasa de criminalidad ~39,7/1.000 hab. (por debajo de la media nacional y provincial; robos con fuerza en domicilios 0,69/1.000 hab., inferior a la media española; descensos interanuales de infracciones penales). Entorno residencial consolidado.
+- **Arahal (El Arahal)**: Juntas Locales de Seguridad (Subdelegación del Gobierno y Guardia Civil) lo califican reiteradamente como municipio seguro (~30 puntos por debajo de la media provincial); solo repuntes puntuales leves en vehículos o ferias.
+- **Tocina / Los Rosales**: Localidad tranquila de la Vega del Guadalquivir sin conflictividad violenta estructural ni oleadas graves recientes; vigilancia preventiva habitual de Policía Local y Guardia Civil.
 
 ### Nivel 3 — Seguridad Media / Estándar Urbano
 - **Macarena (Pío XII / Cruz Roja / Sor Francisca Dorotea / León XIII)**: Zona muy consolidada y con servicios (Hospital Virgen Macarena). En 2025–2026 ha habido operativos policiales rutinarios para prevención de hurtos y reyertas puntuales en áreas de ocio/comercio, sin tratarse de una zona de exclusión severa.
@@ -44,10 +47,15 @@
 - **Rochelambert (Cerro-Amate)**: Aunque colinda administrativamente con zonas vulnerables, es un barrio muy comercial y consolidado con fuerte tejido vecinal.
 - **Cerro del Águila (Cerro-Amate)**: Barrio tradicional; quejas puntuales por vandalismo nocturno, quema de contenedores o robos en interior de vehículos estacionados.
 - **Brenes (Municipio — casco urbano general)**: Localidad normalmente tranquila de la Vega del Guadalquivir. **Alerta reciente (2025–2026)**: Se han registrado sucesos de impacto mediados por la Guardia Civil (asalto violento a una mujer en plena calle en junio de 2025 y robo violento con tirón en la **zona de la estación de tren** en enero de 2026 por un reincidente con antecedentes graves, además de operaciones previas contra redes de explotación laboral/delitos organizados). *Recomendación*: priorizar calles céntricas/residenciales frente al entorno inmediato de la estación de tren.
+- **Utrera**: Tasa estable (~43 delitos/1.000 hab.); en 2025–2026 la Guardia Civil realizó operaciones contra robos en viviendas ("testigos de siembra", pértigas) y atracos puntuales en estaciones de servicio.
+- **Lora del Río**: Dos oleadas mediáticas de delitos contra el patrimonio en 2025–2026 (Operación *Aljucal* en dic. 2025 por robos en 69 vehículos y detención en mayo 2026 por >30 robos en comercios), con detenciones efectivas y tensión de plantilla policial local.
+- **Villanueva del Ariscal y Olivares (Aljarafe)**: Municipios residenciales tranquilos afectados en 2025–2026 por delincuencia itinerante contra el patrimonio (bandas de robos en urbanizaciones/chalets desarticuladas en mar. 2026, bares en jul. 2026 y fincas/vehículos).
+- **Benacazón (Aljarafe)**: Cabecera C-5 afectada en 2026 por las mismas bandas itinerantes del Aljarafe y un suceso violento puntual en sep. 2026 (vecino detenido e ingresado en prisión por robos en coches y agresión con pala/cuchillo).
 
 ### Nivel 4 — Seguridad Baja / Precaución Alta
 - **Parque Alcosa** *(especialmente lindando con Parque del Tamarguillo)*: Aunque el núcleo residencial es obrero/familiar, en 2025–2026 hubo fuertes movilizaciones vecinales por inseguridad y una agresión sexual en el **Parque del Tamarguillo** (problemas de iluminación y vigilancia insuficiente), además de robos en trasteros en el entorno Este.
 - **Padre Pío - Palmete (Cerro-Amate)**: Renta media baja (INE), denuncias vecinales recurrentes por redes de okupación ilegal, robos en garajes/trasteros y persecuciones policiales con vehículos sustraídos (ejes La Negrilla–Palmete–Padre Pío).
+- **Cantillana**: En abril de 2026 vivió una oleada de robos con fuerza (viviendas, comercios, vehículos y transeúntes) y agresiones violentas que desencadenó protestas vecinales masivas y un despliegue extraordinario de la Guardia Civil con varias detenciones.
 
 ### Nivel 5 — Seguridad Muy Baja / Evitar
 - **Polígono Sur (Las Tres Mil Viviendas)**: Punto más crítico de la capital; altos índices de exclusión, narcotráfico, reyertas y operativos especiales continuos de Policía Nacional.

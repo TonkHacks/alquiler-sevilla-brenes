@@ -81,8 +81,8 @@ if ($data.candidatos) {
         if ($null -eq $c.precio_mensual_eur -or [double]$c.precio_mensual_eur -ge 800) {
             $errors += "[$cid] Precio invalido ($($c.precio_mensual_eur) >= 800)."
         }
-        if ($null -eq $c.habitaciones -or [int]$c.habitaciones -lt 2) {
-            $errors += "[$cid] Habitaciones invalidas ($($c.habitaciones) < 2)."
+        if ($null -eq $c.habitaciones -or [int]$c.habitaciones -lt 1) {
+            $errors += "[$cid] Habitaciones invalidas ($($c.habitaciones) < 1)."
         }
         if ([string]$c.enlace_tipo -eq "portal_raiz") {
             $errors += "[$cid] enlace_tipo 'portal_raiz' no permitido."

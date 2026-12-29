@@ -1,0 +1,11 @@
+{
+  "trustedWorkspaces": [
+    "C:\\Users\\tanke\\.gemini\\antigravity\\scratch\\alquiler-sevilla-brenes"
+  ],
+  "permissions": {
+    "allow": [
+      "read_file(C:/Users/tanke/.gemini/antigravity/scratch/alquiler-sevilla-brenes)",
+      "write_file(C:/Users/tanke/.gemini/antigravity/scratch/alquiler-sevilla-brenes)"
+    ]
+  }
+}
