@@ -1,11 +1,11 @@
 # Listado de Candidatos de Alquiler — Sevilla, Brenes y Municipios Conectados
 
-> **Fecha de actualización de los datos**: 2026-12-29 13:31 (Europe/Madrid) *(Revisión periódica: 0 nuevos · 8 activos · 0 retirados en esta comprobación)*
-> **Total de candidatos activos**: 8 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
+> **Fecha de actualización de los datos**: 2026-12-29 15:05 (Europe/Madrid) *(Cambio de filtro a ≥ 1 hab.: 1 nuevo · 8 activos · 0 retirados)*
+> **Total de candidatos activos**: 9 (ordenados por **Nivel de Seguridad** y después por **Precio**, con líneas de transporte y tiempo de viaje a Sevilla)
 
 ## Filtros aplicados
 - **Precio**: Estrictamente inferior a **800 €/mes** (≤ 799 €).
-- **Habitaciones**: Mínimo **2 habitaciones**.
+- **Habitaciones**: Mínimo **1 habitación** *(se incluyen pisos/apartamentos de 1 o más habitaciones; excluidos estudios de 0 habitaciones)*.
 - **Ubicación**: **Sevilla capital**, **Brenes**, **La Rinconada / San José de la Rinconada**, **Cantillana**, **Tocina / Los Rosales**, **Lora del Río**, **Utrera**, **Arahal (El Arahal)**, **Benacazón**, **Villanueva del Ariscal** y **Olivares**.
 - **Mascotas**: Incluidos si las permiten o si **no se indica** (se marca *preguntar*); excluidos si lo prohíben explícitamente.
 - **Duración**:
@@ -13,7 +13,7 @@
   - **Sin permanencia obligatoria de 5+ años**. *(Nota legal LAU: en España los contratos de vivienda habitual suelen firmarse por 1 año con prórroga legal obligatoria para el arrendador hasta 5 años, pero el inquilino puede desistir a partir de los 6 meses. Se incluyen los estándar y se excluyen los que exigen permanencia cerrada de 5+ años).*
 - **Seguridad**: Priorizados según [indice_seguridad_zonas.md](file:///C:/Users/tanke/.gemini/antigravity/scratch/alquiler-sevilla-brenes/indice_seguridad_zonas.md) (actualizado con balances oficiales y sucesos 2025–2026 de todos los municipios cubiertos).
 
-> **Nota sobre enlaces**: Los 4 candidatos de Sevilla y Brenes conservan su **ficha individual directa verificada** (`anuncio_directo`). Los 4 candidatos activos de La Rinconada, Utrera y Lora del Río se enlazan al listado filtrado verificado del portal (`busqueda_portal`) con referencia comprobada el 2026-12-29.
+> **Nota sobre enlaces**: Los 5 candidatos de Sevilla y Brenes conservan su **ficha individual directa verificada** (`anuncio_directo`). Los 4 candidatos activos de La Rinconada, Utrera y Lora del Río se enlazan al listado filtrado verificado del portal (`busqueda_portal`) con referencia comprobada el 2026-12-29.
 
 ---
 
@@ -24,11 +24,12 @@
 | 1 | **Nivel 2** | **Sevilla** — Tablada (junto a Los Remedios) | **750 €/mes** *(com. incl.)* | 2 | 75 | 1 mes legal (confirmar extras; ref. 3 meses en ficha) | No indicado — **preguntar** | TUSSAM L41, C1/C2 · Metro L1 (Blas Infante / Parque de los Príncipes) | ~10–15 min al centro | ACTIVO | [Idealista 99172835](https://www.idealista.com/inmueble/99172835/) |
 | 2 | **Nivel 2** | **La Rinconada / San José** — Entorno estación de tren | **775 €/mes** | 3 | 86 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | Cercanías C-1 (y C-3) · Bus M-111, M-112, M-115 | C-1: 10–15 min · Bus: 30–40 min | ACTIVO | [Idealista La Rinconada](https://www.idealista.com/alquiler-viviendas/la-rinconada-sevilla/) |
 | 3 | **Nivel 2** | **Sevilla** — Triana (C/ Tadeo Soler) | **790 €/mes** *(com. y agua incl.)* | 2 (+desp.) | 60 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | Metro L1 (Blas Infante / Parque de los Príncipes) · TUSSAM L5, L6, L43, C1/C2 | ~10–15 min al centro | ACTIVO | [Idealista 113312557](https://www.idealista.com/inmueble/113312557/) |
-| 4 | **Nivel 3** | **Brenes** — C/ Pablo Iglesias s/n | **650 €/mes** | 3 | 120 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | Cercanías C-1 · Bus M-216 | C-1: 20–25 min · Bus: 50–60 min | ACTIVO | [Idealista 113098178](https://www.idealista.com/inmueble/113098178/) |
-| 5 | **Nivel 3** | **Utrera** — Zona Centro (Av. del Matadero) | **690 €/mes** | 2 | 73 | 1 mes legal (sin honorarios agencia) | No indicado — **preguntar** | Cercanías C-1 · Bus M-221 | C-1: 25–30 min · Bus: 35–45 min | ACTIVO | [Idealista Utrera](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/) |
-| 6 | **Nivel 3** | **Lora del Río** — Centro (C/ de la Priora, 22) | **700 €/mes** | 3 | 90 | 1 mes legal (particular) | No indicado — **preguntar** | Cercanías C-1 · Bus interurbano (Monbus) | C-1: 39–55 min · Bus: 60–75 min | ACTIVO | [Fotocasa Lora del Río](https://www.fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l) |
-| 7 | **Nivel 3** | **Sevilla** — Tiro de Línea (C/ Ntra. Sra. de las Mercedes, 12) | **750 €/mes** | 2 | 50 | 1 mes legal (particular) | No indicado — **preguntar** | Cercanías C-1/C-4/C-5 (Virgen del Rocío / San Bernardo) · TUSSAM L30, L31, L32 | ~10–15 min al centro | ACTIVO | [Habitaclia ficha directa](https://www.habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d) |
-| 8 | **Nivel 3** | **Utrera** — El Junquillo - Campoverde | **750 €/mes** | 4 | 126 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | Cercanías C-1 · Bus M-221 | C-1: 25–30 min · Bus: 35–45 min | ACTIVO | [Idealista Utrera](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/) |
+| 4 | **Nivel 3** | **Brenes** — C/ Diamantino García, 55 | **420 €/mes** *(particular)* | 1 | 100 | 1 mes legal (particular; confirmar extras) | No indicado — **preguntar** | Cercanías C-1 · Bus M-216 | C-1: 20–25 min · Bus: 50–60 min | 🆕 NUEVO | [Fotocasa 191746132](https://www.fotocasa.es/es/alquiler/vivienda/brenes/no-amueblado/191746132/d) |
+| 5 | **Nivel 3** | **Brenes** — C/ Pablo Iglesias s/n | **650 €/mes** | 3 | 120 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | Cercanías C-1 · Bus M-216 | C-1: 20–25 min · Bus: 50–60 min | ACTIVO | [Idealista 113098178](https://www.idealista.com/inmueble/113098178/) |
+| 6 | **Nivel 3** | **Utrera** — Zona Centro (Av. del Matadero) | **690 €/mes** | 2 | 73 | 1 mes legal (sin honorarios agencia) | No indicado — **preguntar** | Cercanías C-1 · Bus M-221 | C-1: 25–30 min · Bus: 35–45 min | ACTIVO | [Idealista Utrera](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/) |
+| 7 | **Nivel 3** | **Lora del Río** — Centro (C/ de la Priora, 22) | **700 €/mes** | 3 | 90 | 1 mes legal (particular) | No indicado — **preguntar** | Cercanías C-1 · Bus interurbano (Monbus) | C-1: 39–55 min · Bus: 60–75 min | ACTIVO | [Fotocasa Lora del Río](https://www.fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l) |
+| 8 | **Nivel 3** | **Sevilla** — Tiro de Línea (C/ Ntra. Sra. de las Mercedes, 12) | **750 €/mes** | 2 | 50 | 1 mes legal (particular) | No indicado — **preguntar** | Cercanías C-1/C-4/C-5 (Virgen del Rocío / San Bernardo) · TUSSAM L30, L31, L32 | ~10–15 min al centro | ACTIVO | [Habitaclia ficha directa](https://www.habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d) |
+| 9 | **Nivel 3** | **Utrera** — El Junquillo - Campoverde | **750 €/mes** | 4 | 126 | 1 mes legal (confirmar extras) | No indicado — **preguntar** | Cercanías C-1 · Bus M-221 | C-1: 25–30 min · Bus: 35–45 min | ACTIVO | [Idealista Utrera](https://www.idealista.com/alquiler-viviendas/utrera-sevilla/) |
 
 ---
 
@@ -73,7 +74,20 @@
 - **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/113312557` y listado `sevilla/triana/`, 790 €/mes, Urbanarte Sevilla; también activo en Indomio y Pisos.com) el 2026-12-29 (13:31).
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-29 · **Estado**: `ACTIVO`
 
-### 4. Casa independiente en planta baja — Calle Pablo Iglesias s/n, Brenes
+### 4. Piso de 1 hab. cerca de la estación — Calle Diamantino García, 55, Brenes
+- **Nivel de seguridad**: **3 / 5 (Media — precaución puntual en entorno estación)**
+  - *Motivo*: Brenes suele ser tranquilo, pero en 2025–enero 2026 hubo asaltos y tirones violentos (incluido entorno de la estación de tren) atendidos por la Guardia Civil. Revisar ubicación exacta y ambiente de la calle durante la visita.
+- **Precio**: **420 €/mes** *(particular)*
+- **Características**: 1 habitación · 1 baño · 100 m² · 1ª planta · Sin amueblar *(según ruta URL de Fotocasa)* · Cocina y baño equipados · Conexión Wi-Fi gratuita · A menos de 5 min a pie de la estación de tren y autobús.
+- **Transporte a Sevilla**: Cercanías C-1 · Bus M-216 *(C-1: 20–25 min · Bus: 50–60 min)*.
+- **Fianza**: 1 mes legal obligatorio (aprox. 420 €). Trato directo con particular (confirmar garantías adicionales en ficha/visita).
+- **Mascotas**: **No indicado — preguntar**.
+- **Contrato / Condiciones**: Residencial (confirmar en ficha/visita que sea vivienda habitual LAU, no temporada, y sin permanencia obligatoria 5+ años).
+- **Portal / Enlace**: Fotocasa — [Ver anuncio 191746132](https://www.fotocasa.es/es/alquiler/vivienda/brenes/no-amueblado/191746132/d)
+- **Verificación de fuente**: Verificado activo en vivo en Fotocasa (`fotocasa.es/es/alquiler/vivienda/brenes/no-amueblado/191746132/d`, C/ Diamantino García 55, 420 €/mes, 100 m², 1 hab., particular) el 2026-12-29 (15:05).
+- **Detección**: 2026-12-29 · **Última verificación**: 2026-12-29 · **Estado**: `NUEVO`
+
+### 5. Casa independiente en planta baja — Calle Pablo Iglesias s/n, Brenes
 - **Nivel de seguridad**: **3 / 5 (Media — precaución puntual en entorno estación)**
   - *Motivo*: Brenes suele ser tranquilo, pero en 2025–enero 2026 hubo asaltos y tirones violentos (incluido entorno de la estación de tren) atendidos por la Guardia Civil. Revisar ubicación exacta y ambiente de la calle durante la visita.
 - **Precio**: **650 €/mes**
@@ -86,7 +100,7 @@
 - **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/inmueble/113098178/` y listado `brenes-sevilla/`, 650 €/mes, C/ Pablo Iglesias s/n, 120 m², 3 hab., particular Antonio) el 2026-12-29 (13:31).
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-29 · **Estado**: `ACTIVO`
 
-### 5. Piso exterior de 2 hab. sin honorarios — Av. del Matadero, Zona Centro (Utrera)
+### 6. Piso exterior de 2 hab. sin honorarios — Av. del Matadero, Zona Centro (Utrera)
 - **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
   - *Motivo*: Utrera mantiene una tasa estable (~43 delitos/1.000 hab.), con operativos de Guardia Civil en 2025–2026 contra robos en viviendas ("testigos de siembra", pértigas) y atracos puntuales en estaciones de servicio.
 - **Precio**: **690 €/mes** *(sin honorarios de agencia)*
@@ -99,7 +113,7 @@
 - **Verificación de fuente**: Verificado en Idealista (`site:idealista.com/alquiler-viviendas/utrera-sevilla/`, Av. del Matadero, 690 €/mes, 73 m², 2 hab., sin honorarios de agencia) el 2026-12-29 (13:31).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-29 · **Estado**: `ACTIVO`
 
-### 6. Piso céntrico amueblado de particular — Calle de la Priora, 22 (Lora del Río)
+### 7. Piso céntrico amueblado de particular — Calle de la Priora, 22 (Lora del Río)
 - **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
   - *Motivo*: Lora del Río registró dos oleadas mediáticas de delitos contra el patrimonio en 2025–2026 (Operación *Aljucal* en dic. 2025 por robos en 69 vehículos y detención en mayo 2026 por >30 robos en comercios), con detenciones efectivas y tensión de plantilla policial local.
 - **Precio**: **700 €/mes** *(particular)*
@@ -112,7 +126,7 @@
 - **Verificación de fuente**: Verificado en Fotocasa (`site:fotocasa.es/es/alquiler/viviendas/lora-del-rio/todas-las-zonas/l`, C/ de la Priora 22, 700 €/mes, 90 m², 3 hab., particular) el 2026-12-29 (13:31).
 - **Detección**: 2026-12-23 · **Última verificación**: 2026-12-29 · **Estado**: `ACTIVO`
 
-### 7. Bajo recién reformado con jardín de particular — Calle Nuestra Señora de las Mercedes, 12, Tiro de Línea (Sevilla)
+### 8. Bajo recién reformado con jardín de particular — Calle Nuestra Señora de las Mercedes, 12, Tiro de Línea (Sevilla)
 - **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
   - *Motivo*: Barrio obrero tradicional y comercial consolidado del Distrito Sur, colindante con El Porvenir y campus de Reina Mercedes (sin exclusión extrema). *Matiz prensa 2026*: registró episodios puntuales mediatizados (Operación Lora contra punto de venta de droga en julio 2026 y hallazgo de armas abandonadas en octubre 2026), además de hurtos menores ocasionales; la calle concreta está muy próxima al entorno de El Porvenir.
 - **Precio**: **750 €/mes** *(particular, sin comisión de agencia)*
@@ -125,7 +139,7 @@
 - **Verificación de fuente**: Verificado en Habitaclia (`site:habitaclia.com/alquiler/bajo/calle-nuestra-senora-de-las-mercedes-12/sur/sevilla-capital/476bbda1-6bae-4646-981f-8dd6dc621232/d`, 750 €/mes, particular, ref. `8dd6dc621232`) el 2026-12-29 (13:31).
 - **Detección**: 2026-12-22 · **Última verificación**: 2026-12-29 · **Estado**: `ACTIVO`
 
-### 8. Piso amplio a estrenar — El Junquillo - Campoverde (Utrera)
+### 9. Piso amplio a estrenar — El Junquillo - Campoverde (Utrera)
 - **Nivel de seguridad**: **3 / 5 (Media — estándar urbano)**
   - *Motivo*: Utrera mantiene una tasa estable (~43 delitos/1.000 hab.), con operativos de Guardia Civil en 2025–2026 contra robos en viviendas y atracos puntuales en estaciones de servicio.
 - **Precio**: **750 €/mes** *(rebajado desde 825 €)*

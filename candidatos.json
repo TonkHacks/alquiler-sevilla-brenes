@@ -1,9 +1,9 @@
 {
-  "ultima_actualizacion": "2026-12-29T13:31:00+01:00",
-  "fecha_actualizacion_datos": "2026-12-29 13:31 (Europe/Madrid)",
+  "ultima_actualizacion": "2026-12-29T15:05:00+01:00",
+  "fecha_actualizacion_datos": "2026-12-29 15:05 (Europe/Madrid)",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
-    "habitaciones_min": 2,
+    "habitaciones_min": 1,
     "ubicaciones": [
       "Sevilla",
       "Brenes",
@@ -100,6 +100,32 @@
       "primera_deteccion": "2026-12-22",
       "ultima_verificacion": "2026-12-29",
       "estado": "ACTIVO"
+    },
+    {
+      "id": "brenes-diamantino-garcia-420",
+      "titulo": "Piso de 1 hab. cerca de la estación en Calle Diamantino García, 55 (100 m²)",
+      "portal": "Fotocasa",
+      "ubicacion": "Calle Diamantino García, 55 (entorno estación), Brenes, Sevilla",
+      "municipio": "Brenes",
+      "barrio_o_calle": "Calle Diamantino García, 55 (entorno estación / IES Jacarandá)",
+      "nivel_seguridad": 3,
+      "justificacion_seguridad": "Brenes es una localidad generalmente tranquila de la Vega del Guadalquivir, pero en 2025-ene 2026 se registraron asaltos/tirones violentos (incluido entorno de la estación de tren) atendidos por Guardia Civil. Conviene valorar la calle concreta en visita.",
+      "precio_mensual_eur": 420,
+      "habitaciones": 1,
+      "banos": 1,
+      "metros_m2": 100,
+      "fianza": "1 mes legal obligatorio (420 € aprox.); trato directo con particular (confirmar garantías adicionales en ficha/visita).",
+      "mascotas": "No indicado — preguntar.",
+      "tipo_contrato": "Residencial (confirmar en ficha/visita que sea vivienda habitual LAU, no temporada, y sin permanencia obligatoria 5+ años).",
+      "condiciones_especiales": "1ª planta, 100 m², sin amueblar (según ruta URL de Fotocasa), cocina y baño equipados, conexión Wi-Fi gratuita. A menos de 5 min a pie de la estación de tren y autobús (conexión directa con Sevilla en ~20 min).",
+      "enlace": "https://www.fotocasa.es/es/alquiler/vivienda/brenes/no-amueblado/191746132/d",
+      "enlace_tipo": "anuncio_directo",
+      "verificacion_fuente": "Verificado activo en vivo en Fotocasa (fotocasa.es/es/alquiler/vivienda/brenes/no-amueblado/191746132/d, C/ Diamantino García 55, 420 €/mes, 100 m², 1 hab., particular) el 2026-12-29 (15:05).",
+      "transporte_sevilla": "Cercanías C-1 · Bus M-216",
+      "tiempo_viaje_sevilla": "C-1: 20–25 min · Bus: 50–60 min",
+      "primera_deteccion": "2026-12-29",
+      "ultima_verificacion": "2026-12-29",
+      "estado": "NUEVO"
     },
     {
       "id": "brenes-pablo-iglesias-650",
