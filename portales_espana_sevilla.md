@@ -1,6 +1,6 @@
 # Catálogo de Portales y Fuentes de Alquiler de Pisos en España (Foco: Sevilla Capital, Brenes y Municipios Conectados)
 
-> **Última actualización**: 2026-12-29 *(filtro ≥ 1 hab. y búsqueda dual / anti-falso-retiro universal en todos los portales)*
+> **Última actualización**: 2026-12-30 *(ampliado catálogo de portales, proptechs y agencias locales + guía de búsqueda efectiva `search_web` por plataforma)*
 > **Objetivo**: Centralizar todas las fuentes activas de alquiler residencial en España, con énfasis especial en **Sevilla capital**, **Brenes**, **La Rinconada / San José de la Rinconada**, **Cantillana**, **Tocina / Los Rosales**, **Lora del Río**, **Utrera**, **Arahal (El Arahal)**, **Benacazón**, **Villanueva del Ariscal** y **Olivares**.
 
 > **Regla de verificación estricta de fuentes**:
@@ -31,6 +31,8 @@ Concentran la mayor parte de la oferta de agencias y particulares.
 | **Hogaria** | https://www.hogaria.net | Portal inmobiliario español secundario; ocasionalmente publica viviendas de particulares y pequeñas agencias. |
 | **Globaliza** | https://www.globaliza.com | Portal inmobiliario histórico español para compraventa y alquiler. |
 | **Ventadepisos** | https://www.ventadepisos.com | Portal generalista secundario que replica oferta de diversas agencias. |
+| **SpainHouses** | https://www.spainhouses.net/es/alquiler/viviendas/sevilla-provincia/ | Portal nacional/internacional con anuncios de particulares y agencias en Sevilla capital y provincia. |
+| **Properstar** | https://www.properstar.es/espana/sevilla/alquilar/piso-casa | Portal internacional (ListGlobally) que agrega y publica oferta de redes de agencias españolas en Sevilla. |
 
 ---
 
@@ -59,6 +61,9 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 | **Wallapop (Inmobiliaria)** | https://es.wallapop.com/inmobiliaria | Chat directo con propietarios; incluye alquileres en Brenes y Sevilla. |
 | **Facebook Marketplace y grupos locales** | https://www.facebook.com/marketplace | Buscar grupos como *"Alquiler pisos Sevilla particulares"*, *"Alquiler Brenes"*, *"Vega del Guadalquivir alquileres"*. |
 | **Tablón de Anuncios** | https://www.tablonanuncios.com | Tablón clásico de anuncios clasificados gratuitos. |
+| **Departicular** | https://www.departicular.com | Portal especializado en trato directo con propietarios particulares (sin comisión de agencia). |
+| **Clasf** | https://www.clasf.es | Tablón de clasificados de particulares *(solo descubrimiento; verificar siempre en fuente primaria antes de añadir)*. |
+| **Locanto** | https://www.locanto.es | Clasificados gratuitos locales *(solo descubrimiento; verificar siempre en fuente primaria antes de añadir)*. |
 
 ---
 
@@ -71,6 +76,9 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 | **Zazume** | https://www.zazume.com | Plataforma digital de alquiler (frecuente en anuncios de Brenes/Sevilla; revisar condiciones de seguro, garantías y duración del contrato). |
 | **Alquiler Seguro** | https://www.alquilerseguro.es/viviendas?provincia=SEVILLA | Gestión integral con estudio de solvencia (presencia habitual en Macarena y Sevilla capital). *(Nota: la antigua ruta `/alquiler-pisos-sevilla` devuelve 404).* |
 | **Rentger** | https://www.rentger.com | Plataforma de gestión de alquileres que publica cartera propia/asociada. |
+| **Testa Homes (antes Testa Residencial)** | https://www.testahomes.com | Plataforma de alquiler institucional (build-to-rent y residencial gestionado) con stock en Sevilla *(antes `testaresidencial.com`)*. |
+| **Alquiler Protegido** | https://www.alquilerprotegido.es | Red de intermediación y gestión de alquiler garantizado con delegación en Sevilla. |
+| **Vivia Homes** | https://www.viviahomes.com | Operador institucional de vivienda en alquiler (build-to-rent) en España *(nota: `vivia.es` no resuelve; actualmente sin promociones activas en Sevilla)*. |
 
 ---
 
@@ -82,6 +90,20 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 | **Sorte Gestiones Inmobiliarias** | https://www.sorteinmobiliaria.es/inmobiliaria-brenes-sevilla-alqu.html | C/ Blas Infante, 76, Local 1B, Brenes (Tel.: 854 78 00 39 / 955 196 329). Principal agencia local con cartera de alquiler en Brenes. *(Nota: `/alquiler.php` devuelve 404).* |
 | **Alvamen Consultores** | C/ Nuestra Señora del Rosario, Brenes | Agencia/consultora local habitual en portales como Habitaclia para Brenes. |
 | **Agencias de La Rinconada / San José** | Idealista / Fotocasa / webs locales | Cubren también municipios limítrofes como Brenes. |
+| **Hogarcesa Inmobiliaria** | https://www.hogarcesainmobiliaria.com | Agencia de referencia en San José de la Rinconada y La Rinconada. |
+| **Vico Inmobiliaria** | https://www.vicoinmobiliaria.com | Área de influencia en La Rinconada, Brenes y Cantillana (Vega del Guadalquivir). |
+| **Inmobiliaria Casanova** | https://www.inmocasanova.org | Especialistas en alquiler y venta en Lora del Río y comarca. |
+| **AC Inmobiliaria Lora** | https://www.acinmobiliarialora.es | Cartera local de pisos, casas, oficinas y locales en Lora del Río. |
+
+### 5.1b Campiña y Aljarafe (Utrera, Arahal, Villanueva del Ariscal, Olivares, Benacazón)
+| Agencia / Fuente | URL / Contacto | Notas |
+| :--- | :--- | :--- |
+| **Aruncy Inmobiliaria** | https://www.aruncy.com | Delegación y cartera activa de alquiler y venta en Utrera. |
+| **Doss Inmobiliaria** | https://www.dossinmobiliaria.com | Agencia con presencia habitual en portales y web propia en Utrera. |
+| **Inmobiliaria Utrera Online** | https://www.inmobiliariautreraonline.com | Portal/agencia local especializada exclusivamente en Utrera. |
+| **Inmobiliaria Centro Utrera** | https://www.utrerainmobiliaria.com | Cartera residencial y rústica en Utrera. |
+| **Arahal Inmobiliaria** | https://arahalinmobiliaria.es | Agencia local con pisos, casas y solares en Arahal. |
+| **Aljasol Inmobiliaria** | https://www.aljasol.com | Especialistas en el Aljarafe (Villanueva del Ariscal, Olivares, Benacazón, Bormujos). |
 
 ### 5.2 Sevilla capital y provincia
 | Agencia | URL | Notas |
@@ -96,6 +118,13 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 | **Redpiso Sevilla** | https://www.redpiso.es | Red con oficinas en barrios como Los Remedios y otros distritos. |
 | **Donpiso Sevilla** | https://www.donpiso.com | Red nacional con oficinas locales en Sevilla. |
 | **Engel & Völkers Sevilla** | https://www.engelvoelkers.com | Orientada a gama media-alta / alta (poco probable < 800 €). |
+| **Hogalia Soluciones** | https://www.hogaliasoluciones.com | Agencia con fuerte rotación en Sevilla capital (Nervión, Macarena, Centro, Triana; dominio real `hogaliasoluciones.com`). |
+| **Gilmar Sevilla** | https://www.gilmar.es | Cartera de alquiler de larga duración en Sevilla capital (incluye fichas < 800 € puntuales como C/ Resolana). |
+| **RE/MAX España** | https://www.remax.es | Red de oficinas con cartera en Nervión, Macarena, Triana y Casco Antiguo. |
+| **Century 21** | https://www.century21.es | Red internacional con agentes de alquiler residencial en Sevilla. |
+| **Alfa Inmobiliaria** | https://www.alfainmo.com | Red nacional con oficinas en Sevilla y provincia (incl. Alfa San José). |
+| **Look & Find** | https://www.lookandfind.es | Buscador y red de agencias de alquiler en Sevilla. |
+| **Inmobiliaria Carmen Segura** | Bellavista (Idealista / Yaencontre) | Agencia local recurrente con pisos de 1–2 hab. en Bellavista (< 800 €). |
 
 ---
 
@@ -180,3 +209,22 @@ Rastrean y agrupan anuncios procedentes de cientos de portales y webs de pequeñ
 | **Arahal (El Arahal)** | Renfe Media Distancia (directo) · Bus interurbano (Monbus) | Tren MD: 36–45 min · Bus: 45–60 min |
 | **Lora del Río** | Cercanías C-1 · Bus interurbano (Monbus) | C-1: 39–55 min · Bus: 60–75 min |
 | **Benacazón** | Cercanías C-5 · Bus M-168 (y circular M-102) | C-5: 45–50 min · Bus: 35–55 min |
+
+---
+
+## 10. Estrategia de búsqueda efectiva por plataforma (`search_web`)
+
+Para evitar que Google/Gemini devuelva respuestas genéricas en lugar de anuncios concretos y para no perder portales secundarios:
+
+- **Consultas cortas y limpias**: evitar rangos numéricos tipo `600..799`, cadenas largas de `OR` (> 3–4 términos) o múltiples operadores negativos (`-temporada -estudiantes`), ya que suelen degradar la respuesta a recomendaciones generales.
+- **Búsqueda dual obligatoria** (ficha individual + listado de municipio/barrio/calle) en bloques de 1–3 dominios por llamada:
+  - **Idealista**: `site:idealista.com/inmueble/` + `site:idealista.com/alquiler-viviendas/<municipio>-sevilla/` y `/sevilla/<distrito>/` (incl. `con-de-un-dormitorio`, `con-de-dos-dormitorios`, `con-alquiler-de-larga-temporada`).
+  - **Fotocasa**: `site:fotocasa.es/es/alquiler/vivienda/<municipio>/` (singular, incl. `/no-amueblado/`, `/amueblado/`) + `site:fotocasa.es/es/alquiler/viviendas/<municipio>/` (plural).
+  - **Habitaclia**: `site:habitaclia.com/alquiler/` (fichas `/d`: `/piso/`, `/bajo/`, `/apartamento/`, `/casa/`) + `site:habitaclia.com/alquiler-en-<municipio>.htm` y `/alquiler/viviendas/sevilla-provincia/<municipio>/s`.
+  - **Pisos.com**: `site:pisos.com/alquilar/` + `site:pisos.com/alquiler/`.
+  - **Yaencontre**: `site:yaencontre.com/alquiler/piso/` + `/alquiler/casa/` + `/alquiler/pisos/` + `/p/pisos/alquiler/sevilla/particulares`.
+  - **Indomio**: `site:indomio.es/anuncios/` + `site:indomio.es/alquiler-pisos/`.
+  - **Enalquiler**: `site:enalquiler.com/alquiler_piso_` + `/alquiler_apartamento_` + `/alquilar/`.
+  - **Portales secundarios, nuevos y clasificados** (`tucasa.com`, `hogaria.net`, `globaliza.com`, `ventadepisos.com`, `spainhouses.net`, `properstar.es`, `departicular.com`, `milanuncios.com`, `es.wallapop.com`): lanzar en bloques pequeños de 1–3 dominios para que Google no oculte resultados de portales menores.
+  - **Proptechs y agencias locales con web propia** (`alquilerseguro.es`, `wolorent.com`, `zazume.com`, `housfy.com`, `alquilerprotegido.es`, `testahomes.com`, `hogaliasoluciones.com`, `gilmar.es`, `remax.es`, `alfainmo.com`, `sorteinmobiliaria.es`, `aruncy.com`, `dossinmobiliaria.com`, `aljasol.com`, `hogarcesainmobiliaria.com`, `vicoinmobiliaria.com`, `inmocasanova.org`, `arahalinmobiliaria.es`): verificar tanto altas nuevas como avisos de *"no está disponible"* / *"alquilado"*.
+- **Cobertura de precios y dormitorios**: buscar siempre tanto `1 hab.` como `2+ hab.`, y tanto `amueblado` como `sin amueblar` (`no-amueblado`), usando precios concretos en queries separadas si hace falta (ej. `"650 €"`, `"700 €"`, `"750 €"`).
