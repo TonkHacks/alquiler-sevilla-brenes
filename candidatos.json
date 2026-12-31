@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-31T06:12:08+01:00",
+  "ultima_actualizacion": "2026-12-31T06:12:29+01:00",
   "fecha_actualizacion_datos": "2026-12-31 06:12 (Europe/Madrid)",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
@@ -671,7 +671,7 @@
       "tiempo_viaje_sevilla": "C-1: 25–30 min · Bus: 35–45 min",
       "primera_deteccion": "2026-12-31",
       "ultima_verificacion": "2026-12-31",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-cerro-aguila-aguila-perdicera-650",
@@ -697,7 +697,7 @@
       "tiempo_viaje_sevilla": "~15–20 min al centro",
       "primera_deteccion": "2026-12-31",
       "ultima_verificacion": "2026-12-31",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "utrera-centro-loft-planta-baja-675",
@@ -827,7 +827,7 @@
       "tiempo_viaje_sevilla": "C-1: 10–15 min · Bus: 30–40 min",
       "primera_deteccion": "2026-12-31",
       "ultima_verificacion": "2026-12-31",
-      "estado": "NUEVO"
+      "estado": "ACTIVO"
     },
     {
       "id": "sevilla-tiro-de-linea-nuestra-senora-mercedes-750",
