@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "2026-12-31T06:13:01+01:00",
-  "fecha_actualizacion_datos": "2026-12-31 06:13 (Europe/Madrid)",
+  "ultima_actualizacion": "2026-12-31T10:44:18+01:00",
+  "fecha_actualizacion_datos": "2026-12-31 10:44 (Europe/Madrid)",
   "criterios": {
     "precio_max_eur_exclusivo": 800,
     "habitaciones_min": 1,
@@ -436,32 +436,6 @@
       "transporte_sevilla": "Metro L1 (Blas Infante / Parque de los Príncipes) · TUSSAM L5, L6, L43, C1/C2",
       "tiempo_viaje_sevilla": "~10–15 min al centro",
       "primera_deteccion": "2026-12-22",
-      "ultima_verificacion": "2026-12-31",
-      "estado": "ACTIVO"
-    },
-    {
-      "id": "lora-del-rio-calle-rastro-400",
-      "titulo": "Apartamento económico en Calle Rastro, 1 — Lora del Río (1 hab., 65 m²)",
-      "portal": "Habitaclia",
-      "ubicacion": "Calle Rastro, 1, Lora del Río, Sevilla",
-      "municipio": "Lora del Río",
-      "barrio_o_calle": "Lora del Río — Centro (Calle Rastro, 1)",
-      "nivel_seguridad": 3,
-      "justificacion_seguridad": "Lora del Río registró dos oleadas mediáticas de delitos contra el patrimonio en 2025-2026 (Operación Aljucal en dic. 2025 por robos en 69 vehículos y detención en mayo 2026 por >30 robos en comercios), con detenciones efectivas (Nivel 3 — Media / Estándar Urbano según indice_seguridad_zonas.md; búsqueda 2025-2026 sin sucesos graves vinculados específicamente a Calle Rastro).",
-      "precio_mensual_eur": 400,
-      "habitaciones": 1,
-      "banos": 1,
-      "metros_m2": 65,
-      "fianza": "1 mes legal obligatorio (400 € aprox.); confirmar garantías adicionales y disponibilidad vigente.",
-      "mascotas": "No indicado — preguntar.",
-      "tipo_contrato": "Residencial (no marcado como temporada; confirmar en contacto disponibilidad actual vigente, contrato habitual LAU y ausencia de permanencia obligatoria 5+ años).",
-      "condiciones_especiales": "Apartamento/piso de 65 m², 1 habitación y 1 baño, ubicado en Calle Rastro, 1 (casco urbano de Lora del Río).",
-      "enlace": "https://www.habitaclia.com/alquiler/viviendas/sevilla-provincia/lora-del-rio/s",
-      "enlace_tipo": "busqueda_portal",
-      "verificacion_fuente": "Verificado en Habitaclia (site:habitaclia.com/alquiler/viviendas/sevilla-provincia/lora-del-rio/s y ruta individual /alquiler/ C/ Rastro 1, 400 €/mes, 65 m², 1 hab., 1 baño) el 2026-12-31 (06:13); pendiente de actualizar a anuncio_directo al indexarse la ruta /d exacta.",
-      "transporte_sevilla": "Cercanías C-1 · Bus interurbano (Monbus)",
-      "tiempo_viaje_sevilla": "C-1: 39–55 min · Bus: 60–75 min",
-      "primera_deteccion": "2026-12-31",
       "ultima_verificacion": "2026-12-31",
       "estado": "ACTIVO"
     },
@@ -935,6 +909,24 @@
     }
   ],
   "retirados": [
+    {
+      "id": "lora-del-rio-calle-rastro-400",
+      "titulo": "Apartamento económico en Calle Rastro, 1 — Lora del Río (1 hab., 65 m²)",
+      "portal": "Habitaclia",
+      "ubicacion": "Calle Rastro, 1, Lora del Río, Sevilla",
+      "municipio": "Lora del Río",
+      "barrio_o_calle": "Lora del Río — Centro (Calle Rastro, 1)",
+      "nivel_seguridad": 3,
+      "precio_mensual_eur": 400,
+      "habitaciones": 1,
+      "metros_m2": 65,
+      "enlace": "https://www.habitaclia.com/alquiler/viviendas/sevilla-provincia/lora-del-rio/s",
+      "primera_deteccion": "2026-12-31",
+      "ultima_verificacion": "2026-12-31",
+      "fecha_retirada": "2026-12-31",
+      "motivo_retirada": "Confirmado no disponible en el listado en vivo de Habitaclia Lora del Río (caché desactualizada en buscador; tampoco aparece en Fotocasa ni en Idealista; retirado el 2026-12-31).",
+      "estado": "RETIRADO"
+    },
     {
       "id": "sevilla-los-remedios-virgen-setefilla-795",
       "titulo": "Apartamento exterior con ascensor junto a Plaza de Cuba en Los Remedios (1 hab., 60 m²)",
